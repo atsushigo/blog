@@ -1,1 +1,10 @@
 <p class="credits text-muted" style="text-align:center;font-size:.8rem;margin-top:-.4rem"><a href="/styles/">外觀試穿</a></p>
+<script>
+/* 照片載入完成後才淡入（搭配模糊預覽圖，網速慢時畫面不會跳動） */
+(function () {
+  function done(i) { i.classList.add('ld'); }
+  document.querySelectorAll('img.mc-img').forEach(function (i) {
+    if (i.complete) done(i); else { i.addEventListener('load', function () { done(i); }); i.addEventListener('error', function () { done(i); }); }
+  });
+})();
+</script>

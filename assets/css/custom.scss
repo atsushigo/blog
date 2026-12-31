@@ -105,7 +105,8 @@ html body { background-color: var(--bg); }
 
 .model-card { display: flex; flex-direction: column; gap: .15rem; padding: .8rem .95rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--ink); transition: transform .12s, box-shadow .12s; }
 .model-card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(30, 50, 70, .1); border-color: var(--accent); }
-.mc-top { display: flex; gap: .4rem; align-items: center; }
+.mc-top { display: flex; flex-wrap: wrap; gap: .25rem .4rem; align-items: center; }
+.mc-top .seg, .mc-top .era-tag { white-space: nowrap; }
 .mc-name { font-size: 1rem; line-height: 1.3; }
 .mc-ja { font-size: .82rem; color: #6b7883; }
 .mc-meta { font-size: .78rem; color: #66737f; }
@@ -214,7 +215,14 @@ html body { background-color: var(--bg); }
 .car-photo figcaption { font-size: .8rem; color: #5b6975; margin-top: .4rem; line-height: 1.5; }
 .car-photo .cp-cap { display: block; color: var(--ink); }
 .car-photo .cp-credit a { color: inherit; text-decoration: underline; }
-.model-card .mc-img { height: auto; width: calc(100% + 1.9rem); margin: -.8rem -.95rem .55rem; max-width: none; aspect-ratio: 5 / 3; object-fit: cover; border-radius: var(--radius) 12px 0 0; background: #f1f4f6; display: block; }
+/* 卡片照片：外層放模糊預覽圖當底，縮圖載入後淡入 */
+.model-card .mc-ph { display: block; width: calc(100% + 1.9rem); margin: -.8rem -.95rem .55rem; aspect-ratio: 5 / 3; border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; background: #e8edf1 center / cover no-repeat; }
+.model-card .mc-img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; }
+html.js .mc-img { opacity: 0; transition: opacity .45s ease; }
+html.js .mc-img.ld { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { html.js .mc-img { transition: none; } }
+:root[data-theme="dark"] .mc-ph { filter: hue-rotate(180deg) contrast(100%) invert(100%); -webkit-filter: hue-rotate(180deg) contrast(100%) invert(100%); }
+:root[data-theme="dark"] .mc-ph img { filter: none; -webkit-filter: none; }
 
 /* ===== 外觀試穿頁 ===== */
 .try-panel h2, .try-h, .try-apply h2 { font-size: 1.05rem; font-weight: 700; margin: 1.3rem 0 .5rem; }
@@ -270,8 +278,9 @@ html body { background-color: var(--bg); }
   /* 車款卡片：兩欄 */
   .model-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
   .model-card { padding: .55rem .65rem .7rem; }
-  .model-card .mc-img { width: calc(100% + 1.3rem); margin: -.55rem -.65rem .45rem; }
+  .model-card .mc-ph { width: calc(100% + 1.3rem); margin: -.55rem -.65rem .45rem; }
   .model-card .mc-name { font-size: .95rem; line-height: 1.25; }
+  .model-tools { position: static; }
   .model-card .mc-ja, .model-card .mc-why { display: none; }
   .model-card .mc-meta { font-size: .75rem; }
   .car-photo { max-width: none; }
@@ -348,7 +357,7 @@ html[data-skin="retro"] .stats a b, html[data-skin="retro"] .hero h1 { letter-sp
 html[data-skin="retro"] .hero-sub { letter-spacing: .25em; font-size: 1rem; text-transform: uppercase; }
 
 /* 照片：微泛黃，像舊圖鑑印刷 */
-html[data-skin="retro"] :is(.mc-img, .car-photo img) { filter: sepia(.22) saturate(.92) contrast(.98); border-radius: 0; border: 0; }
+html[data-skin="retro"] :is(.mc-ph, .car-photo img) { filter: sepia(.22) saturate(.92) contrast(.98); border-radius: 0; border: 0; }
 html[data-skin="retro"] .car-photo img { border: 1px solid var(--ink); }
 html[data-skin="retro"] .car-photo figcaption { font-style: italic; }
 
@@ -381,7 +390,7 @@ html[data-skin="retro"] input[type="search"], html[data-skin="retro"] .model-too
 }
 
 /* 復古外觀 + 暗色模式：照片要先「再反相一次」（主題規則），再加泛黃效果，否則會變成底片 */
-html[data-skin="retro"][data-theme="dark"] :is(.mc-img, .car-photo img) {
+html[data-skin="retro"][data-theme="dark"] :is(.mc-ph, .car-photo img) {
   filter: hue-rotate(180deg) invert(100%) sepia(.22) saturate(.92) contrast(.98);
   -webkit-filter: hue-rotate(180deg) invert(100%) sepia(.22) saturate(.92) contrast(.98);
 }

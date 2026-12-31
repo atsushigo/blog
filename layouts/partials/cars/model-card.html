@@ -1,7 +1,12 @@
 {{ $seg := .Params.segment }}
 <a class="model-card" href="{{ .RelPermalink }}" data-seg="{{ $seg }}" data-era="{{ .Params.era }}"
    data-text="{{ printf "%s %s %s %s" .Params.name_en .Params.name_ja .Params.series_zh .Params.why_known_zh | lower }}">
-  {{ with .Params.image }}<img class="mc-img" src="{{ . }}" alt="" width="400" height="240" loading="lazy" decoding="async">{{ end }}
+  {{ with .Params.image }}
+  {{ $b := path.Base . | strings.TrimSuffix ".jpg" }}
+  {{ $thumb := printf "/img/cars/thumbs/%s.webp" $b }}
+  {{ $ok := fileExists (printf "static%s" $thumb) }}
+  <span class="mc-ph"{{ with index site.Data.cars.imgmeta $b }} style="{{ printf "background-image:url(%s)" . | safeCSS }}"{{ end }}><img class="mc-img" src="{{ cond $ok $thumb . }}" alt="" width="480" height="288" loading="lazy" decoding="async"></span>
+  {{ end }}
   <span class="mc-top">
     <span class="seg seg-{{ $seg }}">{{ index site.Data.cars.labels.segment $seg }}</span>
     {{ if eq .Params.era "historic" }}<span class="era-tag">歷史名車</span>{{ end }}

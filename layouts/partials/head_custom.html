@@ -8,6 +8,7 @@
 :root{--accent:{{ $s.accent | default $pre.accent }};--ink:{{ $pre.ink }};--line:{{ $pre.line }};--bg:{{ $pre.bg }};--card:{{ $pre.card }};--radius:{{ index $p.radius $rad | default "12px" }};}
 </style>
 <style id="site-font">{{ with index $p.fonts $fnt }}html body, html .cars-page{font-family:{{ . | safeCSS }};}{{ end }}</style>
+<script>document.documentElement.classList.add("js");</script>
 <script>
 (function () {
   var P = {{ $p | jsonify | safeJS }};
