@@ -1,11 +1,11 @@
 # 東京手札內容後台（Sveltia CMS）
 # 登入：開 /admin/ → 「使用權杖登入」→ 貼上自己的 GitHub fine-grained token
 #       （只選 atsushigo/blog；權限 Contents: Read and write）
-# 儲存＝直接 commit 到下面的 branch；Vercel 會自動重新部署。
+# 儲存＝直接 commit 到下面的 branch（main＝正式站，Vercel 會自動重新部署）。
 backend:
   name: github
   repo: atsushigo/blog
-  branch: feat/cars        # 合併到 main 後改成 main
+  branch: main
 
 locale: zh-Hant
 site_url: https://blog-two-roan-59.vercel.app

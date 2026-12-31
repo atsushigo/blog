@@ -4,5 +4,22 @@
       "HUGO_VERSION": "0.124.0"
     }
   },
-  "buildCommand": "if [ \"$VERCEL_ENV\" = \"production\" ]; then hugo --gc --minify; else hugo --gc --minify -b \"https://$VERCEL_URL/\"; fi"
+  "buildCommand": "if [ \"$VERCEL_ENV\" = \"production\" ]; then hugo --gc --minify; else hugo --gc --minify -b \"https://$VERCEL_URL/\"; fi",
+  "redirects": [
+    {
+      "source": "/post/:path*",
+      "destination": "/makers/",
+      "permanent": false
+    },
+    {
+      "source": "/notes/:path*",
+      "destination": "/makers/",
+      "permanent": false
+    },
+    {
+      "source": "/collections/:path*",
+      "destination": "/makers/",
+      "permanent": false
+    }
+  ]
 }
