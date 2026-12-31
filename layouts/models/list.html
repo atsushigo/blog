@@ -4,18 +4,28 @@
 {{ $models := .RegularPages }}
 <div class="container cars-page nav-pad" role="main">
   <h1 class="page-title">{{ .Title }} <small class="muted">（{{ len $models }}）</small></h1>
-  <p class="lead-text">{{ .Params.description }}。可用分類、時代或關鍵字篩選。</p>
+  <p class="lead-text">{{ .Params.description }}。可用分類、時代、廠牌或關鍵字篩選，條件可以一起用。</p>
 
   <div class="model-tools">
     <input type="search" id="mq" class="form-control" placeholder="搜尋車款（例：Prius、輕自動車、跑車）" aria-label="搜尋車款">
-    <div class="filterbar" id="seg-bar">
-      <button type="button" class="active" data-value="all">全部分類</button>
-      {{ range $models.GroupByParam "segment" }}<button type="button" data-value="{{ .Key }}">{{ index $lab.segment .Key }} {{ len .Pages }}</button>{{ end }}
+    <div class="fb-row"><span class="fb-label">分類</span>
+      <div class="filterbar" id="seg-bar">
+        <button type="button" class="active" data-value="all">全部</button>
+        {{ range $models.GroupByParam "segment" }}<button type="button" data-value="{{ .Key }}" data-label="{{ index $lab.segment .Key }}">{{ index $lab.segment .Key }} <i>{{ len .Pages }}</i></button>{{ end }}
+      </div>
     </div>
-    <div class="filterbar" id="era-bar">
-      <button type="button" class="active" data-value="all">全部時代</button>
-      <button type="button" data-value="current">現行</button>
-      <button type="button" data-value="historic">歷史名車</button>
+    <div class="fb-row"><span class="fb-label">時代</span>
+      <div class="filterbar" id="era-bar">
+        <button type="button" class="active" data-value="all">全部</button>
+        <button type="button" data-value="current" data-label="現行">現行 <i></i></button>
+        <button type="button" data-value="historic" data-label="歷史名車">歷史名車 <i></i></button>
+      </div>
+    </div>
+    <div class="fb-row"><span class="fb-label">廠牌</span>
+      <div class="filterbar" id="maker-bar">
+        <button type="button" class="active" data-value="all">全部</button>
+        {{ range (site.GetPage "/makers").RegularPages.ByWeight }}{{ $ms := where $models "Params.maker" .Params.slug }}{{ if $ms }}<button type="button" data-value="{{ .Params.slug }}" data-label="{{ replaceRE "（.*）" "" .Title }}">{{ replaceRE "（.*）" "" .Title }} <i>{{ len $ms }}</i></button>{{ end }}{{ end }}
+      </div>
     </div>
     <p id="model-count" class="muted"></p>
   </div>
@@ -31,6 +41,7 @@
     {{ end }}
   {{ end }}
   </div>
+  <button type="button" class="to-filter" id="to-filter" hidden>↑ 回到篩選</button>
   <p id="model-empty" class="muted" hidden>沒有符合條件的車款。</p>
 </div>
 {{ end }}
@@ -38,30 +49,60 @@
 {{ define "footer" }}
 <script>
 (function () {
-  var st = { seg: 'all', era: 'all', q: '' };
+  var st = { seg: 'all', era: 'all', maker: 'all', q: '' };
+  var KEYS = { seg: 'seg-bar', era: 'era-bar', maker: 'maker-bar' };
   var cards = document.querySelectorAll('.model-card'), groups = document.querySelectorAll('[data-group]');
+  function match(c, skip) {
+    return (skip === 'seg' || st.seg === 'all' || c.dataset.seg === st.seg) &&
+           (skip === 'era' || st.era === 'all' || c.dataset.era === st.era) &&
+           (skip === 'maker' || st.maker === 'all' || c.dataset.maker === st.maker) &&
+           (!st.q || c.dataset.text.indexOf(st.q) > -1);
+  }
   function apply() {
     var shown = 0;
-    cards.forEach(function (c) {
-      var ok = (st.seg === 'all' || c.dataset.seg === st.seg) && (st.era === 'all' || c.dataset.era === st.era) &&
-               (!st.q || c.dataset.text.indexOf(st.q) > -1);
-      c.hidden = !ok; if (ok) shown++;
-    });
+    cards.forEach(function (c) { var ok = match(c); c.hidden = !ok; if (ok) shown++; });
     groups.forEach(function (g) { g.hidden = !g.querySelector('.model-card:not([hidden])'); });
+    // 每個按鈕後面的數字＝「套用其他條件後」選它會剩幾款；剩 0 款的按鈕變淡
+    Object.keys(KEYS).forEach(function (k) {
+      document.querySelectorAll('#' + KEYS[k] + ' button[data-label]').forEach(function (b) {
+        var n = 0; cards.forEach(function (c) { if (match(c, k) && c.dataset[k] === b.dataset.value) n++; });
+        b.querySelector('i').textContent = n; b.classList.toggle('zero', n === 0 && st[k] !== b.dataset.value);
+      });
+    });
     document.getElementById('model-count').textContent = '顯示 ' + shown + ' / ' + cards.length + ' 款';
     document.getElementById('model-empty').hidden = shown > 0;
+    var u = new URLSearchParams();
+    ['seg', 'era', 'maker'].forEach(function (k) { if (st[k] !== 'all') u.set(k, st[k]); });
+    if (st.q) u.set('q', st.q);
+    history.replaceState(null, '', location.pathname + (u.toString() ? '?' + u : ''));
   }
-  function bar(id, key) {
-    var el = document.getElementById(id);
+  function setBar(k, v) {
+    var el = document.getElementById(KEYS[k]);
+    var hit = el.querySelector('button[data-value="' + v + '"]') || el.querySelector('button[data-value="all"]');
+    st[k] = hit.dataset.value;
+    el.querySelectorAll('button').forEach(function (x) { x.classList.toggle('active', x === hit); x.setAttribute('aria-pressed', x === hit); });
+    return hit;
+  }
+  Object.keys(KEYS).forEach(function (k) {
+    var el = document.getElementById(KEYS[k]);
     el.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
-      el.querySelectorAll('button').forEach(function (x) { x.classList.toggle('active', x === b); x.setAttribute('aria-pressed', x === b); });
-      st[key] = b.dataset.value; apply();
+      setBar(k, b.dataset.value); apply();
     });
-  }
-  bar('seg-bar', 'seg'); bar('era-bar', 'era');
-  document.getElementById('mq').addEventListener('input', function (e) { st.q = e.target.value.trim().toLowerCase(); apply(); });
+  });
+  var qEl = document.getElementById('mq');
+  qEl.addEventListener('input', function (e) { st.q = e.target.value.trim().toLowerCase(); apply(); });
+  // 網址帶條件進來（例如 /models/?maker=toyota）就直接套用，也方便分享
+  var p = new URLSearchParams(location.search);
+  Object.keys(KEYS).forEach(function (k) { if (p.get(k)) { var b = setBar(k, p.get(k)); if (b.scrollIntoView) b.parentNode.scrollLeft = Math.max(0, b.offsetLeft - 40); } });
+  if (p.get('q')) { qEl.value = p.get('q'); st.q = qEl.value.trim().toLowerCase(); }
   apply();
+  // 往下捲、看不到篩選區時，出現「回到篩選」按鈕
+  var tools = document.querySelector('.model-tools'), btn = document.getElementById('to-filter');
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (en) { btn.hidden = en[0].isIntersecting; }).observe(tools);
+  }
+  btn.addEventListener('click', function () { tools.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
 })();
 </script>
 {{ end }}

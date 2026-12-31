@@ -1,5 +1,5 @@
 {{ $seg := .Params.segment }}
-<a class="model-card" href="{{ .RelPermalink }}" data-seg="{{ $seg }}" data-era="{{ .Params.era }}"
+<a class="model-card" href="{{ .RelPermalink }}" data-seg="{{ $seg }}" data-era="{{ .Params.era }}" data-maker="{{ .Params.maker }}"
    data-text="{{ printf "%s %s %s %s" .Params.name_en .Params.name_ja .Params.series_zh .Params.why_known_zh | lower }}">
   {{ with .Params.image }}
   {{ $b := path.Base . | strings.TrimSuffix ".jpg" }}

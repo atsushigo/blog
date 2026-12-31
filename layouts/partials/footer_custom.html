@@ -8,3 +8,19 @@
   });
 })();
 </script>
+<script>
+/* 手機：關係卡的備註太長時，點一下展開／收合 */
+(function () {
+  var mq = window.matchMedia('(max-width: 640px)');
+  var rows = document.querySelectorAll('.rel-table tbody tr');
+  if (!rows.length) return;
+  function mark() {
+    rows.forEach(function (tr) {
+      var td = tr.children[4]; if (!td) return;
+      tr.classList.toggle('clamped', mq.matches && (tr.classList.contains('open') || td.scrollHeight > td.clientHeight + 2));
+    });
+  }
+  rows.forEach(function (tr) { tr.addEventListener('click', function (e) { if (!mq.matches || e.target.closest('a')) return; if (tr.classList.contains('clamped')) tr.classList.toggle('open'); }); });
+  window.addEventListener('load', mark); mq.addEventListener('change', mark); mark();
+})();
+</script>

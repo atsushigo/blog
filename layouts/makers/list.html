@@ -17,13 +17,13 @@
         {{ $ev := 0 }}{{ with index site.Data.cars.timelines .Params.slug }}{{ $ev = len .events }}{{ end }}
         <a class="maker-card grp-{{ $g }}{{ if eq .Params.status "defunct" }} defunct{{ end }}" href="{{ .RelPermalink }}">
           <strong>{{ .Title }}</strong>
-          <span class="mk-en">{{ .Params.name_en }}</span>
+          {{ if not (strings.Contains .Title .Params.name_en) }}<span class="mk-en">{{ .Params.name_en }}</span>{{ end }}
           <span class="mk-meta">
             <span class="pill">{{ index $lab.maker_type .Params.maker_type }}</span>
             {{ if ne .Params.status "active" }}<span class="pill st-{{ .Params.status }}">{{ index $lab.status .Params.status }}</span>{{ end }}
             <span>成立 {{ substr .Params.founded 0 4 }}</span>
           </span>
-          <span class="mk-count">{{ $n }} 款車 · {{ $ev }} 筆大事</span>
+          <span class="mk-count"><span class="mk-n">{{ $n }} 款車</span><span class="mk-e">{{ $ev }} 筆大事</span></span>
         </a>
         {{ end }}
       </div>

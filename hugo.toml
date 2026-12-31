@@ -1,7 +1,7 @@
 baseURL = 'https://blog-two-roan-59.vercel.app/'
 languageCode = 'zh-TW'
 defaultContentLanguage = 'zh-TW'
-title = '東京手札'
+title = '日本車圖鑑'
 theme = 'lightbi-hugo'
 
 metaDataFormat = "yaml"
@@ -40,10 +40,10 @@ lastmod = false
 rss = false
 pagination = "10"
 hideAuthor = false
-homeTitle = "東京手札"
-subtitle = "日本車廠與車款圖鑑"
+homeTitle = "日本車圖鑑"
+subtitle = "車廠・車款・誰跟誰有關，一次查清楚"
 description = "整理日本路上常見的車廠、品牌關係、時間線與車款。資料附來源，以學術與調查為目的。"
-authorInfo = "我是車車小幫手，一個住在東京手札裡的虛擬小幫手，負責整理日本常見的車廠與車款。"
+authorInfo = "我是車車小幫手，一個住在日本車圖鑑裡的虛擬小幫手，負責整理日本常見的車廠與車款。"
 previewCardImagePlacement = "none"
 
 [Author]
