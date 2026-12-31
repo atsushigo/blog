@@ -1,0 +1,63 @@
+{{ define "main" }}
+{{ $lab := site.Data.cars.labels }}
+{{ $maker := site.GetPage (printf "/makers/%s" .Params.maker) }}
+{{ $gens := .Params.generations }}
+{{ $minY := 9999 }}
+{{ range $gens }}{{ $y := int (substr (string .years) 0 4) }}{{ if and (gt $y 0) (lt $y $minY) }}{{ $minY = $y }}{{ end }}{{ end }}
+{{ $span := sub 2026 $minY }}{{ if lt $span 1 }}{{ $span = 1 }}{{ end }}
+<div class="container cars-page" role="main">
+
+  <section class="info-card">
+    <dl>
+      <div><dt>車廠</dt><dd>{{ with $maker }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</dd></div>
+      <div><dt>系列</dt><dd>{{ range .Params.series }}<a href="/series/{{ . }}/">{{ $.Params.series_zh }}</a>{{ end }}</dd></div>
+      <div><dt>分類</dt><dd><a class="seg seg-{{ .Params.segment }}" href="/segments/{{ .Params.segment }}/">{{ index $lab.segment .Params.segment }}</a></dd></div>
+      <div><dt>首次登場</dt><dd>{{ .Params.debut }}</dd></div>
+      <div><dt>定位</dt><dd><span class="pill">{{ index $lab.era .Params.era }}</span></dd></div>
+      {{ with .Params.related_models }}<div><dt>GR 版本</dt><dd>{{ range . }}{{ $r := site.GetPage (printf "/models/%s" .) }}{{ with $r }}<a href="{{ .RelPermalink }}">{{ .Params.name_en }}</a> {{ end }}{{ end }}</dd></div>{{ end }}
+    </dl>
+  </section>
+
+  <p class="why-callout"><span>為什麼在日本常見／有名</span>{{ .Params.why_known_zh }}</p>
+
+  {{ if $gens }}
+  <section class="cars-section" id="generations">
+    <h2>世代</h2>
+    <div class="gen-chart" aria-label="世代年份圖">
+      {{ range $gens }}
+        {{ $parts := split (string .years) "～" }}
+        {{ $s := int (substr (index $parts 0) 0 4) }}
+        {{ $e := 2026 }}{{ if and (gt (len $parts) 1) (index $parts 1) }}{{ $e = int (substr (index $parts 1) 0 4) }}{{ end }}
+        {{ if gt $s 0 }}
+        <div class="gen-row">
+          <span class="gen-code">{{ .code }}</span>
+          <span class="gen-track"><i style="left: {{ div (mul (sub $s $minY) 100.0) $span }}%; width: {{ cond (gt (sub $e $s) 0) (div (mul (sub $e $s) 100.0) $span) 1.5 }}%"></i></span>
+          <span class="gen-years">{{ .years }}</span>
+        </div>
+        {{ end }}
+      {{ end }}
+      <div class="gen-axis"><span>{{ $minY }}</span><span>2026</span></div>
+    </div>
+    <div class="table-responsive">
+    <table class="table cars-table">
+      <thead><tr><th>世代</th><th>年份</th><th>備註</th></tr></thead>
+      <tbody>{{ range $gens }}<tr><td class="nowrap">{{ .code }}</td><td class="nowrap">{{ .years }}</td><td>{{ .note }}</td></tr>{{ end }}</tbody>
+    </table>
+    </div>
+  </section>
+  {{ end }}
+
+  {{ with .Content }}<article class="blog-post cars-intro">{{ . }}</article>{{ end }}
+  {{ partial "cars/opinions.html" . }}
+  {{ partial "cars/sources.html" . }}
+
+  {{ $same := where (where site.RegularPages "Section" "models") "Params.series" "intersect" .Params.series }}
+  {{ $same = where $same "Permalink" "ne" .Permalink }}
+  {{ if $same }}
+  <section class="cars-section">
+    <h2>同系列車款</h2>
+    <div class="model-grid">{{ range $same }}{{ partial "cars/model-card.html" . }}{{ end }}</div>
+  </section>
+  {{ end }}
+</div>
+{{ end }}

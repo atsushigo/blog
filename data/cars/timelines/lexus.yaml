@@ -1,0 +1,167 @@
+- date: "1987-08-24"
+  type: founding
+  title_zh: "Toyota 宣布設立 Lexus 高級通路"
+  detail_zh: "官方年表記載此日宣布於美國建立第二銷售通路（即後來的 Lexus），為品牌誕生起點。"
+  sources:
+    - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1981.html
+  confidence: high
+- date: "1989-01"
+  type: brand_launch
+  title_zh: "LS 400 於底特律車展首演"
+  detail_zh: "Lexus 以 LS 400 與 ES 250 兩款房車亮相；商標糾紛使發表一度受阻，後獲准展出。"
+  models: [lexus-ls, lexus-es]
+  sources:
+    - https://pressroom.lexus.com/history-lexus/
+    - https://automotivehistory.org/?p=30567
+  confidence: medium
+- date: "1989-09"
+  type: brand_launch
+  title_zh: "Lexus 於美國正式開賣"
+  detail_zh: "美國經銷店開始販售 LS 400 與 ES 250（日文維基記 8 月、Toyota 官方年表記 9 月，來源不一致）。"
+  models: [lexus-ls, lexus-es]
+  sources:
+    - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1981.html
+    - https://ja.wikipedia.org/wiki/レクサス・LS
+  confidence: medium
+- date: "1989-10"
+  type: model_launch
+  title_zh: "日本以 Celsior 之名銷售初代 LS"
+  detail_zh: "LS 400 在日本以 Toyota Celsior（UCF10）上市，當時日本尚無 Lexus 品牌。"
+  models: [lexus-ls]
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス・LS
+  confidence: high
+- date: "1998-03"
+  type: model_launch
+  title_zh: "RX 初代（XU10）上市"
+  detail_zh: "首創豪華跨界休旅概念，日本以 Toyota Harrier 名義銷售。"
+  models: [lexus-rx]
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス・RX
+  confidence: medium
+- date: "2003-02"
+  type: milestone
+  title_zh: "Toyota 正式宣布在日本導入 Lexus"
+  detail_zh: "日文維基記載 2003 年 2 月公布日本導入計畫。"
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス
+  confidence: medium
+- date: "2005-08-30"
+  type: brand_launch
+  title_zh: "Lexus 日本經銷網開業"
+  detail_zh: "日本開始 Lexus 品牌銷售，初期車種為 GS、IS、SC。"
+  sources:
+    - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/2001.html
+    - https://ja.wikipedia.org/wiki/レクサス
+  confidence: high
+- date: "2006-09"
+  type: model_launch
+  title_zh: "第四代 LS 在日本作為 Lexus 銷售"
+  detail_zh: "LS460 起日本旗艦房車正式改以 Lexus LS 名義上市，Celsior 之名走入歷史。"
+  models: [lexus-ls]
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス・LS
+  confidence: medium
+- date: "2009-01"
+  type: model_launch
+  title_zh: "第三代 RX 在日本以 Lexus 名義上市"
+  detail_zh: "日本首度以 Lexus RX 銷售，並設定 RX450h 油電版。"
+  models: [lexus-rx]
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス・RX
+    - https://ja.wikipedia.org/wiki/トヨタ・ハリアー
+  confidence: medium
+- date: "2010-12"
+  type: model_launch
+  title_zh: "LFA 開始量產"
+  detail_zh: "限量 500 台、手工打造、4.8L V10（與 Yamaha 共同開發），2012 年 12 月結束生產。"
+  models: [lexus-lfa]
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス・LFA
+  confidence: high
+- date: "2012-06"
+  type: milestone
+  title_zh: "組織改組為 Lexus International"
+  detail_zh: "品牌總部機能強化；2013-04 起由豐田章男社長親任 Lexus International 事業負責人。"
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス
+  confidence: medium
+- date: "2014-07"
+  type: model_launch
+  title_zh: "NX 上市"
+  detail_zh: "Lexus 首款中型渦輪 SUV，後成為日本與全球主力車款。"
+  models: [lexus-nx]
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス・NX
+  confidence: high
+- date: "2017-03-16"
+  type: model_launch
+  title_zh: "LC 上市"
+  detail_zh: "旗艦雙門跑車 LC500h 先行發售，LC500 於 4 月 13 日跟進。"
+  models: [lexus-lc]
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス・LC
+  confidence: high
+- date: "2018-10-24"
+  type: model_launch
+  title_zh: "ES 首次作為 Lexus 在日本銷售"
+  detail_zh: "第七代 ES300h 日本發售，前身為 Toyota Windom。"
+  models: [lexus-es]
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス・ES
+  confidence: high
+- date: "2018-11"
+  type: model_launch
+  title_zh: "UX 上市"
+  detail_zh: "入門級跨界休旅，2020 年追加首款純電車 UX300e。"
+  models: [lexus-ux]
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス・UX
+  confidence: high
+- date: "2023-12"
+  type: model_launch
+  title_zh: "LBX 日本上市"
+  detail_zh: "2023-06-05 米蘭世界首演，12 月日本開賣，為品牌最小 SUV；2024 年追加 Morizo RR。"
+  models: [lexus-lbx]
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス・LBX
+  confidence: high
+- date: "2023-12"
+  type: model_launch
+  title_zh: "第二代 LM 日本發售"
+  detail_zh: "2023-10-19 公布，年底發售，為以 Alphard 為基礎的豪華 MPV。"
+  models: [lexus-lm]
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス・LM
+  confidence: high
+- date: "2025-04-03"
+  type: model_launch
+  title_zh: "GX 首度在日本銷售"
+  detail_zh: "第三代 GX550 為歷代首次導入日本。"
+  models: [lexus-gx]
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス・GX
+  confidence: high
+- date: "2025-10-13"
+  type: milestone
+  title_zh: "Toyota 集團品牌重新定義，Century 獨立"
+  detail_zh: "Century 脫離 Toyota 品牌、定位在 Lexus 之上；Lexus 提出新概念「DISCOVER」。"
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス
+  confidence: medium
+- date: "2025-12"
+  type: model_launch
+  title_zh: "發表純電 LFA 概念車"
+  detail_zh: "與 GR GT 同期亮相；是否量產尚未確認。"
+  models: [lexus-lfa]
+  sources:
+    - https://www.cars.com/articles/toyota-lexus-debut-upcoming-gr-gt-lfa-concept-supercar-duo-519344
+  confidence: medium
+- date: "2026-08-26"
+  type: exit
+  title_zh: "LC 結束生產"
+  detail_zh: "日文維基記載 LC 於 2026-08-26 停產（待官方確認）。"
+  models: [lexus-lc]
+  sources:
+    - https://ja.wikipedia.org/wiki/レクサス・LC
+  confidence: low

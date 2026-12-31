@@ -1,0 +1,69 @@
+# Infiniti (slug: infiniti) timeline
+- date: "1989-11-08"
+  type: brand_launch
+  title_zh: Infiniti 於美國創立，推出 Q45 與 M30
+  detail_zh: 日產的高級品牌首批車款為旗艦 Q45 與雙門 M30；Q45 在日本以「日產 Infiniti Q45」經 Prince 店銷售。
+  models: [infiniti-q45]
+  sources:
+    - https://en.wikipedia.org/wiki/Infiniti
+    - https://en.wikipedia.org/wiki/Infiniti_Q45
+  confidence: high
+- date: "1990-09"
+  type: model_launch
+  title_zh: 小型房車 G20 登場
+  detail_zh: Infiniti 第二款車型，以入門房車擴充產品線。
+  sources:
+    - https://en.wikipedia.org/wiki/Infiniti
+  confidence: medium
+- date: "2002"
+  type: model_launch
+  title_zh: G35 登場（日本名 Skyline）
+  detail_zh: 以 V35 Skyline 為基礎，2003 年獲 Motor Trend 年度風雲車，確立品牌運動定位。
+  models: [infiniti-q50]
+  sources:
+    - https://en.wikipedia.org/wiki/Infiniti
+  confidence: medium
+- date: "2003"
+  type: model_launch
+  title_zh: 跑旅 SUV FX35／FX45 登場
+  detail_zh: FX 系列為品牌早期代表性的運動休旅車。
+  sources:
+    - https://en.wikipedia.org/wiki/Infiniti
+  confidence: medium
+- date: "2008"
+  type: milestone
+  title_zh: 正式進軍歐洲市場
+  detail_zh: 2008 年 3 月日內瓦車展亮相，同年年底在歐洲正式開賣。
+  sources:
+    - https://en.wikipedia.org/wiki/Infiniti
+  confidence: medium
+- date: "2012"
+  type: milestone
+  title_zh: 全球總部由橫濱遷至香港
+  detail_zh: 品牌總部移往香港，由 Johan de Nysschen 出任品牌負責人。
+  sources:
+    - https://en.wikipedia.org/wiki/Infiniti
+  confidence: medium
+- date: "2013"
+  type: milestone
+  title_zh: 全車系改為 Q／QX 命名
+  detail_zh: M 改名 Q70、G 房車改名 Q50、QX56 改名 QX80。
+  models: [infiniti-q50, infiniti-qx80]
+  sources:
+    - https://en.wikipedia.org/wiki/Infiniti
+  confidence: high
+- date: "2019"
+  type: exit
+  title_zh: 退出西歐、澳紐市場，總部遷回橫濱
+  detail_zh: 3 月宣布退出西歐，9 月 3 日宣布退出澳洲與紐西蘭，Sunderland 廠停止 Infiniti 組裝，總部同年遷回橫濱；2020 年另退出韓國、香港等市場。
+  sources:
+    - https://en.wikipedia.org/wiki/Infiniti
+  confidence: high
+- date: "2024-08"
+  type: milestone
+  title_zh: Q50 停產，車系僅剩 SUV
+  detail_zh: 長壽房車 Q50 停產後，Infiniti 全面轉為 SUV 陣容。
+  models: [infiniti-q50]
+  sources:
+    - https://en.wikipedia.org/wiki/Infiniti
+  confidence: high

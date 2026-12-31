@@ -1,0 +1,36 @@
+{{/* 此車廠相關的資本／品牌關係表。context = 車廠頁 */}}
+{{ $slug := .Params.slug }}
+{{ $mine := slice }}
+{{ range site.Data.cars.relationships }}
+  {{ if and (or (eq .from $slug) (eq .to $slug)) (ne .relation "alliance") }}{{ $mine = $mine | append . }}{{ end }}
+{{ end }}
+{{ $ali := slice }}
+{{ range site.Data.cars.relationships }}
+  {{ if and (or (eq .from $slug) (eq .to $slug)) (eq .relation "alliance") (not .until) }}{{ $ali = $ali | append . }}{{ end }}
+{{ end }}
+{{ if or $mine $ali }}
+<section class="cars-section" id="relations">
+  <h2>與其他車廠的關係</h2>
+  {{ $head := `<thead><tr><th>對象</th><th>關係</th><th>比例</th><th>期間</th><th>說明</th></tr></thead>` | safeHTML }}
+  {{ $cur := slice }}{{ $past := slice }}
+  {{ range sort $mine "since" "desc" }}{{ if .until }}{{ $past = $past | append . }}{{ else }}{{ $cur = $cur | append . }}{{ end }}{{ end }}
+  {{ if $cur }}
+  <div class="table-responsive"><table class="table cars-table rel-table">{{ $head }}<tbody>
+    {{ range $cur }}{{ partial "cars/relrow.html" (dict "r" . "slug" $slug) }}{{ end }}
+  </tbody></table></div>
+  {{ end }}
+  {{ if $past }}
+  <details class="past-details"><summary>過去的關係（{{ len $past }}）</summary>
+    <div class="table-responsive"><table class="table cars-table rel-table">{{ $head }}<tbody>
+      {{ range $past }}{{ partial "cars/relrow.html" (dict "r" . "slug" $slug) }}{{ end }}
+    </tbody></table></div>
+  </details>
+  {{ end }}
+  {{ if $ali }}
+  {{ $seen := slice }}
+  <p class="ali-line"><strong>現行聯盟／合作：</strong>
+    {{ range $ali }}{{ $o := cond (eq .from $slug) .to .from }}{{ if not (in $seen $o) }}{{ $seen = $seen | append $o }}{{ if gt (len $seen) 1 }}、{{ end }}{{ partial "cars/name.html" $o }}{{ end }}{{ end }}
+  </p>
+  {{ end }}
+</section>
+{{ end }}

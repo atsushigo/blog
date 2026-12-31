@@ -1,0 +1,150 @@
+- date: "1910"
+  type: founding
+  title_zh: "源流：東京瓦斯電氣工業創業"
+  detail_zh: "日野自動車的源流可追溯到 1910 年創業的東京瓦斯電氣工業（瓦斯電），1918 年已造過 2 噸卡車。"
+  sources:
+    - https://the-shashi.com/tse/7205/chapter-1/
+    - https://ja.wikipedia.org/wiki/日野自動車
+  confidence: medium
+- date: "1942-05-01"
+  type: split
+  title_zh: "日野重工業成立"
+  detail_zh: "戰時體制下，由 Diesel 自動車工業（Isuzu 前身）分出特殊車輛部門，成立日野重工業，為現今 Hino 的直接前身。"
+  sources:
+    - https://en.wikipedia.org/wiki/Hino_Motors
+    - https://ja.wikipedia.org/wiki/日野自動車
+  confidence: medium
+- date: "1946"
+  type: milestone
+  title_zh: "改名日野產業，轉向民需"
+  detail_zh: "1948 年改稱日野 Diesel 工業，1959 年改稱日野自動車工業。"
+  sources:
+    - https://ja.wikipedia.org/wiki/日野自動車
+  confidence: high
+- date: "1953"
+  type: alliance
+  title_zh: "取得 Renault 4CV 授權生產"
+  detail_zh: "開啟乘用車事業，之後自研 Contessa、Briska 等車款。"
+  sources:
+    - https://ja.wikipedia.org/wiki/日野自動車
+  confidence: high
+- date: "1964-07"
+  type: model_launch
+  title_zh: "初代 Ranger（KM300）發售"
+  detail_zh: "中型卡車 Ranger 系列起點，海外稱 500 Series。"
+  models: [hino-ranger]
+  sources:
+    - https://ja.wikipedia.org/wiki/日野・レンジャー
+  confidence: high
+- date: "1966-10-15"
+  type: alliance
+  title_zh: "與 Toyota 業務提攜"
+  detail_zh: "Toyota、Toyota 銷售、Hino 與 Hino 銷售公司宣布業務提攜。"
+  sources:
+    - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1961.html
+  confidence: high
+- date: "1967"
+  type: exit
+  title_zh: "退出乘用車市場"
+  detail_zh: "結束 Contessa、Briska 系乘用車，專心商用車與巴士。"
+  sources:
+    - https://ja.wikipedia.org/wiki/日野自動車
+  confidence: high
+- date: "1992-05"
+  type: model_launch
+  title_zh: "Super Dolphin Profia 發售"
+  detail_zh: "大型卡車旗艦；2003 年起簡稱 Profia，海外稱 700 Series。"
+  models: [hino-profia]
+  sources:
+    - https://ja.wikipedia.org/wiki/日野・プロフィア
+  confidence: high
+- date: "1999-05"
+  type: model_launch
+  title_zh: "初代 Dutro 發售"
+  detail_zh: "小型卡車，與 Toyota Dyna／ToyoAce 為姊妹車；2003-11 追加首款 2 噸級油電卡車。"
+  models: [hino-dutro]
+  sources:
+    - https://ja.wikipedia.org/wiki/日野・デュトロ
+  confidence: high
+- date: "1999-10"
+  type: merger
+  title_zh: "Hino 與銷售公司合併"
+  detail_zh: "Hino Motors 與 Hino Motor Sales 合併成立新 Hino Motors。"
+  sources:
+    - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1991.html
+  confidence: high
+- date: "2001-08-30"
+  type: acquisition
+  title_zh: "Toyota 取得過半股權，Hino 成為子公司"
+  detail_zh: "透過第三方配股取得過半股份。"
+  sources:
+    - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/2001.html
+  confidence: high
+- date: "2017-04"
+  type: model_launch
+  title_zh: "第三代 Profia 發售"
+  detail_zh: "現行 Profia；2026-07 做過小改款。"
+  models: [hino-profia]
+  sources:
+    - https://ja.wikipedia.org/wiki/日野・プロフィア
+  confidence: medium
+- date: "2021-03-24"
+  type: alliance
+  title_zh: "Toyota、Isuzu、Hino 共同成立 CJPT"
+  detail_zh: "CJPT（Commercial Japan Partnership Technologies）資本額 1,000 萬日圓，Toyota 80%、Isuzu 與 Hino 各 10%，2021-04-01 開始營運。"
+  sources:
+    - https://global.toyota/en/newsroom/corporate/34957217.html
+  confidence: high
+- date: "2022-03"
+  type: scandal
+  title_zh: "引擎排放認證數據造假曝光"
+  detail_zh: "多款引擎出貨停止、型式指定被撤銷；2022-08 被逐出 CJPT，2023-10 重新加入。"
+  sources:
+    - https://ja.wikipedia.org/wiki/日野自動車
+  confidence: high
+- date: "2023-05"
+  type: merger
+  title_zh: "與 Mitsubishi Fuso 宣布經營統合基本合意"
+  detail_zh: "Daimler Truck 與 Toyota 於 2023 年 5 月宣布將 Mitsubishi Fuso 與 Hino 對等統合（確切日期未查證）；此時尚非完成合併。"
+  sources:
+    - https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-affiliate-mitsubishi-fuso-and-hino-motors-with-updates-on-the-integration-53230624
+    - https://ja.wikipedia.org/wiki/日野自動車
+  confidence: high
+- date: "2025-01-15"
+  type: scandal
+  title_zh: "與美國就排放造假達成 16 億美元和解"
+  detail_zh: "Hino 認罪並支付刑事罰金 5.2176 億美元、沒收 10.87 億美元與民事罰款等，合計逾 16 億美元；2025-03-19 法院判決。"
+  sources:
+    - https://www.justice.gov/opa/pr/hino-motors-toyota-subsidiary-agrees-plead-guilty-and-pay-over-16b-resolve-emissions-fraud
+    - https://epa.gov/newsreleases/court-sentences-hino-motors-ltd-toyota-subsidiary-and-imposes-over-16b-penalties
+  confidence: high
+- date: "2025-06-10"
+  type: merger
+  title_zh: "簽署最終統合協議"
+  detail_zh: "Toyota 與 Daimler Truck 各計畫持有新控股公司 25%，其餘為公眾持股，目標 2026 年 4 月營運。"
+  sources:
+    - https://global.toyota/en/newsroom/corporate/42912574.html
+  confidence: high
+- date: "2025-10"
+  type: merger
+  title_zh: "控股公司名稱公布為 ARCHION"
+  detail_zh: "Hino 與 Fuso 將於 ARCHION 之下統合（日文維基記 2025-10 公布名稱）。"
+  sources:
+    - https://ja.wikipedia.org/wiki/日野自動車
+    - https://www.electrive.com/2025/10/13/fuso-and-hino-to-unite-under-new-holding-archion
+  confidence: high
+- date: "2026-03-30"
+  type: exit
+  title_zh: "Hino 自東證 Prime 下市"
+  detail_zh: "為加入 ARCHION 而終止上市。"
+  sources:
+    - https://ja.wikipedia.org/wiki/日野自動車
+  confidence: high
+- date: "2026-04-01"
+  type: merger
+  title_zh: "ARCHION 成立並掛牌，Hino 成為其 100% 子公司"
+  detail_zh: "ARCHION Corporation 在東證 Prime 掛牌（代碼 543A），CEO 為 Karl Deppen；Hino 與 Mitsubishi Fuso 保留各自品牌。"
+  sources:
+    - https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-completes-integration-of-its-subsidiary-mitsubishi-fuso-into-new-archion-corporation-53420564
+    - https://www.automotiveworld.com/news/archion-corporation-launches-as-hino-and-fuso-holding-group/
+  confidence: high

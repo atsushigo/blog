@@ -1,0 +1,12 @@
+{{ $r := .r }}{{ $slug := .slug }}{{ $lab := site.Data.cars.labels.relation }}
+{{ $fwd := eq $r.from $slug }}
+{{ $other := cond $fwd $r.to $r.from }}
+{{ $l := index $lab $r.relation }}
+<tr class="{{ if $r.until }}past{{ end }}">
+  <td>{{ partial "cars/name.html" $other }}</td>
+  <td>{{ cond $fwd $l.fwd $l.rev }}</td>
+  <td>{{ with $r.pct }}<span class="pctbar"><i style="width: {{ . }}%"></i></span><span class="pctnum">{{ . }}%</span>{{ else }}—{{ end }}</td>
+  <td class="nowrap">{{ $r.since }}{{ if $r.until }}～{{ $r.until }}{{ else if ne $r.relation "spun_off_from" }}～{{ end }}</td>
+  <td>{{ $r.note_zh }}{{ if $r.review }} <span class="badge-review" title="{{ $r.review_note_zh }}">待核</span>{{ end }}
+      {{ range first 1 $r.sources }}<a class="src-link" href="{{ . }}" target="_blank" rel="noopener noreferrer" title="來源">↗</a>{{ end }}</td>
+</tr>

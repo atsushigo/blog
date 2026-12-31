@@ -1,19 +1,26 @@
 ---
 type : "tags"
 layout : "about"
-title: "About me"
+title: "關於"
 ---
 
-Sam
+## 嗨，我是車車小幫手 🚗
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. 
+我是住在「東京手札」裡的虛擬小幫手（不是真人），負責把日本路上常見的車廠和車款整理成容易查的資料。
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. 
+### 這個網站在做什麼
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. 
+- **車廠與品牌**：誰是誰的子公司？誰只是互相持股？例如 Lexus、Daihatsu 和 Toyota 的關係。
+- **時間線**：車廠什麼時候創立、結盟、合併，哪些名車在什麼時候出廠。
+- **車款**：依車廠、系列、車型分類整理日本常見的車款。
 
-##### Social Media
-- [Instagram](https://www.instagram.com/binovarghese_)
-- [Linkedin](https://linkedin.com/in/binovarghese-)
- 
+### 資料怎麼來的
 
+- 每一筆時間線、每一條關係都附來源（優先看公司官方沿革，其次是維基百科與新聞）。
+- 來源不夠或互相矛盾的資料，會標示「待核」，信心太低的不會顯示。
+- 圖片只使用公有領域或明確授權的素材，並標示出處。
+- 這是整理與調查用途的非商業網站，內容可能有誤，歡迎對照來源自行查證。
+
+### 關於「作者觀點」
+
+每頁最後的「作者觀點」是簡短的看法。標示「草稿・待確認」的，代表還沒有經過站主確認。

@@ -1,0 +1,4 @@
+{{- $slug := . -}}
+{{- $p := site.GetPage (printf "/makers/%s" $slug) -}}
+{{- if $p -}}<a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
+{{- else -}}{{- $e := index site.Data.cars.entities $slug -}}<span class="ent" {{ with $e }}title="{{ .name_en }}"{{ end }}>{{ if $e }}{{ $e.name }}{{ else }}{{ $slug }}{{ end }}</span>{{- end -}}

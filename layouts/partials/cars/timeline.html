@@ -1,0 +1,52 @@
+{{/* context = 車廠頁。low 信心事件不顯示 */}}
+{{ $ev := index site.Data.cars.timelines .Params.slug }}
+{{ $rows := slice }}
+{{ range $ev }}{{ if ne .confidence "low" }}{{ $rows = $rows | append (merge . (dict "d" (string .date))) }}{{ end }}{{ end }}
+{{ $rows = sort $rows "d" }}
+{{ if $rows }}
+{{ $labels := site.Data.cars.labels.event_type }}
+{{ $minY := int (substr (index $rows 0).d 0 4) }}
+{{ $span := sub 2026 $minY }}{{ if lt $span 1 }}{{ $span = 1 }}{{ end }}
+<section class="cars-section" id="timeline">
+  <h2>時間線 <small class="muted">（{{ len $rows }} 筆）</small></h2>
+
+  <div class="tl-ruler" aria-hidden="true">
+    <span class="tl-ruler-line"></span>
+    {{ range $i, $r := $rows }}
+      {{ $y := int (substr $r.d 0 4) }}
+      <a href="#ev-{{ $i }}" class="tl-dot t-{{ $r.type }}" style="left: {{ div (mul (sub $y $minY) 100.0) $span }}%" title="{{ $r.d }} {{ $r.title_zh }}"></a>
+    {{ end }}
+    <span class="tl-ruler-min">{{ $minY }}</span><span class="tl-ruler-max">2026</span>
+  </div>
+
+  <div class="filterbar" data-filterbar data-target="#tl-list" data-attr="data-grp">
+    <button type="button" class="active" data-value="all">全部</button>
+    <button type="button" data-value="corporate">企業／資本</button>
+    <button type="button" data-value="brand">品牌</button>
+    <button type="button" data-value="model">車款</button>
+    <button type="button" data-value="other">其他</button>
+  </div>
+
+  <ol class="tl" id="tl-list">
+  {{ range $i, $r := $rows }}
+    {{ $grp := "other" }}
+    {{ if in (slice "founding" "split" "merger" "acquisition" "investment" "alliance" "exit") $r.type }}{{ $grp = "corporate" }}
+    {{ else if eq $r.type "brand_launch" }}{{ $grp = "brand" }}
+    {{ else if eq $r.type "model_launch" }}{{ $grp = "model" }}{{ end }}
+    <li class="tl-item t-{{ $r.type }}" id="ev-{{ $i }}" data-grp="{{ $grp }}">
+      <div class="tl-date"><b>{{ substr $r.d 0 4 }}</b>{{ if gt (len $r.d) 4 }}<small>{{ substr $r.d 4 }}</small>{{ end }}</div>
+      <div class="tl-body">
+        <span class="tl-badge t-{{ $r.type }}">{{ index $labels $r.type }}</span>
+        <strong>{{ $r.title_zh }}</strong>
+        {{ with $r.detail_zh }}<p>{{ . }}</p>{{ end }}
+        <div class="tl-foot">
+          {{ range $r.models }}{{ $m := site.GetPage (printf "/models/%s" .) }}{{ if $m }}<a class="chip" href="{{ $m.RelPermalink }}">{{ $m.Params.name_en }}</a>{{ end }}{{ end }}
+          {{ range $j, $s := first 2 $r.sources }}<a class="src-link" href="{{ $s }}" target="_blank" rel="noopener noreferrer">來源{{ if gt (len $r.sources) 1 }}{{ add $j 1 }}{{ end }}</a>{{ end }}
+          {{ if eq $r.confidence "medium" }}<span class="tag-mid" title="來源較少或需交叉比對">信心：中</span>{{ end }}
+        </div>
+      </div>
+    </li>
+  {{ end }}
+  </ol>
+</section>
+{{ end }}

@@ -1,0 +1,30 @@
+{{ define "header" }}<!-- list page: custom heading below -->{{ end }}
+{{ define "main" }}
+<div class="container cars-page nav-pad" role="main">
+  <h1 class="page-title">{{ .Title }}</h1>
+  <p class="lead-text">{{ .Params.description }}。點車廠名稱可進入詳細頁；虛線是持股，實線是子公司或品牌。</p>
+  {{ partial "cars/graph.html" . }}
+
+  <section class="cars-section">
+    <h2>怎麼看這張圖</h2>
+    <ul class="howto">
+      <li><b>子公司</b>：Toyota 持有 Daihatsu 100%，完全子公司。</li>
+      <li><b>品牌</b>：Lexus、GR 是 Toyota 自創的品牌，不是分家出去的公司。</li>
+      <li><b>持股提攜</b>：Subaru、Mazda、Suzuki、Isuzu 與 Toyota 只是互相持股，各自獨立經營。</li>
+      <li><b>聯盟</b>：日產與 Renault 互相持股，日產另持有三菱汽車的股份。</li>
+    </ul>
+  </section>
+
+  {{ $rev := slice }}
+  {{ range site.Data.cars.relationships }}{{ if .review }}{{ $rev = $rev | append . }}{{ end }}{{ end }}
+  {{ if $rev }}
+  <section class="cars-section">
+    <h2>仍待核對的數字</h2>
+    <p class="muted">以下資料來源之間有出入或尚未取得官方數字，頁面上會標示「待核」。</p>
+    <ul class="howto">
+      {{ range $rev }}<li>{{ partial "cars/name.html" .from }} → {{ partial "cars/name.html" .to }}：{{ .review_note_zh }}</li>{{ end }}
+    </ul>
+  </section>
+  {{ end }}
+</div>
+{{ end }}

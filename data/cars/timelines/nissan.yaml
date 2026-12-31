@@ -1,0 +1,181 @@
+# Nissan (slug: nissan) timeline. Research date: 2026-12-31
+- date: "1914"
+  type: model_launch
+  title_zh: 快進社製造第一輛 DAT 汽車
+  detail_zh: 橋本增治郎創立的快進社（Kwaishinsha Motor Car Works，1911 年設立）製成第一輛 DAT，名稱取自三位出資者姓氏首字母，是日後 Datsun 與日產的源頭。
+  models: []
+  sources:
+    - https://en.wikipedia.org/wiki/Nissan
+    - https://en.wikipedia.org/wiki/Datsun
+  confidence: medium
+- date: "1933-12-26"
+  type: founding
+  title_zh: 自動車製造株式會社設立（日產自動車的設立日）
+  detail_zh: 以「自動車製造株式会社」之名在橫濱設立；官方沿革與日文維基皆以此為日產法人設立日。
+  sources:
+    - https://ja.wikipedia.org/wiki/日産自動車
+    - https://en.wikipedia.org/wiki/Nissan
+  confidence: high
+- date: "1934-06-01"
+  type: milestone
+  title_zh: 改稱日產自動車株式會社
+  detail_zh: 自動車製造改名為日產自動車（Nissan Motor Co., Ltd.），英文維基的 1934 年說法與此相符。
+  sources:
+    - https://ja.wikipedia.org/wiki/日産自動車
+  confidence: high
+- date: "1957-04"
+  type: model_launch
+  title_zh: Prince Skyline 初代登場
+  detail_zh: 日產後來合併的 Prince 自動車工業推出初代 Skyline（ALSI），為日後 Skyline 與 GT-R 的起點。
+  models: [nissan-skyline]
+  sources:
+    - https://en.wikipedia.org/wiki/Nissan_Skyline
+  confidence: medium
+- date: "1966-08-01"
+  type: merger
+  title_zh: 合併 Prince 自動車工業
+  detail_zh: 日產與 Prince 自動車工業合併（1965 年 5 月先行宣布），Skyline 與 Gloria 兩大系列併入日產。
+  models: [nissan-skyline]
+  sources:
+    - https://ja.wikipedia.org/wiki/日産自動車
+    - https://en.wikipedia.org/wiki/Prince_Motor_Company
+  confidence: high
+- date: "1969"
+  type: model_launch
+  title_zh: Fairlady Z（S30，北美 Datsun 240Z）上市
+  detail_zh: Z 系列起點，在日本稱 Fairlady Z，北美以 Datsun 240Z 銷售，成為日產運動車形象代表。
+  models: [nissan-fairlady-z, datsun-240z]
+  sources:
+    - https://en.wikipedia.org/wiki/Nissan_Z
+  confidence: medium
+- date: "1989-11-08"
+  type: brand_launch
+  title_zh: 高級品牌 Infiniti 創立
+  detail_zh: Infiniti 在美國以旗艦 Q45 與雙門 M30 登場，作為日產的海外豪華品牌。
+  models: [infiniti-q45]
+  sources:
+    - https://en.wikipedia.org/wiki/Infiniti
+  confidence: high
+- date: "1999-03-27"
+  type: alliance
+  title_zh: 與 Renault 簽署資本結盟
+  detail_zh: Renault 以約 35 億美元取得日產約 36.8% 股份，Renault–Nissan Alliance 正式成立，日產自此重建財務。
+  sources:
+    - https://en.wikipedia.org/wiki/Renault%E2%80%93Nissan%E2%80%93Mitsubishi_Alliance
+    - https://ja.wikipedia.org/wiki/日産自動車
+  confidence: high
+- date: "2009-08-07"
+  type: milestone
+  title_zh: 總部由東京銀座遷往橫濱
+  detail_zh: 日產全球總部移至橫濱市西區高島的新大樓；2025 年 11 月該大樓以 970 億日圓售出並回租。
+  sources:
+    - https://ja.wikipedia.org/wiki/日産自動車
+  confidence: high
+- date: "2010-12"
+  type: model_launch
+  title_zh: 純電動車 Leaf 開始交車
+  detail_zh: 第一代 Leaf（ZE0）於 2010 年 10 月在追浜工場開始生產，12 月起在日本與美國交車，曾是全球銷量最高的電動車。
+  models: [nissan-leaf]
+  sources:
+    - https://en.wikipedia.org/wiki/Nissan_Leaf
+  confidence: high
+- date: "2011-06-01"
+  type: investment
+  title_zh: 與三菱汽車成立輕自動車合資 NMKV
+  detail_zh: 日產與三菱各出資 50% 成立 Nissan Mitsubishi Kei Vehicle（NMKV），負責輕自動車企劃，首批商品為 2013 年的 Dayz 與 eK Wagon。
+  sources:
+    - https://global.nissannews.com/ja-JP/releases/110620-01-j
+  confidence: high
+- date: "2016-10-20"
+  type: acquisition
+  title_zh: 取得三菱汽車 34% 股份成為最大股東
+  detail_zh: 三菱燃油效率數據造假事件後，日產出資約 2,370 億日圓取得三菱汽車 34% 股份，三菱加入聯盟。
+  sources:
+    - https://ja.wikipedia.org/wiki/三菱自動車工業
+    - https://kumanichi.com/articles/2039550
+  confidence: high
+- date: "2018-11-19"
+  type: scandal
+  title_zh: 會長 Carlos Ghosn 遭逮捕
+  detail_zh: 日產與三菱先後解除 Ghosn 會長職務，其後引發日產治理與聯盟關係的長期動盪。
+  sources:
+    - https://ja.wikipedia.org/wiki/日産自動車
+  confidence: high
+- date: "2023-11-08"
+  type: alliance
+  title_zh: Renault–日產新聯盟協議生效，雙方互持 15%
+  detail_zh: Renault 將所持日產 43.4% 中的 28.4% 移入法國信託、表決權中立化，雙方各持對方 15% 並可行使表決權；三菱汽車仍為聯盟成員。
+  sources:
+    - https://global.nissannews.com/en/releases/231108-03-e
+  confidence: high
+- date: "2024-11-07"
+  type: exit
+  title_zh: 三菱汽車買回日產持股約 10%
+  detail_zh: 三菱汽車以每股 460.6 日圓自日產購回 10.02% 股份，日產持股由 34.07% 降至約 24%（庫藏股註銷後約 26.67%），不再控股三菱。
+  sources:
+    - https://global.nissannews.com/en/releases/241107-03-e
+    - https://kumanichi.com/articles/2039550
+  confidence: high
+- date: "2024-12-23"
+  type: alliance
+  title_zh: 與 Honda 簽署經營統合備忘錄
+  detail_zh: 日產與 Honda 就成立共同控股公司的經營統合簽署 MOU，三菱汽車同意參與討論；據報導涉及的合計規模約 600 億美元。
+  sources:
+    - https://global.honda/en/newsroom/news/2024/c241223ceng.html
+    - https://global.nissannews.com/en/releases/241223-02-e
+    - https://ja.wikipedia.org/wiki/日産自動車
+  confidence: medium
+- date: "2025-02-13"
+  type: split
+  title_zh: Honda 日產統合談判破局
+  detail_zh: 因 Honda 要求以股份交換使日產成為子公司，日產董事會拒絕，雙方與三菱終止 MOU，僅保留電動化與軟體領域的策略夥伴合作。
+  sources:
+    - https://global.honda/en/newsroom/news/2025/c250213beng.html
+    - https://global.nissannews.com/en/releases/250213-02-e
+  confidence: high
+- date: "2025-03-31"
+  type: alliance
+  title_zh: Renault 與日產再調整聯盟（允許降持股至 10%）
+  detail_zh: 報導指雙方同意可將互持比例降至 10%，Renault 取得日產在印度 Chennai 合資廠 51% 股份，日產不必再出資 Ampere；法國信託尚持有日產約 18.66%（無表決權）。
+  sources:
+    - https://fortune.com/europe/2025/03/31/renault-nissan-loosen-alliance-japanese-carmaker-financial-trouble/
+    - https://www.cbtnews.com/nissan-plans-to-cut-renault-stake-to-fund-vehicle-development/
+  confidence: medium
+- date: "2025-05-13"
+  type: milestone
+  title_zh: 發表重整計畫 Re:Nissan
+  detail_zh: 目標在 2027 會計年度前將工廠由 17 座縮減至 10 座、全球裁員合計約 20,000 人、固定／變動成本合計削減 5,000 億日圓；同日公布 FY2024 淨損約 6,709 億日圓。
+  sources:
+    - https://global.nissannews.com/en/releases/250513-02-e
+    - https://ja.wikipedia.org/wiki/日産自動車
+  confidence: high
+- date: "2025-07-15"
+  type: milestone
+  title_zh: 決定終止追浜工場車輛生產
+  detail_zh: 追浜工場（Note 等車款）車輛生產於 2027 會計年度末結束，改由日產九州工場生產；日產車體湘南工場的 NV200 生產於 FY2026 結束。
+  models: [nissan-note]
+  sources:
+    - https://global.nissannews.com/en/releases/250715-01-e
+  confidence: high
+- date: "2025-08-26"
+  type: milestone
+  title_zh: R35 GT-R 最後一輛下線
+  detail_zh: 2007 年 12 月上市的 R35 GT-R 於栃木工場最後一輛生產（Premium T-Spec，Midnight Purple）下線，日產稱仍考慮下一代 GT-R。
+  models: [nissan-gt-r]
+  sources:
+    - https://en.wikipedia.org/wiki/Nissan_GT-R
+  confidence: high
+- date: "2025-11-06"
+  type: milestone
+  title_zh: 出售橫濱總部大樓並回租 20 年
+  detail_zh: 以 970 億日圓轉讓橫濱全球總部的信託受益權並回租；買方報導出入（Minth Group 為主要投資人，另有 KKR 說法）。
+  sources:
+    - https://www.automotiveworld.com/news/nissan-sells-yokohama-headquarters-for-us630m-now-a-lessee-2/
+  confidence: medium
+- date: "2026-08-31"
+  type: alliance
+  title_zh: 與 Honda 簽署 SDV 共通 ECU／軟體共同開發協議
+  detail_zh: 雙方將共同制定核心 ECU、車載 OS 與中介軟體規格，預定 2029 會計年度起導入兩家新車；公告未提及資本關係。
+  sources:
+    - https://global.honda/en/newsroom/news/2026/c260831beng.html
+  confidence: high

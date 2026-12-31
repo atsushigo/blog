@@ -1,0 +1,31 @@
+{{ $g := site.Data.cars.graph }}
+<figure class="cars-graph">
+<svg viewBox="0 0 {{ $g.width }} {{ $g.height }}" role="img" aria-label="車廠資本與品牌關係圖" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8794"/></marker>
+  </defs>
+  {{ range $g.edges }}
+  <g class="g-edge k-{{ .kind }}">
+    <line x1="{{ .x1 }}" y1="{{ .y1 }}" x2="{{ .x2 }}" y2="{{ .y2 }}" marker-end="url(#arr)"/>
+    <text x="{{ .lx }}" y="{{ .ly }}" class="g-elabel" text-anchor="middle" dominant-baseline="central">{{ .label }}</text>
+  </g>
+  {{ end }}
+  {{ range $g.nodes }}
+  {{ if .url }}<a href="{{ .url }}">{{ end }}
+  <g class="g-node grp-{{ .group }}{{ if .url }} link{{ end }}">
+    <rect x="{{ sub .cx (div .w 2) }}" y="{{ sub .cy (div .h 2) }}" width="{{ .w }}" height="{{ .h }}" rx="10"/>
+    <text x="{{ .cx }}" y="{{ .cy }}" text-anchor="middle" dominant-baseline="central">{{ .label }}</text>
+  </g>
+  {{ if .url }}</a>{{ end }}
+  {{ end }}
+</svg>
+<figcaption class="graph-legend">
+  <span><i class="lg grp-toyota"></i>豐田集團</span>
+  <span><i class="lg grp-nissan"></i>日產・三菱聯盟</span>
+  <span><i class="lg grp-honda"></i>Honda 體系</span>
+  <span><i class="lg grp-independent"></i>獨立車廠（與 Toyota 有持股提攜）</span>
+  <span><i class="lg grp-external"></i>其他公司／組織</span>
+  <span class="lg-line"><svg width="46" height="10"><line x1="0" y1="5" x2="46" y2="5" stroke="#7a8794" stroke-width="2"/></svg>子公司／品牌</span>
+  <span class="lg-line"><svg width="46" height="10"><line x1="0" y1="5" x2="46" y2="5" stroke="#7a8794" stroke-width="2" stroke-dasharray="6 4"/></svg>持股（箭頭指向被持股者，數字＝持股比例）</span>
+</figcaption>
+</figure>

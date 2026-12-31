@@ -1,0 +1,39 @@
+---
+title: Suzuki Every／エブリイ
+maker: suzuki
+series:
+- every
+series_zh: Every 輕廂型車
+subtitle: Every 輕廂型車
+name_ja: エブリイ
+name_en: Suzuki Every
+segments:
+- van
+segment: van
+era: current
+debut: 1982-12
+generations:
+- code: ST40
+  years: 1982-1985
+  note: 自 Carry 系列分出的廂型車
+- code: DA/DB#1
+  years: 1985-1991
+  note: ''
+- code: DE51/DF51
+  years: 1991-1998
+  note: 1993-11 Carry Van 更名 Every
+- code: DA52/DB52/DA62
+  years: 1999-2005
+  note: Every Wagon 1999-06
+- code: DA64
+  years: 2005-2015
+  note: OEM：Mazda Scrum、Mitsubishi Minicab、Nissan NV100 Clipper
+- code: DA17/DA18
+  years: 2015-
+  note: 2015-02；OEM 同上
+why_known_zh: 日本物流與露營改裝的常見輕廂型車，Suzuki 供應給 Mazda、Mitsubishi、Nissan 等 OEM。
+description: 日本物流與露營改裝的常見輕廂型車，Suzuki 供應給 Mazda、Mitsubishi、Nissan 等 OEM。
+sources:
+- https://en.wikipedia.org/wiki/Suzuki_Every
+---
+

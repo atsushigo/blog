@@ -1,0 +1,188 @@
+# Subaru timeline. Research date: 2026-12-31
+- date: "1917"
+  type: founding
+  title_zh: "中島知久平創立飛行機研究所（中島飛行機的前身）"
+  detail_zh: "Subaru 官方以 1917 年為創業起點；日文維基百科記為 1917 年 5 月、群馬縣尾島町（今太田市）。"
+  sources:
+    - "https://www.subaru.co.jp/outline/"
+    - "https://ja.wikipedia.org/wiki/SUBARU_(企業)"
+  confidence: high
+
+- date: "1945"
+  type: split
+  title_zh: "中島飛行機改組為富士產業，戰後遭財閥解體拆分"
+  detail_zh: "戰後 GHQ 解散財閥，中島飛行機被拆成多家公司，其中數家在 1953 年重新合組為富士重工業。"
+  sources:
+    - "https://ja.wikipedia.org/wiki/SUBARU_(企業)"
+    - "https://en.wikipedia.org/wiki/Subaru_Corporation"
+  confidence: medium
+
+- date: "1953-07"
+  type: founding
+  title_zh: "富士重工業（Fuji Heavy Industries）成立"
+  detail_zh: "由富士工業、富士自動車工業、大宮富士工業、宇都宮車輛、東京富士產業五家公司出資成立（維基百科記為 7 月 15 日，有價證券報告書記存續公司設立日為 7 月 17 日）；1955 年吸收合併五家公司。"
+  sources:
+    - "https://www.subaru.co.jp/outline/"
+    - "https://en.wikipedia.org/wiki/Subaru_Corporation"
+    - "https://ja.wikipedia.org/wiki/SUBARU_(企業)"
+  confidence: high
+
+- date: "1958-03"
+  type: model_launch
+  title_zh: "Subaru 360 上市"
+  detail_zh: "後置引擎、356cc 二行程的輕自動車，暱稱「てんとう虫」（瓢蟲），是 Subaru 乘用車事業的起點。"
+  models: [subaru-360]
+  sources:
+    - "https://en.wikipedia.org/wiki/Subaru_360"
+    - "https://ja.wikipedia.org/wiki/SUBARU_(企業)"
+  confidence: high
+
+- date: "1968"
+  type: alliance
+  title_zh: "與 Nissan 資本業務提攜（持續至 1999 至 2000 年）"
+  detail_zh: "日文維基百科記載 1968 至 1999 年與 Nissan 合作，並受託生產 Nissan 車款（1990 年代起生產 Pulsar）。Nissan 當時持股約 4%。"
+  sources:
+    - "https://ja.wikipedia.org/wiki/SUBARU_(企業)"
+    - "https://en.wikipedia.org/wiki/Subaru_Corporation"
+    - "https://money.cnn.com/1999/12/10/deals/gm_fuji/"
+  confidence: medium
+
+- date: "1987-03"
+  type: alliance
+  title_zh: "與 Isuzu 合資成立 Subaru-Isuzu Automotive（SIA）"
+  detail_zh: "兩家於 1986 年 5 月談妥在美國設廠，1987 年 3 月在印第安那州成立 SIA，1989 年 9 月量產（生產 Legacy 與 Isuzu 皮卡）。"
+  sources:
+    - "https://en.wikipedia.org/wiki/Subaru_of_Indiana_Automotive"
+  confidence: medium
+
+- date: "1989-01"
+  type: model_launch
+  title_zh: "初代 Legacy 上市"
+  detail_zh: "日本於 1989 年 1 月發表、2 月開賣，確立 Subaru 轎車與旅行車的主力地位。"
+  models: [subaru-legacy]
+  sources:
+    - "https://en.wikipedia.org/wiki/Subaru_Legacy"
+    - "https://ja.wikipedia.org/wiki/SUBARU_(企業)"
+  confidence: high
+
+- date: "1992-11"
+  type: model_launch
+  title_zh: "初代 Impreza（含 WRX）上市"
+  detail_zh: "Impreza 於 1992 年 10 月發表、11 月在日本發售，後來成為 WRC 拉力賽的代表車款。"
+  models: [subaru-impreza, subaru-wrx]
+  sources:
+    - "https://en.wikipedia.org/wiki/Subaru_Impreza"
+  confidence: high
+
+- date: "1997-02"
+  type: model_launch
+  title_zh: "初代 Forester 在日本開賣"
+  detail_zh: "承接 1995 年東京車展 Streega 概念車，開創 Subaru 都會休旅車路線。"
+  models: [subaru-forester]
+  sources:
+    - "https://en.wikipedia.org/wiki/Subaru_Forester"
+  confidence: high
+
+- date: "1999-12-10"
+  type: investment
+  title_zh: "GM 宣布入股約 20%（約 14 億美元）"
+  detail_zh: "GM 成為最大股東，Subaru 保持獨立；交易於 2000 年 4 月完成。此前最大股東為 Nissan（約 4.1%），日系資料指 Nissan 關係於 2000 年結束。"
+  sources:
+    - "https://subaru.co.jp/en/news/archives/press/1210news/12_10gm_news.htm"
+    - "https://money.cnn.com/1999/12/10/deals/gm_fuji/"
+    - "https://fleetnews.co.uk/news/2000/4/20/gm-completes-fuji-share-deal/7254"
+  confidence: high
+
+- date: "2003-01"
+  type: exit
+  title_zh: "Subaru 以 1 美元買下 Isuzu 在 SIA 的持股"
+  detail_zh: "工廠改名 Subaru of Indiana Automotive，Isuzu 車款於 2004 年 7 月停產。"
+  sources:
+    - "https://en.wikipedia.org/wiki/Subaru_of_Indiana_Automotive"
+  confidence: medium
+
+- date: "2005-10-05"
+  type: investment
+  title_zh: "GM 出清 Subaru 持股，Toyota 買下約 8.7% 成為最大股東"
+  detail_zh: "GM 賣出約 20% 持股，其中 8.7% 由 Toyota 承接（約 354 億日圓），其餘約 11.4% 在市場釋出；雙方約定 Toyota 持股維持在 10% 以下。"
+  sources:
+    - "https://www.subaru.co.jp/en/news/archives/press/2005/05_10_05_6e.html"
+    - "https://global.toyota/detail/247489"
+    - "https://japantimes.co.jp/news/2005/10/06/national/toyota-to-buy-fuji-shares-in-gm-selloff"
+  confidence: high
+
+- date: "2012-02"
+  type: exit
+  title_zh: "Subaru 結束自家輕自動車生產"
+  detail_zh: "2012 年起 Sambar 等輕自動車改由 Daihatsu 代工（Hijet 的 OEM 版本）。月份依英文維基百科，需再確認。"
+  models: [subaru-sambar]
+  sources:
+    - "https://en.wikipedia.org/wiki/Subaru_Sambar"
+    - "https://ja.wikipedia.org/wiki/軽自動車"
+  confidence: medium
+
+- date: "2012-03"
+  type: model_launch
+  title_zh: "BRZ（與 Toyota 86 兄弟車）開賣"
+  detail_zh: "Toyota 主導企劃並邀 Subaru 共同開發，以 Subaru 水平對臥引擎為基礎，全車款在群馬縣太田工廠生產。"
+  models: [subaru-brz]
+  sources:
+    - "https://en.wikipedia.org/wiki/Subaru_BRZ"
+  confidence: high
+
+- date: "2017-04-01"
+  type: milestone
+  title_zh: "社名由富士重工業改為 SUBARU（株式会社SUBARU）"
+  detail_zh: "2016 年 5 月董事會決議、同年 6 月股東會通過，讓公司名與品牌名一致。"
+  sources:
+    - "https://www.subaru.co.jp/press/news-en/2017_03_31_3889/"
+    - "https://www.subaru.co.jp/press/news-en/2016_05_12_2322/"
+    - "https://www.subaru.co.jp/outline/"
+  confidence: high
+
+- date: "2017-10"
+  type: scandal
+  title_zh: "無資格完成檢查問題曝光"
+  detail_zh: "群馬主廠的新車出廠檢查長年由未具資格者執行，首批召回約 25.5 萬輛，後擴大至約 40 萬輛。日文維基百科記為 2017 年 9 月問題「發覺」，對外公開為同年 10 月下旬。"
+  sources:
+    - "https://www.japantimes.co.jp/news/2017/10/30/business/corporate-business/subaru-recall-cars-checked-uncertified-staff-next-week/"
+    - "https://www.gardnerweb.com/news/subaru-broadens-inspection-recall-in-japan"
+    - "https://ja.wikipedia.org/wiki/SUBARU_(企業)"
+  confidence: high
+
+- date: "2019-09-27"
+  type: alliance
+  title_zh: "Toyota 與 Subaru 宣布深化提攜，Toyota 持股將提高至 20%"
+  detail_zh: "Toyota 持股由約 16.83% 增至 20% 以上，Subaru 成為 Toyota 的持分法適用關聯公司；Subaru 同時取得 Toyota 少量股份。"
+  sources:
+    - "https://www.subaru.co.jp/press/news-en/2019_09_27_7760/"
+    - "https://global.toyota/en/newsroom/corporate/29916271.html"
+  confidence: high
+
+- date: "2020-02-06"
+  type: investment
+  title_zh: "Toyota 持股超過 20%，Subaru 轉為 Toyota 的關聯公司"
+  detail_zh: "Subaru 當日公告 Toyota 取得股份後表決權超過 20%，變更為「其他關係企業」；Toyota 持股由 16.8% 升至 20.0%。"
+  sources:
+    - "https://www.subaru.co.jp/press/file/uploads/en2020_0206_1.pdf"
+    - "https://www.carscoops.com/2020/02/subaru-and-toyota-officially-affiliated-after-latter-increases-stake-in-partner/"
+    - "https://www.japantimes.co.jp/news/2021/01/20/business/corporate-business/subaru-toyota-stake/"
+  confidence: high
+
+- date: "2021-01"
+  type: investment
+  title_zh: "Subaru 完成取得 Toyota 股份"
+  detail_zh: "依 2019 年協議，Subaru 買入約 0.3% 的 Toyota 股份，形成相互持股。"
+  sources:
+    - "https://www.subaru.co.jp/press/news-en/2021_01_20_9458/"
+    - "https://www.japantimes.co.jp/news/2021/01/20/business/corporate-business/subaru-toyota-stake/"
+  confidence: medium
+
+- date: "2022-05"
+  type: model_launch
+  title_zh: "Solterra（純電 SUV）在日本開賣"
+  detail_zh: "與 Toyota bZ4X 共同開發，使用 e-TNGA 平台，日本初期以 KINTO 租賃方式提供；2025 年 10 月日本改款。"
+  models: [subaru-solterra]
+  sources:
+    - "https://en.wikipedia.org/wiki/Subaru_Solterra"
+  confidence: high

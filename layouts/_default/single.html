@@ -58,7 +58,7 @@
         <div class="row no-gutters">
           <div class="col-md-2 ">
             <div class="card-body ">
-              {{ $image := resources.Get "/img/bino-about-small.jpg" }}
+              {{ $image := resources.Get "/img/mascot.svg" }}
               <img src="{{ $image.RelPermalink }}" class="img-responsive img-50 img-round" alt="">
             </div>
           </div>
@@ -66,7 +66,7 @@
 
           <div class="col-md-10">
             <div class="card-body p-1.1">
-              <p class="p-0 m-0"><small class="text-muted">Written By</small></p>
+              <p class="p-0 m-0"><small class="text-muted">整理者（虛擬角色）</small></p>
               <p class="card-text fs-5 m-0">
 
                 {{ if .Params.author }}

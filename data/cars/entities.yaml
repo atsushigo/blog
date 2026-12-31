@@ -1,0 +1,25 @@
+# 沒有獨立頁面、但會出現在關係表與關係圖的公司／組織
+toyota-industries:  {name: 豐田自動織機, name_en: Toyota Industries}
+toyota-fudosan:     {name: 豐田不動產, name_en: Toyota Fudosan}
+century:            {name: Century（世紀）, name_en: Century}
+archion:            {name: ARCHION, name_en: ARCHION Corporation}
+mitsubishi-fuso:    {name: 三菱 Fuso, name_en: Mitsubishi Fuso Truck and Bus}
+daimler-truck:      {name: Daimler Truck, name_en: Daimler Truck}
+jidosha-seizo:      {name: 自動車製造株式會社, name_en: Jidosha Seizo}
+prince-motor:       {name: 普林斯汽車, name_en: Prince Motor}
+autech:             {name: Autech（オーテック）, name_en: Autech Japan}
+nissan-alliance:    {name: 雷諾・日產・三菱聯盟, name_en: Renault–Nissan–Mitsubishi Alliance}
+renault:            {name: Renault, name_en: Renault}
+nmkv:               {name: NMKV, name_en: NMKV Co., Ltd.}
+sony-honda-mobility: {name: Sony Honda Mobility, name_en: Sony Honda Mobility}
+mitsubishi-heavy-industries: {name: 三菱重工業, name_en: Mitsubishi Heavy Industries}
+mitsubishi-corporation: {name: 三菱商事, name_en: Mitsubishi Corporation}
+mitsubishi-group:   {name: 三菱集團, name_en: Mitsubishi Group}
+chrysler:           {name: Chrysler, name_en: Chrysler}
+ford:               {name: Ford, name_en: Ford Motor Company}
+gm:                 {name: General Motors, name_en: General Motors}
+volkswagen:         {name: Volkswagen, name_en: Volkswagen Group}
+volvo:              {name: Volvo, name_en: Volvo}
+nakajima-aircraft:  {name: 中島飛行機, name_en: Nakajima Aircraft Company}
+maruti-suzuki:      {name: Maruti Suzuki（印度）, name_en: Maruti Suzuki India}
+ud-trucks:          {name: UD Trucks, name_en: UD Trucks}

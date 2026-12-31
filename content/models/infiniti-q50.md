@@ -1,0 +1,27 @@
+---
+title: Infiniti Q50 (ex-G35/G37)／インフィニティ Q50（日本名 スカイライン）
+maker: infiniti
+series:
+- q50
+series_zh: G／Q50 運動房車
+subtitle: G／Q50 運動房車
+name_ja: インフィニティ Q50（日本名 スカイライン）
+name_en: Infiniti Q50 (ex-G35/G37)
+segments:
+- sedan
+segment: sedan
+era: historic
+debut: '2013'
+generations:
+- code: G35／G37
+  years: 2002-2013
+  note: 2002 年 G35 登場，2003 年 Motor Trend 年度風雲車。
+- code: Q50
+  years: 2013-2024
+  note: 2013 年 G 房車改名 Q50；2024 年 8 月停產，Infiniti 車系僅剩 SUV。
+why_known_zh: Infiniti 的運動房車核心，也是日本 Skyline 的海外名稱。
+description: Infiniti 的運動房車核心，也是日本 Skyline 的海外名稱。
+sources:
+- https://en.wikipedia.org/wiki/Infiniti
+---
+

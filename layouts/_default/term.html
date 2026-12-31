@@ -1,0 +1,8 @@
+{{ define "header" }}<!-- list page: custom heading below -->{{ end }}
+{{ define "main" }}
+<div class="container cars-page nav-pad" role="main">
+  <h1 class="page-title">{{ .Title }} <small class="muted">（{{ len .Pages }} 款）</small></h1>
+  <p class="lead-text"><a href="/models/">← 回到全部車款</a></p>
+  <div class="model-grid">{{ range .Pages.ByParam "debut" }}{{ partial "cars/model-card.html" . }}{{ end }}</div>
+</div>
+{{ end }}

@@ -1,0 +1,53 @@
+# 顯示用中文標籤
+relation:
+  owns:          {fwd: 持有,       rev: 被持有}
+  subsidiary:    {fwd: 是其子公司, rev: 旗下子公司}
+  brand_of:      {fwd: 是其品牌,   rev: 旗下品牌}
+  equity_stake:  {fwd: 持股,       rev: 被持股}
+  alliance:      {fwd: 聯盟／合作, rev: 聯盟／合作}
+  spun_off_from: {fwd: 分拆自,     rev: 分拆出}
+  merged_into:   {fwd: 併入,       rev: 吸收合併}
+  renamed_from:  {fwd: 更名自,     rev: 更名為}
+event_type:
+  founding:     創立
+  split:        分拆
+  merger:       合併
+  acquisition:  收購
+  investment:   持股
+  alliance:     結盟
+  brand_launch: 品牌
+  model_launch: 車款
+  milestone:    里程碑
+  scandal:      事件
+  exit:         退場
+event_group:   # 篩選按鈕分組
+  corporate: [founding, split, merger, acquisition, investment, alliance, exit]
+  brand:     [brand_launch]
+  model:     [model_launch]
+  other:     [milestone, scandal]
+status:
+  active: 現行
+  defunct: 已消失
+  merged: 已併入
+maker_type:
+  maker: 車廠
+  brand: 品牌
+  defunct: 已消失品牌
+group:
+  toyota-group: 豐田集團
+  nissan-alliance: 日產・三菱聯盟
+  honda-group: Honda 體系
+  independent: 獨立車廠
+segment:
+  kei: 輕自動車
+  compact: 小型車
+  sedan: 房車
+  suv: SUV
+  minivan: 休旅／廂型車
+  sports: 跑車
+  truck: 卡車
+  van: 商用廂型車
+  luxury: 豪華車
+era:
+  current: 現行
+  historic: 歷史名車

@@ -1,0 +1,146 @@
+# Honda (slug: honda) timeline
+- date: "1946-10"
+  type: founding
+  title_zh: 設立本田技術研究所
+  detail_zh: 本田宗一郎設立本田技術研究所（日文維基記載 1946 年 9 月 1 日開設、10 月推出首款產品），是 Honda 前身。
+  sources:
+    - https://ja.wikipedia.org/wiki/本田技研工業
+    - https://en.wikipedia.org/wiki/Honda
+  confidence: medium
+- date: "1948-09-24"
+  type: founding
+  title_zh: 本田技研工業株式會社設立
+  detail_zh: Honda 的法人設立日。英文維基內文提到 1949 年研究所清算後以資金設立公司，與 1948 年說法有出入，以日文維基與公司沿革為準。
+  sources:
+    - https://ja.wikipedia.org/wiki/本田技研工業
+    - https://en.wikipedia.org/wiki/Honda
+  confidence: high
+- date: "1958"
+  type: model_launch
+  title_zh: Super Cub（C100）上市
+  detail_zh: 後來累計生產超過一億輛的機車，奠定 Honda 全球機車王者地位。
+  sources:
+    - https://ja.wikipedia.org/wiki/本田技研工業
+    - https://en.wikipedia.org/wiki/Honda_Super_Cub
+  confidence: high
+- date: "1963-08"
+  type: model_launch
+  title_zh: T360 輕型卡車上市，Honda 首款四輪量產車
+  detail_zh: 同年稍後推出 S500 跑車（英文維基 10 月、日文維基 9 月，月份有出入）。
+  sources:
+    - https://en.wikipedia.org/wiki/Honda
+    - https://ja.wikipedia.org/wiki/本田技研工業
+  confidence: medium
+- date: "1967-03"
+  type: model_launch
+  title_zh: N360 上市
+  detail_zh: 前驅 354cc 輕自動車，上市約兩個月後成為日本最暢銷輕型乘用車，後繼為 Life，並影響 2012 年 N-One。
+  sources:
+    - https://en.wikipedia.org/wiki/Honda_N360
+  confidence: high
+- date: "1972-07"
+  type: model_launch
+  title_zh: 初代 Civic 登場
+  detail_zh: 取代 N 系列的世界級小型車，同期 CVCC 低公害引擎研發成功，奠定 Honda 全球四輪事業。
+  models: [honda-civic]
+  sources:
+    - https://en.wikipedia.org/wiki/Honda_Civic
+    - https://ja.wikipedia.org/wiki/本田技研工業
+  confidence: high
+- date: "1986-03-27"
+  type: brand_launch
+  title_zh: 北美高級品牌 Acura 創立
+  detail_zh: 首批車款為 Legend 與 Integra。
+  models: [acura-legend, acura-integra]
+  sources:
+    - https://en.wikipedia.org/wiki/Acura
+  confidence: high
+- date: "1990"
+  type: model_launch
+  title_zh: NSX 上市
+  detail_zh: 中置引擎的超級跑車，北美以 Acura NSX 銷售；1989 年芝加哥車展首度公開（NS-X）。
+  models: [honda-nsx]
+  sources:
+    - https://en.wikipedia.org/wiki/Honda_NSX
+    - https://ja.wikipedia.org/wiki/本田技研工業
+  confidence: high
+- date: "1997-08"
+  type: model_launch
+  title_zh: 首代 Civic Type R（EK9）上市
+  detail_zh: 日本限定發售的高性能 Civic，開創 Type R 品牌。
+  models: [honda-civic-type-r]
+  sources:
+    - https://en.wikipedia.org/wiki/Honda_Civic_Type_R
+  confidence: high
+- date: "2001-06"
+  type: model_launch
+  title_zh: 初代 Fit（GD）上市
+  detail_zh: 小型掀背車 Fit（GD），日後成為 Honda 日本小型車主力之一，2020 年第四代起主打 e:HEV。
+  models: [honda-fit]
+  sources:
+    - https://en.wikipedia.org/wiki/Honda_Fit
+  confidence: high
+- date: "2011-11-30"
+  type: model_launch
+  title_zh: 初代 N-BOX 上市
+  detail_zh: N 系列起點之一；後長年位居日本新車銷量榜前列，2025 年以 201,354 輛居日本全車種冠軍。
+  models: [honda-n-box]
+  sources:
+    - https://en.wikipedia.org/wiki/Honda_N-Box
+    - https://kuruma-news.jp/post/999457
+  confidence: high
+- date: "2022-03"
+  type: model_launch
+  title_zh: S660 生產結束
+  detail_zh: 2021 年 3 月 12 日宣布停產，2022 年 3 月生產結束。
+  models: [honda-s660]
+  sources:
+    - https://en.wikipedia.org/wiki/Honda_S660
+  confidence: high
+- date: "2022-10-13"
+  type: investment
+  title_zh: Sony Honda Mobility 正式成立
+  detail_zh: 與 Sony 各出資 50%（2022 年 3 月先宣布合作），品牌為 Afeela；2026 年 3 月宣布取消 Afeela 1 與 SUV 量產。
+  sources:
+    - https://en.wikipedia.org/wiki/Sony_Honda_Mobility
+    - https://ja.wikipedia.org/wiki/本田技研工業
+  confidence: medium
+- date: "2024-03-15"
+  type: alliance
+  title_zh: 與日產簽署策略夥伴關係研討備忘錄
+  detail_zh: 針對智能化與電動化時代的策略夥伴關係開始討論；2024 年 8 月 1 日再簽 SDV 基礎技術共同研究協議，三菱汽車隨後加入。
+  sources:
+    - https://global.honda/en/newsroom/news/2024/c240801aeng.html
+  confidence: high
+- date: "2024-12-23"
+  type: alliance
+  title_zh: 與日產簽署經營統合 MOU
+  detail_zh: 計畫成立共同控股公司，三菱汽車同意加入討論。
+  sources:
+    - https://global.honda/en/newsroom/news/2024/c241223ceng.html
+    - https://global.nissannews.com/en/releases/241223-02-e
+    - https://ja.wikipedia.org/wiki/本田技研工業
+  confidence: high
+- date: "2025-02-13"
+  type: split
+  title_zh: Honda 與日產終止統合談判
+  detail_zh: Honda 提議改以股份交換使日產成為子公司，日產拒絕；Honda 執行長排除敵意併購，雙方維持策略夥伴關係。
+  sources:
+    - https://global.honda/en/newsroom/news/2025/c250213beng.html
+    - https://www.irishtimes.com/business/2025/02/13/honda-rules-out-hostile-bid-for-nissan-after-merger-talks-collapse
+  confidence: high
+- date: "2026-03"
+  type: milestone
+  title_zh: 取消 0 Series 轎車／SUV 與 Acura RSX 電動車
+  detail_zh: 因美國電動車需求與政策環境變化，Honda 取消原訂美國生產的三款電動車，並認列大額減損（報導稱最高約 2.5 兆日圓）。
+  sources:
+    - https://www.carscoops.com/2026/03/honda-acura-ev-strategy-reset/
+    - https://paultan.org/2026/03/13/honda-0-saloon-and-0-suv-evs-cancelled-acura-rsx-also-canned-as-automaker-tackles-financial-challenges/
+  confidence: medium
+- date: "2026-08-31"
+  type: alliance
+  title_zh: 與日產簽署 SDV 共通 ECU／軟體共同開發協議
+  detail_zh: 核心 ECU、車載 OS 與中介軟體標準化，2029 會計年度起導入；公告未提及資本關係。
+  sources:
+    - https://global.honda/en/newsroom/news/2026/c260831beng.html
+  confidence: high

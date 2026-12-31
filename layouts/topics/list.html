@@ -1,0 +1,12 @@
+{{ define "header" }}<!-- list page: custom heading below -->{{ end }}
+{{ define "main" }}
+<div class="container cars-page nav-pad" role="main">
+  <h1 class="page-title">{{ .Title }}</h1>
+  <p class="lead-text">{{ .Params.description }}</p>
+  <div class="topic-list">
+  {{ range .RegularPages }}
+    <a class="topic-card" href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><span>{{ .Plain | truncate 90 }}</span></a>
+  {{ end }}
+  </div>
+</div>
+{{ end }}

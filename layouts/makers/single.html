@@ -1,0 +1,53 @@
+{{ define "main" }}
+{{ $slug := .Params.slug }}
+{{ $lab := site.Data.cars.labels }}
+{{ $models := where (where site.RegularPages "Section" "models") "Params.maker" $slug }}
+<div class="container cars-page" role="main">
+
+  <section class="info-card">
+    <dl>
+      {{ with .Params.name_ja }}<div><dt>日文名</dt><dd>{{ . }}</dd></div>{{ end }}
+      {{ with .Params.name_en }}<div><dt>英文名</dt><dd>{{ . }}</dd></div>{{ end }}
+      <div><dt>成立</dt><dd>{{ .Params.founded }}</dd></div>
+      {{ with .Params.hq }}<div><dt>總部</dt><dd>{{ . }}</dd></div>{{ end }}
+      <div><dt>類型</dt><dd><span class="pill">{{ index $lab.maker_type .Params.maker_type }}</span>
+        <span class="pill st-{{ .Params.status }}">{{ index $lab.status .Params.status }}</span></dd></div>
+      <div><dt>所屬體系</dt><dd><span class="pill grp-{{ .Params.group }}">{{ index $lab.group .Params.group }}</span>
+        {{ with .Params.group_note }}<small class="muted block">{{ . }}</small>{{ end }}</dd></div>
+      {{ with .Params.parent }}<div><dt>上層</dt><dd>{{ partial "cars/name.html" . }}</dd></div>{{ end }}
+    </dl>
+    <nav class="jump">
+      <a href="#relations">關係</a><a href="#timeline">時間線</a>{{ if $models }}<a href="#models">車款（{{ len $models }}）</a>{{ end }}<a href="#opinions">觀點</a>
+    </nav>
+  </section>
+
+  <article class="blog-post cars-intro">{{ .Content }}</article>
+
+  {{ partial "cars/relations.html" . }}
+  {{ partial "cars/timeline.html" . }}
+
+  {{ if $models }}
+  <section class="cars-section" id="models">
+    <h2>旗下車款 <small class="muted">（{{ len $models }}）</small></h2>
+    <div class="segbar" aria-label="車型分類比例">
+      {{ range $models.GroupByParam "segment" }}
+        <a class="seg-{{ .Key }}" style="flex: {{ len .Pages }}" href="/segments/{{ .Key }}/" title="{{ index $lab.segment .Key }} {{ len .Pages }} 款">
+          <span>{{ index $lab.segment .Key }} {{ len .Pages }}</span></a>
+      {{ end }}
+    </div>
+    {{ range $models.GroupByParam "series_zh" }}
+    <div class="series-group">
+      <h3>{{ .Key }}</h3>
+      <div class="model-grid">{{ range .Pages.ByParam "debut" }}{{ partial "cars/model-card.html" . }}{{ end }}</div>
+    </div>
+    {{ end }}
+  </section>
+  {{ end }}
+
+  {{ partial "cars/opinions.html" . }}
+  {{ partial "cars/sources.html" . }}
+  <p class="data-asof">資料整理於 2026-12，資本關係與持股比例會隨時間變動。每筆時間線與關係皆附來源。</p>
+</div>
+{{ end }}
+
+{{ define "footer" }}{{ partial "cars/filter-js.html" . }}{{ end }}

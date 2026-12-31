@@ -1,105 +1,85 @@
 baseURL = 'https://blog-two-roan-59.vercel.app/'
-languageCode = 'en-us'
+languageCode = 'zh-TW'
+defaultContentLanguage = 'zh-TW'
 title = '東京手札'
 theme = 'lightbi-hugo'
-# 
+
 metaDataFormat = "yaml"
 pygmentsStyle = "trac"
-#pygmentsUseClasses = true
-#pygmentsCodeFences = true
 pygmentsCodefencesGuessSyntax = true
-#pygmentsUseClassic = true
-#pygmentOptions = "linenos=inline"
-#disqusShortname = "XXX"
-#googleAnalytics = "XXX"
 enableRobotsTXT = true
 enableGitInfo = false
-Paginate = 6
-summaryLength  = "30"
+Paginate = 24
+summaryLength = "30"
+
+[languages]
+  [languages.zh-TW]
+    languageName = "繁體中文"
+    languageCode = "zh-TW"
+    weight = 1
+
+[taxonomies]
+  series = "series"
+  segment = "segments"
 
 [Params]
 selfHosted = true
-mainSections = ["post","posts"]
-dateFormat = "2 January 2023"
+mainSections = ["makers", "models"]
+dateFormat = "2006年1月2日"
 comments = false
 readingTime = false
 wordCount = false
 useHLJS = true
-socialShare = true
+socialShare = false
 delayDisqus = true
-showRelatedPosts = true
-summaryLength  = "9"
+showRelatedPosts = false
+summaryLength = "9"
 lunrSearch = true
 gcse = false
 lastmod = false
 rss = false
 pagination = "10"
 hideAuthor = false
-authorInfo = "She was born to be free, let her run wild in her own way and you will never lose her."
-description="Your can add your website description here."
-previewCardImagePlacement = "bottom"
+homeTitle = "東京手札"
+subtitle = "日本車廠與車款圖鑑"
+description = "整理日本路上常見的車廠、品牌關係、時間線與車款。資料附來源，以學術與調查為目的。"
+authorInfo = "我是車車小幫手，一個住在東京手札裡的虛擬小幫手，負責整理日本常見的車廠與車款。"
+previewCardImagePlacement = "none"
 
+[Author]
+  name = "車車小幫手"
 
 [sitemap]
   changefreq = "monthly"
   priority = 0.5
   filename = "sitemap.xml"
 
-[Author]
-  name = "Sam"
-  website = "https://binovarghese.com/"
-  email = "bbb@gmail.com"
-  facebook = "username"
-  instagram = "username"
-  youtube = "user/username" # or channel/channelname
-  twitter = "username"
-  threads = "username"
-  linkedin = "username"
-  github = "username"
-  #gitlab = "username"
-  #bitbucket = "username"
-  #reddit = "username"
-  #xing = "username"
-  #stackoverflow = "users/XXXXXXX/username"
-  #snapchat = "username"
-  #soundcloud = "username"
-  #spotify = "username"
-  #bandcamp = "username"
-  #itchio = "username"
-  #vk = "username"
-  #paypal = "username"
-  #telegram = "username"
-  #500px = "username"
-  #codepen = "username"
-  #mastodon = "url"
-  #kaggle = "username"
-  #weibo = "username"
-  #slack = "username"
-
 [[menu.main]]
-    name = "主頁"
+    name = "首頁"
     url = "/"
     weight = 1
 
 [[menu.main]]
-    name = "筆記"
-    url = "/notes/"
+    name = "車廠"
+    url = "/makers/"
     weight = 2
 
 [[menu.main]]
-    name = "標籤"
-    url = "/tags/blog/"
+    name = "車款"
+    url = "/models/"
     weight = 3
 
 [[menu.main]]
-    name = "主題"
-    url = "/collections/"
+    name = "關係圖"
+    url = "/relationships/"
     weight = 4
+
+[[menu.main]]
+    name = "專題"
+    url = "/topics/"
+    weight = 5
 
 [[menu.main]]
     name = "關於"
     url = "/about/"
-    weight = 5
-
-
-
+    weight = 6

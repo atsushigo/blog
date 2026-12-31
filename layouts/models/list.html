@@ -1,0 +1,67 @@
+{{ define "header" }}<!-- list page: custom heading below -->{{ end }}
+{{ define "main" }}
+{{ $lab := site.Data.cars.labels }}
+{{ $models := .RegularPages }}
+<div class="container cars-page nav-pad" role="main">
+  <h1 class="page-title">{{ .Title }} <small class="muted">（{{ len $models }}）</small></h1>
+  <p class="lead-text">{{ .Params.description }}。可用分類、時代或關鍵字篩選。</p>
+
+  <div class="model-tools">
+    <input type="search" id="mq" class="form-control" placeholder="搜尋車款（例：Prius、輕自動車、跑車）" aria-label="搜尋車款">
+    <div class="filterbar" id="seg-bar">
+      <button type="button" class="active" data-value="all">全部分類</button>
+      {{ range $models.GroupByParam "segment" }}<button type="button" data-value="{{ .Key }}">{{ index $lab.segment .Key }} {{ len .Pages }}</button>{{ end }}
+    </div>
+    <div class="filterbar" id="era-bar">
+      <button type="button" class="active" data-value="all">全部時代</button>
+      <button type="button" data-value="current">現行</button>
+      <button type="button" data-value="historic">歷史名車</button>
+    </div>
+    <p id="model-count" class="muted"></p>
+  </div>
+
+  <div id="model-groups">
+  {{ range (site.GetPage "/makers").RegularPages.ByWeight }}
+    {{ $ms := where $models "Params.maker" .Params.slug }}
+    {{ if $ms }}
+    <section class="cars-section maker-block" data-group>
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a> <small class="muted">{{ .Params.name_en }}</small></h2>
+      <div class="model-grid">{{ range $ms.ByParam "debut" }}{{ partial "cars/model-card.html" . }}{{ end }}</div>
+    </section>
+    {{ end }}
+  {{ end }}
+  </div>
+  <p id="model-empty" class="muted" hidden>沒有符合條件的車款。</p>
+</div>
+{{ end }}
+
+{{ define "footer" }}
+<script>
+(function () {
+  var st = { seg: 'all', era: 'all', q: '' };
+  var cards = document.querySelectorAll('.model-card'), groups = document.querySelectorAll('[data-group]');
+  function apply() {
+    var shown = 0;
+    cards.forEach(function (c) {
+      var ok = (st.seg === 'all' || c.dataset.seg === st.seg) && (st.era === 'all' || c.dataset.era === st.era) &&
+               (!st.q || c.dataset.text.indexOf(st.q) > -1);
+      c.hidden = !ok; if (ok) shown++;
+    });
+    groups.forEach(function (g) { g.hidden = !g.querySelector('.model-card:not([hidden])'); });
+    document.getElementById('model-count').textContent = '顯示 ' + shown + ' / ' + cards.length + ' 款';
+    document.getElementById('model-empty').hidden = shown > 0;
+  }
+  function bar(id, key) {
+    var el = document.getElementById(id);
+    el.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      el.querySelectorAll('button').forEach(function (x) { x.classList.toggle('active', x === b); x.setAttribute('aria-pressed', x === b); });
+      st[key] = b.dataset.value; apply();
+    });
+  }
+  bar('seg-bar', 'seg'); bar('era-bar', 'era');
+  document.getElementById('mq').addEventListener('input', function (e) { st.q = e.target.value.trim().toLowerCase(); apply(); });
+  apply();
+})();
+</script>
+{{ end }}
