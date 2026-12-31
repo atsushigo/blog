@@ -1,76 +1,78 @@
-# Datsun (slug: datsun) timeline
-- date: "1914"
+events:
+- date: '1914'
   type: founding
   title_zh: DAT 第一輛汽車誕生
   detail_zh: 快進社在東京製造 DAT，名稱為三位出資者姓氏首字母，是 Datsun 名稱的源頭。
   sources:
-    - https://en.wikipedia.org/wiki/Datsun
+  - https://en.wikipedia.org/wiki/Datsun
   confidence: medium
-- date: "1931"
+- date: '1931'
   type: model_launch
   title_zh: 小型車定名「Datson」
   detail_zh: DAT 汽車的小型車以「Datson」之名（DAT 之子）推出，1933 年起改稱 Datsun。
   sources:
-    - https://en.wikipedia.org/wiki/Datsun
+  - https://en.wikipedia.org/wiki/Datsun
   confidence: medium
-- date: "1958"
+- date: '1958'
   type: milestone
   title_zh: Datsun 進入美國市場
   detail_zh: 自加州開始銷售，Bluebird 等車款開啟日產在北美的事業；1960 年成立美國日產（NMC）。
   sources:
-    - https://en.wikipedia.org/wiki/Datsun
+  - https://en.wikipedia.org/wiki/Datsun
   confidence: medium
-- date: "1969"
+- date: '1969'
   type: model_launch
   title_zh: Datsun 240Z（Fairlady Z）登場
   detail_zh: 平價的後輪驅動 GT 跑車，成為 Datsun 在北美最具代表性的車款。
-  models: [datsun-240z]
+  models:
+  - datsun-240z
   sources:
-    - https://en.wikipedia.org/wiki/Datsun
-    - https://en.wikipedia.org/wiki/Nissan_Z
+  - https://en.wikipedia.org/wiki/Datsun
+  - https://en.wikipedia.org/wiki/Nissan_Z
   confidence: medium
-- date: "1981"
+- date: '1981'
   type: milestone
   title_zh: 宣布美國市場由 Datsun 改用 Nissan 名稱
   detail_zh: 1981 年秋天宣布，1982～1984 年進行更名宣傳。
   sources:
-    - https://en.wikipedia.org/wiki/Datsun
+  - https://en.wikipedia.org/wiki/Datsun
   confidence: medium
-- date: "1986-03"
+- date: 1986-03
   type: exit
   title_zh: 日產逐步停用 Datsun 品牌
   detail_zh: 英文維基 Datsun 頁寫 1986 年 3 月完成；日產頁寫 1984 年淘汰、1985 年完全停用，來源不一致。
   sources:
-    - https://en.wikipedia.org/wiki/Datsun
-    - https://en.wikipedia.org/wiki/Nissan
+  - https://en.wikipedia.org/wiki/Datsun
+  - https://en.wikipedia.org/wiki/Nissan
   confidence: low
-- date: "2012-03-20"
+- date: '2012-03-20'
   type: brand_launch
   title_zh: 宣布復活 Datsun，定位新興市場低價品牌
   detail_zh: 鎖定印尼、印度、俄羅斯、南非與尼泊爾。
   sources:
-    - https://en.wikipedia.org/wiki/Datsun
+  - https://en.wikipedia.org/wiki/Datsun
   confidence: medium
-- date: "2013-07-15"
+- date: '2013-07-15'
   type: model_launch
   title_zh: 在新德里以 Datsun Go 正式重新亮相
   detail_zh: 英文維基的導言寫 2013 年 6 月、內文寫 7 月 15 日，此處採內文日期；之後有 Go+、on-DO、redi-GO、mi-DO、Cross。
-  models: [datsun-go]
+  models:
+  - datsun-go
   sources:
-    - https://en.wikipedia.org/wiki/Datsun
+  - https://en.wikipedia.org/wiki/Datsun
   confidence: medium
-- date: "2019-11"
+- date: 2019-11
   type: exit
   title_zh: 宣布印尼與俄羅斯 2020 年停產
   detail_zh: 市場表現不佳，兩國生產於 2020 年結束。
   sources:
-    - https://en.wikipedia.org/wiki/Datsun
+  - https://en.wikipedia.org/wiki/Datsun
   confidence: medium
-- date: "2022-04"
+- date: 2022-04
   type: exit
   title_zh: 宣布終止印度生產，Datsun 品牌再度消失
   detail_zh: Go 與 redi-GO 為最後產品，品牌就此結束；英文維基 Nissan 頁寫 2022 年 Datsun 銷售終止。
   sources:
-    - https://en.wikipedia.org/wiki/Datsun
-    - https://en.wikipedia.org/wiki/Nissan
+  - https://en.wikipedia.org/wiki/Datsun
+  - https://en.wikipedia.org/wiki/Nissan
   confidence: medium

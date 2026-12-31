@@ -1,72 +1,79 @@
-# Acura (slug: acura) timeline
-- date: "1986-03-27"
+events:
+- date: '1986-03-27'
   type: brand_launch
   title_zh: Acura 在北美創立
   detail_zh: 以 Legend 與 Integra 為首批車款，北美約 60 家專屬經銷商同步開業。
-  models: [acura-legend, acura-integra]
+  models:
+  - acura-legend
+  - acura-integra
   sources:
-    - https://en.wikipedia.org/wiki/Acura
+  - https://en.wikipedia.org/wiki/Acura
   confidence: high
-- date: "1990"
+- date: '1990'
   type: model_launch
   title_zh: NSX 登場
   detail_zh: 中置引擎超級跑車，1991 年車型年起品牌採用 A 形標誌（Acura 的「A-badge」）。
-  models: [honda-nsx]
+  models:
+  - honda-nsx
   sources:
-    - https://en.wikipedia.org/wiki/Acura
-    - https://en.wikipedia.org/wiki/Honda_NSX
+  - https://en.wikipedia.org/wiki/Acura
+  - https://en.wikipedia.org/wiki/Honda_NSX
   confidence: high
-- date: "1996"
+- date: '1996'
   type: milestone
   title_zh: 車名改為英數字命名
   detail_zh: 3.5 RL 取代 Legend，Acura 此後採 RL、TL 等英文字母命名。
   sources:
-    - https://en.wikipedia.org/wiki/Acura
+  - https://en.wikipedia.org/wiki/Acura
   confidence: high
-- date: "2001"
+- date: '2001'
   type: model_launch
   title_zh: MDX 休旅與 RSX 登場
   detail_zh: MDX 成為 Acura 的銷量支柱。
-  models: [acura-mdx]
+  models:
+  - acura-mdx
   sources:
-    - https://en.wikipedia.org/wiki/Acura
+  - https://en.wikipedia.org/wiki/Acura
   confidence: high
-- date: "2008"
+- date: '2008'
   type: milestone
   title_zh: 日本導入計畫因金融海嘯延後
   detail_zh: Acura 原訂進入日本市場，後被延後，此後長期未在日本販售。
   sources:
-    - https://en.wikipedia.org/wiki/Acura
+  - https://en.wikipedia.org/wiki/Acura
   confidence: high
-- date: "2016"
+- date: '2016'
   type: model_launch
   title_zh: 第二代 NSX 上市
   detail_zh: 混合動力（三馬達）全時四驅 NSX，在美國俄亥俄州 Marysville 設計生產。
-  models: [honda-nsx]
+  models:
+  - honda-nsx
   sources:
-    - https://en.wikipedia.org/wiki/Honda_NSX
-    - https://en.wikipedia.org/wiki/Acura
+  - https://en.wikipedia.org/wiki/Honda_NSX
+  - https://en.wikipedia.org/wiki/Acura
   confidence: high
-- date: "2022-11"
+- date: 2022-11
   type: milestone
   title_zh: 第二代 NSX 停產
   detail_zh: 最後版本為 NSX Type S（2021 年 8 月發表，602 hp）。英文維基寫 2022 年 11 月停產。
-  models: [honda-nsx]
+  models:
+  - honda-nsx
   sources:
-    - https://en.wikipedia.org/wiki/Honda_NSX
+  - https://en.wikipedia.org/wiki/Honda_NSX
   confidence: medium
-- date: "2026-03"
+- date: 2026-03
   type: milestone
   title_zh: Acura RSX 電動 SUV 計畫取消
   detail_zh: Honda 取消原訂 2026 年底量產的 RSX，品牌電動化步調放緩。
   sources:
-    - https://www.carscoops.com/2026/03/honda-acura-ev-strategy-reset/
+  - https://www.carscoops.com/2026/03/honda-acura-ev-strategy-reset/
   confidence: medium
-- date: "2026"
+- date: '2026'
   type: milestone
   title_zh: Integra Type S 開始在日本販售（待確認）
   detail_zh: 英文維基記載 2026 年起於日本販售 Integra Type S，這是 Acura 首度正式進入日本，本站未取得官方來源。
-  models: [acura-integra]
+  models:
+  - acura-integra
   sources:
-    - https://en.wikipedia.org/wiki/Acura
+  - https://en.wikipedia.org/wiki/Acura
   confidence: low

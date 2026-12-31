@@ -14,7 +14,7 @@
       <div class="maker-grid">
         {{ range $in.ByWeight }}
         {{ $n := len (where (where site.RegularPages "Section" "models") "Params.maker" .Params.slug) }}
-        {{ $ev := len (index site.Data.cars.timelines .Params.slug) }}
+        {{ $ev := 0 }}{{ with index site.Data.cars.timelines .Params.slug }}{{ $ev = len .events }}{{ end }}
         <a class="maker-card grp-{{ $g }}{{ if eq .Params.status "defunct" }} defunct{{ end }}" href="{{ .RelPermalink }}">
           <strong>{{ .Title }}</strong>
           <span class="mk-en">{{ .Params.name_en }}</span>

@@ -1,190 +1,177 @@
-# Mazda timeline. Research date: 2026-12-31
-- date: "1920-01-30"
+events:
+- date: '1920-01-30'
   type: founding
-  title_zh: "東洋軟木工業（Toyo Cork Kogyo）成立"
-  detail_zh: "在廣島由地方財界人士出資接手瀕臨倒閉的軟木製造廠，松田重次郎（Jujiro Matsuda）後來接任社長。這是 Mazda 的起點。"
+  title_zh: 東洋軟木工業（Toyo Cork Kogyo）成立
+  detail_zh: 在廣島由地方財界人士出資接手瀕臨倒閉的軟木製造廠，松田重次郎（Jujiro Matsuda）後來接任社長。這是 Mazda 的起點。
   sources:
-    - "https://www2.mazda.com/en/100th/virtual_museum/history/"
-    - "https://en.wikipedia.org/wiki/Mazda"
-    - "https://ja.wikipedia.org/wiki/マツダ"
+  - https://www2.mazda.com/en/100th/virtual_museum/history/
+  - https://en.wikipedia.org/wiki/Mazda
+  - https://ja.wikipedia.org/wiki/マツダ
   confidence: high
-
-- date: "1927"
+- date: '1927'
   type: milestone
-  title_zh: "改名東洋工業（Toyo Kogyo）"
-  detail_zh: "公司由軟木加工轉向機械製造，社名改為東洋工業株式会社。"
+  title_zh: 改名東洋工業（Toyo Kogyo）
+  detail_zh: 公司由軟木加工轉向機械製造，社名改為東洋工業株式会社。
   sources:
-    - "https://www.mazda.com/en/about/history/highlights/"
-    - "https://www.mazda.com/content/dam/mazda/corporate/mazda-com/en/pdf/investors/library/integrated-report/ir2025e_all.pdf"
+  - https://www.mazda.com/en/about/history/highlights/
+  - https://www.mazda.com/content/dam/mazda/corporate/mazda-com/en/pdf/investors/library/integrated-report/ir2025e_all.pdf
   confidence: high
-
-- date: "1931"
+- date: '1931'
   type: model_launch
-  title_zh: "三輪貨車「Mazda-go」量產，總部遷至府中"
-  detail_zh: "開始生產三輪貨車 Mazda-go，「Mazda」名稱首次出現在產品上；新廠與總部移到安芸郡府中村（現府中町）。日文維基百科記為 1931 年 10 月 DA 型。"
+  title_zh: 三輪貨車「Mazda-go」量產，總部遷至府中
+  detail_zh: 開始生產三輪貨車 Mazda-go，「Mazda」名稱首次出現在產品上；新廠與總部移到安芸郡府中村（現府中町）。日文維基百科記為 1931 年 10 月 DA 型。
   sources:
-    - "https://www.mazda.com/en/about/history/highlights/"
-    - "https://www.mazda.com/content/dam/mazda/corporate/mazda-com/en/pdf/investors/library/integrated-report/ir2025e_all.pdf"
-    - "https://ja.wikipedia.org/wiki/マツダ"
+  - https://www.mazda.com/en/about/history/highlights/
+  - https://www.mazda.com/content/dam/mazda/corporate/mazda-com/en/pdf/investors/library/integrated-report/ir2025e_all.pdf
+  - https://ja.wikipedia.org/wiki/マツダ
   confidence: high
-
-- date: "1960"
+- date: '1960'
   type: model_launch
-  title_zh: "R360 Coupe 上市，進入乘用車市場"
-  detail_zh: "R360 Coupe 是 Mazda 第一款乘用車，屬輕自動車規格。"
+  title_zh: R360 Coupe 上市，進入乘用車市場
+  detail_zh: R360 Coupe 是 Mazda 第一款乘用車，屬輕自動車規格。
   sources:
-    - "https://www.mazda.com/en/about/history/highlights/"
-    - "https://en.wikipedia.org/wiki/Mazda"
+  - https://www.mazda.com/en/about/history/highlights/
+  - https://en.wikipedia.org/wiki/Mazda
   confidence: high
-
-- date: "1967-05"
+- date: 1967-05
   type: model_launch
-  title_zh: "Cosmo Sport 上市，世界首款量產雙轉子引擎車"
-  detail_zh: "與 NSU 合作取得 Wankel 技術授權，Cosmo Sport 成為 Mazda 轉子引擎的代表作，原型車 1964 年東京車展首次亮相。"
-  models: [mazda-cosmo-sport]
+  title_zh: Cosmo Sport 上市，世界首款量產雙轉子引擎車
+  detail_zh: 與 NSU 合作取得 Wankel 技術授權，Cosmo Sport 成為 Mazda 轉子引擎的代表作，原型車 1964 年東京車展首次亮相。
+  models:
+  - mazda-cosmo-sport
   sources:
-    - "https://www.mazda.com/en/about/history/highlights/"
-    - "https://en.wikipedia.org/wiki/Mazda_Cosmo"
-    - "https://ja.wikipedia.org/wiki/マツダ"
+  - https://www.mazda.com/en/about/history/highlights/
+  - https://en.wikipedia.org/wiki/Mazda_Cosmo
+  - https://ja.wikipedia.org/wiki/マツダ
   confidence: high
-
-- date: "1975"
+- date: '1975'
   type: milestone
-  title_zh: "石油危機衝擊轉子引擎車，住友銀行介入重整"
-  detail_zh: "1973 年石油危機使耗油的轉子引擎車滯銷，1975 年出現巨額虧損，主要往來銀行住友銀行主導重整（日文維基百科記為 1974 至 75 年）。"
+  title_zh: 石油危機衝擊轉子引擎車，住友銀行介入重整
+  detail_zh: 1973 年石油危機使耗油的轉子引擎車滯銷，1975 年出現巨額虧損，主要往來銀行住友銀行主導重整（日文維基百科記為 1974 至 75 年）。
   sources:
-    - "https://en.wikipedia.org/wiki/Mazda"
-    - "https://ja.wikipedia.org/wiki/マツダ"
+  - https://en.wikipedia.org/wiki/Mazda
+  - https://ja.wikipedia.org/wiki/マツダ
   confidence: medium
-
-- date: "1978-03"
+- date: 1978-03
   type: model_launch
-  title_zh: "Savanna RX-7 上市"
-  detail_zh: "RX-7 系列（SA22C、FC3S、FD3S）一路生產到 2002 年，全球累計約 81 萬輛。"
-  models: [mazda-rx-7]
+  title_zh: Savanna RX-7 上市
+  detail_zh: RX-7 系列（SA22C、FC3S、FD3S）一路生產到 2002 年，全球累計約 81 萬輛。
+  models:
+  - mazda-rx-7
   sources:
-    - "https://en.wikipedia.org/wiki/Mazda_RX-7"
-    - "https://ja.wikipedia.org/wiki/マツダ"
+  - https://en.wikipedia.org/wiki/Mazda_RX-7
+  - https://ja.wikipedia.org/wiki/マツダ
   confidence: high
-
-- date: "1979-11"
+- date: 1979-11
   type: investment
-  title_zh: "Ford 入股 24.5%，雙方資本提攜"
-  detail_zh: "Ford 把持股由約 7% 提高到 24.5%，Mazda 成為 Ford 的關係企業。"
+  title_zh: Ford 入股 24.5%，雙方資本提攜
+  detail_zh: Ford 把持股由約 7% 提高到 24.5%，Mazda 成為 Ford 的關係企業。
   sources:
-    - "https://ja.wikipedia.org/wiki/マツダ"
-    - "https://www.mazda.com/en/about/history/highlights/"
-    - "https://en.wikipedia.org/wiki/Mazda"
+  - https://ja.wikipedia.org/wiki/マツダ
+  - https://www.mazda.com/en/about/history/highlights/
+  - https://en.wikipedia.org/wiki/Mazda
   confidence: high
-
-- date: "1984-05"
+- date: 1984-05
   type: milestone
-  title_zh: "社名由東洋工業改為 Mazda 株式会社"
-  detail_zh: "正式採用品牌名「Mazda」作為公司名稱，英文為 Mazda Motor Corporation。"
+  title_zh: 社名由東洋工業改為 Mazda 株式会社
+  detail_zh: 正式採用品牌名「Mazda」作為公司名稱，英文為 Mazda Motor Corporation。
   sources:
-    - "https://ja.wikipedia.org/wiki/マツダ"
-    - "https://www.mazda.com/en/about/history/highlights/"
+  - https://ja.wikipedia.org/wiki/マツダ
+  - https://www.mazda.com/en/about/history/highlights/
   confidence: high
-
-- date: "1989-09"
+- date: 1989-09
   type: model_launch
-  title_zh: "Eunos Roadster（MX-5）在日本上市"
-  detail_zh: "初代 MX-5 於 1989 年 2 月在芝加哥車展首次亮相，日本以 Eunos 通路的 Eunos Roadster 名稱發售，1998 年起改稱 Mazda Roadster。"
-  models: [mazda-roadster]
+  title_zh: Eunos Roadster（MX-5）在日本上市
+  detail_zh: 初代 MX-5 於 1989 年 2 月在芝加哥車展首次亮相，日本以 Eunos 通路的 Eunos Roadster 名稱發售，1998 年起改稱 Mazda Roadster。
+  models:
+  - mazda-roadster
   sources:
-    - "https://ja.wikipedia.org/wiki/マツダ・ロードスター"
-    - "https://en.wikipedia.org/wiki/Mazda_MX-5"
+  - https://ja.wikipedia.org/wiki/マツダ・ロードスター
+  - https://en.wikipedia.org/wiki/Mazda_MX-5
   confidence: high
-
-- date: "1991-06"
+- date: 1991-06
   type: milestone
-  title_zh: "787B 奪得 Le Mans 24 小時總冠軍"
-  detail_zh: "Mazda 787B 成為首款拿下 Le Mans 總冠軍的日本車廠車款。"
+  title_zh: 787B 奪得 Le Mans 24 小時總冠軍
+  detail_zh: Mazda 787B 成為首款拿下 Le Mans 總冠軍的日本車廠車款。
   sources:
-    - "https://ja.wikipedia.org/wiki/マツダ"
-    - "https://en.wikipedia.org/wiki/Mazda"
+  - https://ja.wikipedia.org/wiki/マツダ
+  - https://en.wikipedia.org/wiki/Mazda
   confidence: high
-
-- date: "1996-05"
+- date: 1996-05
   type: investment
-  title_zh: "Ford 持股升至 33.4%，Mazda 首度由外國人擔任社長"
-  detail_zh: "Ford 持股升至 33.4%、取得經營主導權，Mazda 首度任命外籍社長；英文維基百科內文對年份前後不一（1995 或 1996），Mazda 官方與日文來源為 1996 年。"
+  title_zh: Ford 持股升至 33.4%，Mazda 首度由外國人擔任社長
+  detail_zh: Ford 持股升至 33.4%、取得經營主導權，Mazda 首度任命外籍社長；英文維基百科內文對年份前後不一（1995 或 1996），Mazda 官方與日文來源為 1996 年。
   sources:
-    - "https://ja.wikipedia.org/wiki/マツダ"
-    - "https://www.mazda.com/en/about/history/highlights/"
-    - "https://en.wikipedia.org/wiki/Mazda"
+  - https://ja.wikipedia.org/wiki/マツダ
+  - https://www.mazda.com/en/about/history/highlights/
+  - https://en.wikipedia.org/wiki/Mazda
   confidence: high
-
-- date: "2008-11"
+- date: 2008-11
   type: exit
-  title_zh: "Ford 出售 20% 股份，持股降至約 13.4%"
-  detail_zh: "雷曼風暴後 Ford 財務吃緊，放棄對 Mazda 的支配權；Mazda 同時買回約 6.8% 自家股票。"
+  title_zh: Ford 出售 20% 股份，持股降至約 13.4%
+  detail_zh: 雷曼風暴後 Ford 財務吃緊，放棄對 Mazda 的支配權；Mazda 同時買回約 6.8% 自家股票。
   sources:
-    - "https://en.wikipedia.org/wiki/Mazda"
-    - "https://www.mazda.com/en/about/history/highlights/"
+  - https://en.wikipedia.org/wiki/Mazda
+  - https://www.mazda.com/en/about/history/highlights/
   confidence: medium
-
-- date: "2010-11"
+- date: 2010-11
   type: exit
-  title_zh: "Ford 再減持，剩約 3%"
-  detail_zh: "Ford 於 2010 年 11 月將持股再降到 3%，只剩象徵性持股。"
+  title_zh: Ford 再減持，剩約 3%
+  detail_zh: Ford 於 2010 年 11 月將持股再降到 3%，只剩象徵性持股。
   sources:
-    - "https://en.wikipedia.org/wiki/Mazda"
+  - https://en.wikipedia.org/wiki/Mazda
   confidence: medium
-
-- date: "2012-02"
+- date: 2012-02
   type: model_launch
-  title_zh: "CX-5 上市，SKYACTIV 與魂動設計全面導入的第一款車"
-  detail_zh: "CX-5 於 2011 年東京車展亮相、2012 年 2 月日本開賣，成為 Mazda 最暢銷車款。SKYACTIV 技術則在 2010 至 2011 年間陸續發表。"
-  models: [mazda-cx-5]
+  title_zh: CX-5 上市，SKYACTIV 與魂動設計全面導入的第一款車
+  detail_zh: CX-5 於 2011 年東京車展亮相、2012 年 2 月日本開賣，成為 Mazda 最暢銷車款。SKYACTIV 技術則在 2010 至 2011 年間陸續發表。
+  models:
+  - mazda-cx-5
   sources:
-    - "https://en.wikipedia.org/wiki/Mazda_CX-5"
-    - "https://ja.wikipedia.org/wiki/マツダ"
+  - https://en.wikipedia.org/wiki/Mazda_CX-5
+  - https://ja.wikipedia.org/wiki/マツダ
   confidence: high
-
-- date: "2015-05"
+- date: 2015-05
   type: alliance
-  title_zh: "與 Toyota 簽署長期合作夥伴關係協議"
-  detail_zh: "雙方就引擎技術、氫燃料電池等領域展開合作，但此時尚未交換股權；資本提攜要到 2017 年。"
+  title_zh: 與 Toyota 簽署長期合作夥伴關係協議
+  detail_zh: 雙方就引擎技術、氫燃料電池等領域展開合作，但此時尚未交換股權；資本提攜要到 2017 年。
   sources:
-    - "https://en.wikipedia.org/wiki/Mazda"
-    - "https://www.mazda.com/en/about/history/highlights/"
+  - https://en.wikipedia.org/wiki/Mazda
+  - https://www.mazda.com/en/about/history/highlights/
   confidence: medium
-
-- date: "2015-09"
+- date: 2015-09
   type: exit
-  title_zh: "Ford 出清 Mazda 全部持股"
-  detail_zh: "Ford 於 2015 年 9 月 30 日前後賣掉剩餘股份，Ford 與 Mazda 的資本關係完全結束。"
+  title_zh: Ford 出清 Mazda 全部持股
+  detail_zh: Ford 於 2015 年 9 月 30 日前後賣掉剩餘股份，Ford 與 Mazda 的資本關係完全結束。
   sources:
-    - "https://ja.wikipedia.org/wiki/マツダ"
-    - "https://en.wikipedia.org/wiki/Mazda"
+  - https://ja.wikipedia.org/wiki/マツダ
+  - https://en.wikipedia.org/wiki/Mazda
   confidence: high
-
-- date: "2017-08-04"
+- date: '2017-08-04'
   type: alliance
-  title_zh: "Toyota 與 Mazda 簽署業務資本提攜"
-  detail_zh: "Toyota 以約 500 億日圓認購 Mazda 新股 31,928,500 股（約 5.05%），Mazda 以同額取得 Toyota 庫藏股（約 0.25%）；股款支付日為 2017-10-02，並約定在美國合資設廠。"
+  title_zh: Toyota 與 Mazda 簽署業務資本提攜
+  detail_zh: Toyota 以約 500 億日圓認購 Mazda 新股 31,928,500 股（約 5.05%），Mazda 以同額取得 Toyota 庫藏股（約 0.25%）；股款支付日為 2017-10-02，並約定在美國合資設廠。
   sources:
-    - "https://global.toyota/en/detail/18012215"
-    - "https://newsroom.mazda.com/en/publicity/release/2017/201708/170804c.pdf"
+  - https://global.toyota/en/detail/18012215
+  - https://newsroom.mazda.com/en/publicity/release/2017/201708/170804c.pdf
   confidence: high
-
-- date: "2022-03"
+- date: 2022-03
   type: model_launch
-  title_zh: "CX-60 發表，後驅 Large 平台與直列六缸引擎"
-  detail_zh: "CX-60 為 Mazda「Large Product Group」第一款車，採縱置引擎後驅平台，搭載 3.3L 直列六缸柴油與 PHEV；日本實際開賣晚於發表日。"
-  models: [mazda-cx-60]
+  title_zh: CX-60 發表，後驅 Large 平台與直列六缸引擎
+  detail_zh: CX-60 為 Mazda「Large Product Group」第一款車，採縱置引擎後驅平台，搭載 3.3L 直列六缸柴油與 PHEV；日本實際開賣晚於發表日。
+  models:
+  - mazda-cx-60
   sources:
-    - "https://en.wikipedia.org/wiki/Mazda_CX-60"
-    - "https://www.mazda.com/en/about/history/highlights/"
+  - https://en.wikipedia.org/wiki/Mazda_CX-60
+  - https://www.mazda.com/en/about/history/highlights/
   confidence: high
-
-- date: "2023-11"
+- date: 2023-11
   type: model_launch
-  title_zh: "MX-30 Rotary-EV 在日本上市，轉子引擎以增程器形式復活"
-  detail_zh: "轉子引擎自 2012 年 RX-8 停產後，改作為 e-SKYACTIV R-EV 的發電用增程器重新登場。"
-  models: [mazda-mx-30]
+  title_zh: MX-30 Rotary-EV 在日本上市，轉子引擎以增程器形式復活
+  detail_zh: 轉子引擎自 2012 年 RX-8 停產後，改作為 e-SKYACTIV R-EV 的發電用增程器重新登場。
+  models:
+  - mazda-mx-30
   sources:
-    - "https://en.wikipedia.org/wiki/Mazda_MX-30"
-    - "https://en.wikipedia.org/wiki/Mazda"
+  - https://en.wikipedia.org/wiki/Mazda_MX-30
+  - https://en.wikipedia.org/wiki/Mazda
   confidence: medium

@@ -1,94 +1,103 @@
-- date: "2007"
+events:
+- date: '2007'
   type: founding
-  title_zh: "Team GAZOO 首度挑戰紐柏林 24 小時"
-  detail_zh: "Toyota 內部團隊以二手車（Altezza、BMW E90 等）參賽，豐田章男以「Morizo」名義擔任車手，是 GAZOO Racing 的起點。"
+  title_zh: Team GAZOO 首度挑戰紐柏林 24 小時
+  detail_zh: Toyota 內部團隊以二手車（Altezza、BMW E90 等）參賽，豐田章男以「Morizo」名義擔任車手，是 GAZOO Racing 的起點。
   sources:
-    - https://ja.wikipedia.org/wiki/GAZOO_Racing
+  - https://ja.wikipedia.org/wiki/GAZOO_Racing
   confidence: high
-- date: "2009"
+- date: '2009'
   type: milestone
-  title_zh: "團隊改稱 GAZOO Racing，以 LF-A、FT-86 參與紐柏林"
-  detail_zh: "日文維基記 2009–2010 年間團隊改稱 GAZOO Racing，並用開發中的 LF-A 與 FT-86 在紐柏林試煉；2010 年另推出 G's 改裝品牌。"
+  title_zh: 團隊改稱 GAZOO Racing，以 LF-A、FT-86 參與紐柏林
+  detail_zh: 日文維基記 2009–2010 年間團隊改稱 GAZOO Racing，並用開發中的 LF-A 與 FT-86 在紐柏林試煉；2010 年另推出 G's 改裝品牌。
   sources:
-    - https://ja.wikipedia.org/wiki/GAZOO_Racing
+  - https://ja.wikipedia.org/wiki/GAZOO_Racing
   confidence: medium
-- date: "2012-04-06"
+- date: '2012-04-06'
   type: model_launch
-  title_zh: "Toyota 86 發售（後來的 GR86 前身）"
-  detail_zh: "與 Subaru 共同開發的 FR 小型跑車，兄弟車為 Subaru BRZ。"
-  models: [toyota-86, gr-86]
+  title_zh: Toyota 86 發售（後來的 GR86 前身）
+  detail_zh: 與 Subaru 共同開發的 FR 小型跑車，兄弟車為 Subaru BRZ。
+  models:
+  - toyota-86
+  - gr-86
   sources:
-    - https://ja.wikipedia.org/wiki/トヨタ・86
+  - https://ja.wikipedia.org/wiki/トヨタ・86
   confidence: high
-- date: "2015-04"
+- date: 2015-04
   type: milestone
-  title_zh: "賽事活動統一為 TOYOTA GAZOO Racing"
-  detail_zh: "Toyota Racing、Lexus Racing 與 Gazoo Racing 活動整併於 TOYOTA GAZOO Racing 名下。"
+  title_zh: 賽事活動統一為 TOYOTA GAZOO Racing
+  detail_zh: Toyota Racing、Lexus Racing 與 Gazoo Racing 活動整併於 TOYOTA GAZOO Racing 名下。
   sources:
-    - https://media.toyota.co.uk/?p=65123
-    - https://ja.wikipedia.org/wiki/GAZOO_Racing
+  - https://media.toyota.co.uk/?p=65123
+  - https://ja.wikipedia.org/wiki/GAZOO_Racing
   confidence: high
-- date: "2017"
+- date: '2017'
   type: brand_launch
-  title_zh: "GAZOO Racing Company 成立、GR 品牌推出"
-  detail_zh: "取代 TOYOTA GAZOO Racing Factory；GR 品牌吸收 GRMN 與 G's，形成 GRMN／GR／GR SPORT／GR PARTS 四層結構與 GR Garage（日文維基記 GR 品牌 2017 年 9 月；月份未獲官方文件交叉確認）。"
+  title_zh: GAZOO Racing Company 成立、GR 品牌推出
+  detail_zh: 取代 TOYOTA GAZOO Racing Factory；GR 品牌吸收 GRMN 與 G's，形成 GRMN／GR／GR SPORT／GR PARTS 四層結構與 GR Garage（日文維基記 GR 品牌 2017 年 9 月；月份未獲官方文件交叉確認）。
   sources:
-    - https://ja.wikipedia.org/wiki/GAZOO_Racing
+  - https://ja.wikipedia.org/wiki/GAZOO_Racing
   confidence: medium
-- date: "2019-05-17"
+- date: '2019-05-17'
   type: model_launch
-  title_zh: "GR Supra（A90）日本發售"
-  detail_zh: "首款 GR 專屬車型；與 BMW Z4 共同開發，於奧地利 Magna Steyr 生產。"
-  models: [gr-supra]
+  title_zh: GR Supra（A90）日本發售
+  detail_zh: 首款 GR 專屬車型；與 BMW Z4 共同開發，於奧地利 Magna Steyr 生產。
+  models:
+  - gr-supra
   sources:
-    - https://ja.wikipedia.org/wiki/トヨタ・GRスープラ
+  - https://ja.wikipedia.org/wiki/トヨタ・GRスープラ
   confidence: high
-- date: "2020-09-04"
+- date: '2020-09-04'
   type: model_launch
-  title_zh: "GR Yaris 日本發售"
-  detail_zh: "第二款 GR 專屬車型，1.6L 三缸渦輪 + GR-FOUR 四驅，於元町 GR Factory 以單元生產方式組裝。"
-  models: [gr-yaris]
+  title_zh: GR Yaris 日本發售
+  detail_zh: 第二款 GR 專屬車型，1.6L 三缸渦輪 + GR-FOUR 四驅，於元町 GR Factory 以單元生產方式組裝。
+  models:
+  - gr-yaris
   sources:
-    - https://ja.wikipedia.org/wiki/トヨタ・GRヤリス
+  - https://ja.wikipedia.org/wiki/トヨタ・GRヤリス
   confidence: high
-- date: "2021-10-28"
+- date: '2021-10-28'
   type: model_launch
-  title_zh: "GR86 日本發售"
-  detail_zh: "二代 86 改名 GR86（ZN8），Subaru BRZ 已於 2021-07-29 先行上市。"
-  models: [gr-86]
+  title_zh: GR86 日本發售
+  detail_zh: 二代 86 改名 GR86（ZN8），Subaru BRZ 已於 2021-07-29 先行上市。
+  models:
+  - gr-86
   sources:
-    - https://ja.wikipedia.org/wiki/トヨタ・86
+  - https://ja.wikipedia.org/wiki/トヨタ・86
   confidence: high
-- date: "2024-04-08"
+- date: '2024-04-08'
   type: model_launch
-  title_zh: "進化型 GR Yaris 發售"
-  detail_zh: "新增 8 速自排 GR-DAT。"
-  models: [gr-yaris]
+  title_zh: 進化型 GR Yaris 發售
+  detail_zh: 新增 8 速自排 GR-DAT。
+  models:
+  - gr-yaris
   sources:
-    - https://ja.wikipedia.org/wiki/トヨタ・GRヤリス
+  - https://ja.wikipedia.org/wiki/トヨタ・GRヤリス
   confidence: high
-- date: "2025-12-05"
+- date: '2025-12-05'
   type: model_launch
-  title_zh: "GR GT 與 GR GT3 全球首演"
-  detail_zh: "4.0L 雙渦輪 V8 + 電動馬達，目標約 641 hp（650 PS），預計 2027 年前後上市，價格未公布。"
-  models: [gr-gt]
+  title_zh: GR GT 與 GR GT3 全球首演
+  detail_zh: 4.0L 雙渦輪 V8 + 電動馬達，目標約 641 hp（650 PS），預計 2027 年前後上市，價格未公布。
+  models:
+  - gr-gt
   sources:
-    - https://toyotagazooracing.com/pressrelease/2025/1205-03/
-    - https://www.autocar.co.uk/node/346489
+  - https://toyotagazooracing.com/pressrelease/2025/1205-03/
+  - https://www.autocar.co.uk/node/346489
   confidence: high
-- date: "2026-01-07"
+- date: '2026-01-07'
   type: brand_launch
-  title_zh: "改名 Gazoo Racing 並被定位為集團獨立品牌"
-  detail_zh: "去除 Toyota 字樣，新標誌預計 2027 年 1 月前完成導入；媒體稱 GR 為集團第五個品牌，GR GT 將經由部分 Lexus 經銷商販售。"
+  title_zh: 改名 Gazoo Racing 並被定位為集團獨立品牌
+  detail_zh: 去除 Toyota 字樣，新標誌預計 2027 年 1 月前完成導入；媒體稱 GR 為集團第五個品牌，GR GT 將經由部分 Lexus 經銷商販售。
   sources:
-    - https://media.toyota.co.uk/?p=65123
-    - https://www.motor1.com/news/783601/toyota-turns-gazoo-racing-sub-brand/
+  - https://media.toyota.co.uk/?p=65123
+  - https://www.motor1.com/news/783601/toyota-turns-gazoo-racing-sub-brand/
   confidence: medium
-- date: "2026-03-31"
+- date: '2026-03-31'
   type: exit
-  title_zh: "GR Supra 結束生產"
-  detail_zh: "日文維基記載 GR Supra（A90）生產於 2026-03-31 結束，新車登錄預定至同年 5 月底。"
-  models: [gr-supra]
+  title_zh: GR Supra 結束生產
+  detail_zh: 日文維基記載 GR Supra（A90）生產於 2026-03-31 結束，新車登錄預定至同年 5 月底。
+  models:
+  - gr-supra
   sources:
-    - https://ja.wikipedia.org/wiki/トヨタ・GRスープラ
+  - https://ja.wikipedia.org/wiki/トヨタ・GRスープラ
   confidence: medium

@@ -1,5 +1,5 @@
 {{/* context = 車廠頁。low 信心事件不顯示 */}}
-{{ $ev := index site.Data.cars.timelines .Params.slug }}
+{{ $ev := slice }}{{ with index site.Data.cars.timelines .Params.slug }}{{ $ev = .events }}{{ end }}
 {{ $rows := slice }}
 {{ range $ev }}{{ if ne .confidence "low" }}{{ $rows = $rows | append (merge . (dict "d" (string .date))) }}{{ end }}{{ end }}
 {{ $rows = sort $rows "d" }}

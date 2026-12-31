@@ -1,0 +1,238 @@
+# 東京手札內容後台（Sveltia CMS）
+# 登入：開 /admin/ → 「使用權杖登入」→ 貼上自己的 GitHub fine-grained token
+#       （只選 atsushigo/blog；權限 Contents: Read and write）
+# 儲存＝直接 commit 到下面的 branch；Vercel 會自動重新部署。
+backend:
+  name: github
+  repo: atsushigo/blog
+  branch: feat/cars        # 合併到 main 後改成 main
+
+locale: zh-Hant
+site_url: https://blog-two-roan-59.vercel.app
+display_url: https://blog-two-roan-59.vercel.app
+media_folder: static/img/cars
+public_folder: /img/cars
+
+collections:
+  # ───────── 車廠／品牌 ─────────
+  - name: makers
+    label: 車廠與品牌
+    label_singular: 車廠
+    folder: content/makers
+    extension: md
+    format: yaml-frontmatter
+    create: true
+    slug: '{{fields.slug}}'
+    summary: '{{title}}　{{name_en}}'
+    sortable_fields: [title, weight, founded]
+    fields:
+      - { name: title, label: 中文名稱 }
+      - { name: slug, label: 識別碼（網址用，建立後別改）, hint: '小寫英文與連字號，例：toyota' }
+      - { name: name_ja, label: 日文名稱, required: false }
+      - { name: name_en, label: 英文名稱, required: false }
+      - { name: subtitle, label: 副標, required: false }
+      - name: maker_type
+        label: 類型
+        widget: select
+        options:
+          - { label: 車廠, value: maker }
+          - { label: 品牌, value: brand }
+          - { label: 已消失品牌, value: defunct }
+      - name: group
+        label: 所屬體系
+        widget: select
+        options:
+          - { label: 豐田集團, value: toyota-group }
+          - { label: 日產・三菱聯盟, value: nissan-alliance }
+          - { label: Honda 體系, value: honda-group }
+          - { label: 獨立車廠, value: independent }
+      - name: status
+        label: 狀態
+        widget: select
+        options:
+          - { label: 現行, value: active }
+          - { label: 已消失, value: defunct }
+          - { label: 已併入, value: merged }
+      - { name: founded, label: 創立（YYYY 或 YYYY-MM）, widget: string, required: false }
+      - { name: hq, label: 總部, required: false }
+      - { name: weight, label: 排序權重（小的在前）, widget: number, value_type: int, default: 50, required: false }
+      - { name: sources, label: 來源網址, widget: list, field: { name: url, label: 網址, widget: string }, required: false }
+      - { name: opinions, label: 作者觀點（條列，每條一句）, widget: list, field: { name: text, label: 內容, widget: text }, required: false }
+      - name: opinions_status
+        label: 作者觀點狀態
+        widget: select
+        required: false
+        options:
+          - { label: 草稿（頁面顯示「待確認」）, value: draft }
+          - { label: 已確認, value: final }
+      - { name: image, label: 圖片, widget: image, required: false }
+      - { name: image_credit, label: 圖片作者／出處, required: false }
+      - { name: image_license, label: 圖片授權, required: false }
+      - { name: image_source, label: 圖片來源網址, required: false }
+      - { name: body, label: 補充說明（可留空）, widget: markdown, required: false }
+
+  # ───────── 車款 ─────────
+  - name: models
+    label: 車款
+    label_singular: 車款
+    folder: content/models
+    extension: md
+    format: yaml-frontmatter
+    create: true
+    slug: '{{fields.name_en}}'
+    summary: '{{title}}　{{era}}'
+    sortable_fields: [title, debut, maker]
+    view_filters:
+      - { label: 現行車款, field: era, pattern: current }
+      - { label: 已停產車款, field: era, pattern: historic }
+    view_groups:
+      - { label: 車廠, field: maker }
+      - { label: 分類, field: segment }
+    fields:
+      - { name: title, label: 標題（例：Toyota Prius／プリウス） }
+      - { name: maker, label: 車廠識別碼, hint: '對應車廠頁的識別碼，例：toyota' }
+      - { name: series, label: 系列識別碼, widget: list, field: { name: s, label: 識別碼, widget: string }, hint: '例：prius' }
+      - { name: series_zh, label: 系列顯示名稱 }
+      - { name: subtitle, label: 副標, required: false }
+      - { name: name_ja, label: 日文名稱, required: false }
+      - { name: name_en, label: 英文名稱（也是新檔名，例：Toyota Prius） }
+      - name: segment
+        label: 主要分類
+        widget: select
+        options: &segments
+          - { label: 輕自動車, value: kei }
+          - { label: 小型車, value: compact }
+          - { label: 房車, value: sedan }
+          - { label: SUV, value: suv }
+          - { label: 休旅／廂型車, value: minivan }
+          - { label: 跑車, value: sports }
+          - { label: 卡車, value: truck }
+          - { label: 商用廂型車, value: van }
+          - { label: 豪華車, value: luxury }
+      - name: segments
+        label: 所有分類（含主要分類）
+        widget: select
+        multiple: true
+        options: *segments
+      - name: era
+        label: 狀態
+        widget: select
+        options:
+          - { label: 現行, value: current }
+          - { label: 已停產／歷史, value: historic }
+      - { name: debut, label: 首次登場（YYYY 或 YYYY-MM）, widget: string }
+      - { name: why_known_zh, label: 為什麼在日本常見／有名, widget: text }
+      - { name: description, label: 摘要（SEO 用，可同上）, widget: text, required: false }
+      - name: generations
+        label: 世代
+        widget: list
+        required: false
+        summary: '{{fields.code}}　{{fields.years}}'
+        fields:
+          - { name: code, label: 型式代號 }
+          - { name: years, label: 年份, hint: '例：2015-12～2023-01；現行寫 2023-01～' }
+          - { name: note, label: 備註, required: false }
+      - { name: related_models, label: 相關車款識別碼, widget: list, field: { name: m, label: 識別碼, widget: string }, required: false }
+      - { name: sources, label: 來源網址, widget: list, field: { name: url, label: 網址, widget: string }, required: false }
+      - { name: image, label: 圖片, widget: image, required: false }
+      - { name: image_credit, label: 圖片作者／出處, required: false }
+      - { name: image_license, label: 圖片授權, required: false }
+      - { name: image_source, label: 圖片來源網址, required: false }
+      - { name: body, label: 補充說明（可留空）, widget: markdown, required: false }
+
+  # ───────── 專題 ─────────
+  - name: topics
+    label: 專題
+    label_singular: 專題
+    folder: content/topics
+    extension: md
+    format: yaml-frontmatter
+    create: true
+    slug: '{{fields.slug}}'
+    fields:
+      - { name: title, label: 標題 }
+      - { name: slug, label: 識別碼（網址用）}
+      - { name: updated, label: 更新日期, widget: string, hint: 'YYYY-MM-DD' }
+      - { name: sources, label: 來源網址, widget: list, field: { name: url, label: 網址, widget: string }, required: false }
+      - { name: body, label: 內文, widget: markdown }
+
+  # ───────── 時間線（每間車廠一個檔案）─────────
+  - name: timelines
+    label: 車廠時間線
+    label_singular: 時間線
+    folder: data/cars/timelines
+    extension: yaml
+    format: yaml
+    create: false
+    delete: false
+    slug: '{{slug}}'
+    description: 檔名＝車廠識別碼。事件日期格式 YYYY、YYYY-MM 或 YYYY-MM-DD。
+    fields:
+      - name: events
+        label: 事件
+        widget: list
+        summary: '{{fields.date}}　{{fields.title_zh}}'
+        fields:
+          - { name: date, label: 日期, widget: string }
+          - name: type
+            label: 事件類型
+            widget: select
+            options:
+              - { label: 創立, value: founding }
+              - { label: 分拆, value: split }
+              - { label: 合併, value: merger }
+              - { label: 收購, value: acquisition }
+              - { label: 持股, value: investment }
+              - { label: 結盟, value: alliance }
+              - { label: 品牌, value: brand_launch }
+              - { label: 車款, value: model_launch }
+              - { label: 里程碑, value: milestone }
+              - { label: 事件, value: scandal }
+              - { label: 退場, value: exit }
+          - { name: title_zh, label: 標題 }
+          - { name: detail_zh, label: 說明, widget: text }
+          - { name: models, label: 相關車款識別碼, widget: list, field: { name: m, label: 識別碼, widget: string }, required: false }
+          - { name: sources, label: 來源網址, widget: list, field: { name: url, label: 網址, widget: string }, required: false }
+          - name: confidence
+            label: 可信度
+            widget: select
+            options:
+              - { label: 高, value: high }
+              - { label: 中, value: medium }
+              - { label: 低（頁面不顯示）, value: low }
+
+  # ───────── 資本與品牌關係（單一檔案）─────────
+  - name: relationships
+    label: 資本與品牌關係
+    files:
+      - name: relations
+        label: 全部關係
+        file: data/cars/relationships.yaml
+        format: yaml
+        fields:
+          - name: relations
+            label: 關係
+            widget: list
+            summary: '{{fields.from}} → {{fields.to}}　{{fields.relation}}　{{fields.pct}}'
+            fields:
+              - { name: from, label: 主動方識別碼 }
+              - { name: to, label: 被動方識別碼 }
+              - name: relation
+                label: 關係類型
+                widget: select
+                options:
+                  - { label: 持有, value: owns }
+                  - { label: 子公司, value: subsidiary }
+                  - { label: 品牌, value: brand_of }
+                  - { label: 持股, value: equity_stake }
+                  - { label: 聯盟／合作, value: alliance }
+                  - { label: 分拆自, value: spun_off_from }
+                  - { label: 併入, value: merged_into }
+                  - { label: 更名自, value: renamed_from }
+              - { name: pct, label: 持股比例（%）, widget: number, value_type: float, required: false }
+              - { name: since, label: 起始, widget: string, required: false }
+              - { name: until, label: 結束, widget: string, required: false }
+              - { name: note_zh, label: 說明, widget: text, required: false }
+              - { name: sources, label: 來源網址, widget: list, field: { name: url, label: 網址, widget: string }, required: false }
+              - { name: review, label: 數字待核（頁面顯示「待核」）, widget: boolean, required: false }
+              - { name: review_note_zh, label: 待核說明, widget: text, required: false }

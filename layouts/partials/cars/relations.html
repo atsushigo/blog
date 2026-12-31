@@ -1,11 +1,11 @@
 {{/* 此車廠相關的資本／品牌關係表。context = 車廠頁 */}}
 {{ $slug := .Params.slug }}
 {{ $mine := slice }}
-{{ range site.Data.cars.relationships }}
+{{ range site.Data.cars.relationships.relations }}
   {{ if and (or (eq .from $slug) (eq .to $slug)) (ne .relation "alliance") }}{{ $mine = $mine | append . }}{{ end }}
 {{ end }}
 {{ $ali := slice }}
-{{ range site.Data.cars.relationships }}
+{{ range site.Data.cars.relationships.relations }}
   {{ if and (or (eq .from $slug) (eq .to $slug)) (eq .relation "alliance") (not .until) }}{{ $ali = $ali | append . }}{{ end }}
 {{ end }}
 {{ if or $mine $ali }}

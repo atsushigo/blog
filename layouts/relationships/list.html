@@ -16,7 +16,7 @@
   </section>
 
   {{ $rev := slice }}
-  {{ range site.Data.cars.relationships }}{{ if .review }}{{ $rev = $rev | append . }}{{ end }}{{ end }}
+  {{ range site.Data.cars.relationships.relations }}{{ if .review }}{{ $rev = $rev | append . }}{{ end }}{{ end }}
   {{ if $rev }}
   <section class="cars-section">
     <h2>仍待核對的數字</h2>

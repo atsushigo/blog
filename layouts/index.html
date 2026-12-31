@@ -2,7 +2,7 @@
 {{ $img := resources.Get "/img/mascot.svg" }}
 {{ $makers := where site.RegularPages "Section" "makers" }}
 {{ $models := where site.RegularPages "Section" "models" }}
-{{ $events := 0 }}{{ range site.Data.cars.timelines }}{{ $events = add $events (len .) }}{{ end }}
+{{ $events := 0 }}{{ range site.Data.cars.timelines }}{{ $events = add $events (len .events) }}{{ end }}
 {{ $lab := site.Data.cars.labels }}
 <div class="container cars-page" role="main">
 
@@ -24,7 +24,7 @@
     <a href="/makers/"><b>{{ len $makers }}</b><span>車廠與品牌</span></a>
     <a href="/models/"><b>{{ len $models }}</b><span>車款</span></a>
     <a href="/makers/"><b>{{ $events }}</b><span>時間線事件</span></a>
-    <a href="/relationships/"><b>{{ len site.Data.cars.relationships }}</b><span>資本與品牌關係</span></a>
+    <a href="/relationships/"><b>{{ len site.Data.cars.relationships.relations }}</b><span>資本與品牌關係</span></a>
   </section>
 
   <section class="cars-section">
