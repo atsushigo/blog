@@ -17,17 +17,25 @@ generations:
   years: 2003-09～2015-07
   note: ''
 - code: NSP17#G 等
+  code_en: NSP17#G etc.
+  code_ja: NSP17#Gなど
   years: 2015-07-09～2022-08
   note: ''
 - code: MXPL1#G/MXPC10G
   years: 2022-08-23～
   note: 現行第三代
+  note_en: The current third generation
+  note_ja: 現行の3代目
 why_known_zh: 日本家庭愛用的緊湊型七人座迷你廂型車。
+why_known_en: A compact seven-seat minivan loved by Japanese families.
+why_known_ja: 日本の家庭に愛されるコンパクトな7人乗りミニバン。
 description: 日本家庭愛用的緊湊型七人座迷你廂型車。
 sources:
 - https://ja.wikipedia.org/wiki/トヨタ・シエンタ
 image: /img/cars/models/toyota-sienta.jpg
 image_caption: 第三代 Toyota Sienta Z（MXPC10G，2022年起）前側 3/4 視角
+image_caption_en: Third-generation Toyota Sienta Z (MXPC10G, from 2022), front three-quarter view
+image_caption_ja: 3代目 トヨタ・シエンタ Z（MXPC10G、2022年〜）前側3/4ビュー
 image_credit: オーバードライブ83
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0

@@ -25,12 +25,18 @@ generations:
 - code: H200
   years: 2004-08～
   note: 日本仍在售；H300 為海外車款，日本導入的是 Granace（2019-12）
+  note_en: 'H200: still on sale in Japan; the H300 is an overseas model, and what Japan introduced is the Granace (December 2019)'
+  note_ja: H200：日本では引き続き販売中。H300は海外向けの車種で、日本に導入されたのはグランエース（2019年12月）
 why_known_zh: 日本最常見的商用廂型車，也是露營車改裝與旅行文化的常客。
+why_known_en: The most common commercial van in Japan, and a regular in camper conversions and travel culture.
+why_known_ja: 日本で最もよく見る商用バンで、キャンピングカーへの改造や旅行文化の常連。
 description: 日本最常見的商用廂型車，也是露營車改裝與旅行文化的常客。
 sources:
 - https://ja.wikipedia.org/wiki/トヨタ・ハイエース
 image: /img/cars/models/toyota-hiace.jpg
 image_caption: 第五代 Toyota HiAce（H200 系）側面視角，日本拍攝
+image_caption_en: Fifth-generation Toyota HiAce (H200 series), side view, photographed in Japan
+image_caption_ja: 5代目 トヨタ・ハイエース（H200系）側面ビュー、日本で撮影
 image_credit: Tokumeigakarinoaoshima
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en

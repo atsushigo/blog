@@ -14,17 +14,29 @@ era: current
 debut: 1999-05
 generations:
 - code: 初代
+  code_en: 1st gen
+  code_ja: 初代
   years: 1999-05～2011
   note: 2003-11 追加首款 2 噸級油電卡車
+  note_en: Added the first 2-ton hybrid truck in November 2003
+  note_ja: 2003年11月に初の2トンクラスのハイブリッドトラックを追加
 - code: 二代
+  code_en: 2nd gen
+  code_ja: 2代目
   years: 2011-07～
   note: 2022-06 追加純電 Dutro Z EV（1 噸）；Toyota Dyna／ToyoAce 為其姊妹車
+  note_en: Added the all-electric Dutro Z EV (1-ton) in June 2022; the Toyota Dyna/ToyoAce are its sister cars
+  note_ja: 2022年6月に電気のデュトロZ EV（1トン）を追加。トヨタ・ダイナ／トヨエースが姉妹車
 why_known_zh: 日本街頭最常見的小型卡車之一，與 Toyota Dyna 同源。
+why_known_en: One of the most common small trucks on Japanese streets, sharing its origin with the Toyota Dyna.
+why_known_ja: 日本の街で最もよく見る小型トラックの一つで、トヨタ・ダイナと同じ車。
 description: 日本街頭最常見的小型卡車之一，與 Toyota Dyna 同源。
 sources:
 - https://ja.wikipedia.org/wiki/日野・デュトロ
 image: /img/cars/models/hino-dutro.jpg
 image_caption: 第二代 Hino Dutro Hybrid（ワイドキャブ，XKU712M，2017年東京車展展示）前側 3/4 視角
+image_caption_en: Second-generation Hino Dutro Hybrid (wide cab, XKU712M, shown at the 2017 Tokyo Motor Show), front three-quarter view
+image_caption_ja: 2代目 日野デュトロ ハイブリッド（ワイドキャブ、XKU712M、2017年東京モーターショーで展示）前側3/4ビュー
 image_credit: Comyu
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0

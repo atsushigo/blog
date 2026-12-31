@@ -25,7 +25,9 @@
 <style id="site-style">
 :root{--accent:{{ $s.accent | default $pre.accent }};--ink:{{ $pre.ink }};--line:{{ $pre.line }};--bg:{{ $pre.bg }};--card:{{ $pre.card }};--radius:{{ index $p.radius $rad | default "12px" }};}
 </style>
-<style id="site-font">{{ with index $p.fonts $fnt }}html body, html .cars-page{font-family:{{ . | safeCSS }};}{{ end }}</style>
+{{- /* 英文／日文頁：把對應語言的字體排在繁中字體前面（否則英文引號會用到全形字型、日文漢字會用到繁中字形） */ -}}
+{{- $fl := partial "cars/lang.html" . -}}
+<style id="site-font">{{ with index $p.fonts $fnt }}{{ $f := . }}{{ if eq $fl "en" }}{{ $f = printf "Georgia,\"Times New Roman\",%s" . }}{{ else if eq $fl "ja" }}{{ $f = printf "\"Noto Serif JP\",\"Hiragino Mincho ProN\",\"Yu Mincho\",\"BIZ UDPMincho\",%s" . }}{{ end }}html body, html .cars-page{font-family:{{ $f | safeCSS }};}{{ end }}</style>
 <script>document.documentElement.classList.add("js");</script>
 <script>
 (function () {

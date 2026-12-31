@@ -2,21 +2,33 @@ events:
 - date: '1907-03-01'
   type: founding
   title_zh: 發動機製造株式會社創立
+  title_en: "Hatsudoki Seizo Co., Ltd. founded"
+  title_ja: "発動機製造株式会社を創立"
   detail_zh: 在大阪成立，為 Daihatsu 的前身，日文維基稱為現存最古老的日本汽車製造商。
+  detail_en: "Established in Osaka as the predecessor of Daihatsu; Japanese Wikipedia calls it the oldest surviving Japanese car maker."
+  detail_ja: "大阪で設立されたダイハツの前身で、日本語版Wikipediaは現存する日本最古の自動車メーカーとしている。"
   sources:
   - https://ja.wikipedia.org/wiki/ダイハツ工業
   confidence: high
 - date: '1951-12-19'
   type: milestone
   title_zh: 改名為大發工業
+  title_en: "Renamed Daihatsu Kogyo"
+  title_ja: "ダイハツ工業に社名変更"
   detail_zh: 社名由發動機製造改為「ダイハツ工業株式會社」。
+  detail_en: "The company name changed from Hatsudoki Seizo to \"Daihatsu Kogyo Co., Ltd.\""
+  detail_ja: "社名を発動機製造から「ダイハツ工業株式会社」に変更。"
   sources:
   - https://ja.wikipedia.org/wiki/ダイハツ工業
   confidence: high
 - date: '1957-08-01'
   type: model_launch
   title_zh: Midget（ミゼット）發售
+  title_en: "Midget goes on sale"
+  title_ja: "ミゼット発売"
   detail_zh: 249cc 二行程三輪輕型貨車，成為高度成長期象徵；1959 年起推出圓方向盤 MP 型。
+  detail_en: "A 249cc two-stroke three-wheeled kei truck that became a symbol of the high-growth era; the round-steering-wheel MP type came in 1959."
+  detail_ja: "249cc 2ストロークの三輪軽トラックで、高度経済成長期の象徴となった。1959年から丸ハンドルのMP型を発売。"
   models:
   - daihatsu-midget
   sources:
@@ -25,7 +37,11 @@ events:
 - date: 1960-11
   type: model_launch
   title_zh: 初代 Hijet 發售
+  title_en: "First-generation Hijet goes on sale"
+  title_ja: "初代ハイゼット発売"
   detail_zh: Hijet 系列輕型商用車的起點，延續至今超過 60 年。
+  detail_en: "The start of the Hijet series of light commercial vehicles, which has continued for more than 60 years."
+  detail_ja: "軽商用車ハイゼットシリーズの出発点で、60年以上続いている。"
   models:
   - daihatsu-hijet
   sources:
@@ -34,14 +50,22 @@ events:
 - date: '1967-11-09'
   type: alliance
   title_zh: 與 Toyota 簽署業務提攜備忘錄
+  title_en: "Business partnership memorandum signed with Toyota"
+  title_ja: "トヨタと業務提携の覚書を締結"
   detail_zh: Toyota、Toyota 銷售公司與 Daihatsu 簽署業務合作備忘錄。
+  detail_en: "Toyota, Toyota Motor Sales and Daihatsu signed a memorandum on business cooperation."
+  detail_ja: "トヨタ、トヨタ自動車販売、ダイハツが業務提携の覚書を締結。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1961.html
   confidence: high
 - date: 1977-11
   type: model_launch
   title_zh: 初代 Charade 發售
+  title_en: "First-generation Charade goes on sale"
+  title_ja: "初代シャレード発売"
   detail_zh: 1.0L 前驅掀背車，帶動「リッターカー」風潮並獲 1978 年 Motor Fan 年度車。
+  detail_en: "A 1.0L front-wheel-drive hatchback that set off the \"liter car\" boom and won the 1978 Motor Fan Car of the Year."
+  detail_ja: "1.0L前輪駆動のハッチバックで、「リッターカー」ブームを牽引し、1978年のモーターファン・カー・オブ・ザ・イヤーを受賞。"
   models:
   - daihatsu-charade
   sources:
@@ -50,7 +74,11 @@ events:
 - date: '1980'
   type: model_launch
   title_zh: Mira（初代為 Mira Cuore）登場
+  title_en: "Mira (first generation: Mira Cuore) debuts"
+  title_ja: "ミラ（初代はミラ・クオーレ）登場"
   detail_zh: 後成為與 Suzuki Alto 並稱的輕自動車代表；1991 年創下輕自動車單一車名年銷 286,975 台紀錄。
+  detail_en: "It became a leading kei car name alongside the Suzuki Alto; in 1991 it set a record of 286,975 annual sales for a single kei car name."
+  detail_ja: "スズキ・アルトと並ぶ軽自動車の代表となり、1991年には軽自動車の1車名としての年間販売286,975台の記録を樹立。"
   models:
   - daihatsu-mira-es
   sources:
@@ -59,7 +87,11 @@ events:
 - date: 1995-08
   type: model_launch
   title_zh: 初代 Move 發售
+  title_en: "First-generation Move goes on sale"
+  title_ja: "初代ムーヴ発売"
   detail_zh: 輕自動車高車頂旅行車系列的起點。
+  detail_en: "The start of the tall-roof kei wagon series."
+  detail_ja: "軽のハイルーフワゴンシリーズの出発点。"
   models:
   - daihatsu-move
   sources:
@@ -68,7 +100,11 @@ events:
 - date: '1998-08-28'
   type: investment
   title_zh: Toyota 強化提攜並取得過半持股
+  title_en: "Toyota strengthens the partnership and takes a majority stake"
+  title_ja: "トヨタが提携を強化し過半数の株式を取得"
   detail_zh: Toyota 年表記載此日宣布強化與 Daihatsu 的提攜；日文維基稱 1998 年以公開收購取得過半股權，使 Daihatsu 成為子公司。
+  detail_en: "Toyota's chronology records this date as the announcement of a stronger partnership with Daihatsu; Japanese Wikipedia says it took a majority through a tender offer in 1998, making Daihatsu a subsidiary."
+  detail_ja: "トヨタの年表はこの日にダイハツとの提携強化を発表と記載。日本語版Wikipediaは1998年に公開買付けで過半数の株式を取得し、ダイハツが子会社になったとしている。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1991.html
   - https://ja.wikipedia.org/wiki/ダイハツ工業
@@ -76,7 +112,11 @@ events:
 - date: 2002-06
   type: model_launch
   title_zh: 初代 Copen（L880K）發售
+  title_en: "First-generation Copen (L880K) goes on sale"
+  title_ja: "初代コペン（L880K）発売"
   detail_zh: 電動硬頂敞篷的輕自動車雙座跑車，2012 年停產後 2014 年推出第二代。
+  detail_en: "A two-seat kei sports car with an electric folding hardtop; production ended in 2012 and the second generation came in 2014."
+  detail_ja: "電動ハードトップのオープンの軽2シータースポーツカー。2012年に生産終了し、2014年に2代目を発売。"
   models:
   - daihatsu-copen
   sources:
@@ -85,7 +125,11 @@ events:
 - date: 2003-11
   type: model_launch
   title_zh: 初代 Tanto 發售
+  title_en: "First-generation Tanto goes on sale"
+  title_ja: "初代タント発売"
   detail_zh: 超高車頂輕自動車，後來發展為 Daihatsu 銷量最高的主力車款；2014 年曾拿下含登錄車的年度銷售第 1。
+  detail_en: "A super-tall kei car that grew into Daihatsu's best-selling mainstay; in 2014 it ranked first in annual sales including registered cars."
+  detail_ja: "スーパーハイトの軽自動車で、のちにダイハツで最も売れる主力車種に成長。2014年には登録車を含む年間販売で1位。"
   models:
   - daihatsu-tanto
   sources:
@@ -94,21 +138,33 @@ events:
 - date: '2016-01-29'
   type: acquisition
   title_zh: Toyota 與 Daihatsu 簽訂換股契約
+  title_en: "Toyota and Daihatsu sign a share-exchange agreement"
+  title_ja: "トヨタとダイハツが株式交換契約を締結"
   detail_zh: 'Toyota 當時持股 51.2%，換股比例 1 : 0.26，目標使 Daihatsu 成為完全子公司。'
+  detail_en: "Toyota then held 51.2%, with an exchange ratio of 1 : 0.26, aiming to make Daihatsu a wholly owned subsidiary."
+  detail_ja: "トヨタの持株比率は当時51.2％で、交換比率は1：0.26。ダイハツを完全子会社とすることが目的。"
   sources:
   - https://global.toyota/en/detail/11038357
   confidence: high
 - date: '2016-08-01'
   type: acquisition
   title_zh: Daihatsu 成為 Toyota 完全子公司
+  title_en: "Daihatsu becomes a wholly owned Toyota subsidiary"
+  title_ja: "ダイハツがトヨタの完全子会社に"
   detail_zh: 股票於 2016-07-27 下市，8 月起 Toyota 持有 100%。
+  detail_en: "Its shares were delisted on July 27, 2016, and from August Toyota holds 100%."
+  detail_ja: "株式は2016年7月27日に上場廃止となり、8月からトヨタが100％を保有。"
   sources:
   - https://ja.wikipedia.org/wiki/ダイハツ工業
   confidence: high
 - date: '2016-11-09'
   type: model_launch
   title_zh: Thor 發售（同時有 Toyota Roomy／Tank、Subaru Justy）
+  title_en: "Thor goes on sale (along with the Toyota Roomy/Tank and Subaru Justy)"
+  title_ja: "トール発売（トヨタ・ルーミー／タンク、スバル・ジャスティも同時）"
   detail_zh: 由 Daihatsu 開發生產，Toyota 與 Subaru 以 OEM 方式銷售。
+  detail_en: "Developed and built by Daihatsu, and sold by Toyota and Subaru under OEM."
+  detail_ja: "ダイハツが開発・生産し、トヨタとスバルがOEMで販売。"
   models:
   - daihatsu-thor
   - toyota-roomy
@@ -119,7 +175,11 @@ events:
 - date: '2019-11-05'
   type: model_launch
   title_zh: 新 Rocky 發售（Toyota Raize 同期）
+  title_en: "New Rocky goes on sale (alongside the Toyota Raize)"
+  title_ja: "新型ロッキー発売（トヨタ・ライズと同時期）"
   detail_zh: 5 門小型跨界 SUV，與 Toyota 共同開發。
+  detail_en: "A five-door compact crossover SUV developed jointly with Toyota."
+  detail_ja: "5ドアの小型クロスオーバーSUVで、トヨタと共同開発。"
   models:
   - daihatsu-rocky
   sources:
@@ -128,7 +188,11 @@ events:
 - date: '2020-06-10'
   type: model_launch
   title_zh: Taft 發售
+  title_en: "Taft goes on sale"
+  title_ja: "タフト発売"
   detail_zh: 輕自動車跨界 SUV，繼承 Cast Activa 的定位。
+  detail_en: "A crossover SUV kei car that carries on the positioning of the Cast Activa."
+  detail_ja: "軽のクロスオーバーSUVで、キャスト アクティバの位置づけを受け継ぐ。"
   models:
   - daihatsu-taft
   sources:
@@ -137,7 +201,11 @@ events:
 - date: '2023-05-19'
   type: scandal
   title_zh: Rocky／Raize 油電版因側撞測試違規停產停售
+  title_en: "Rocky/Raize hybrids halted from production and sales over side-impact test violations"
+  title_ja: "ロッキー／ライズのハイブリッドが側面衝突試験の不正で生産・販売停止"
   detail_zh: 發現側面碰撞測試程序不當，約 7～8 萬台受影響；該油電車型 2024-07-17 才復產。
+  detail_en: "Improper side-impact test procedures were found, affecting about 70,000–80,000 cars; the hybrid models only resumed production on July 17, 2024."
+  detail_ja: "側面衝突試験の手順の不備が見つかり、約7〜8万台が影響を受けた。このハイブリッド車は2024年7月17日にようやく生産再開。"
   models:
   - daihatsu-rocky
   sources:
@@ -146,7 +214,11 @@ events:
 - date: '2023-12-20'
   type: scandal
   title_zh: 認證不正全面曝光，全車種停止出貨
+  title_en: "Certification scandal fully exposed; shipments of all models halted"
+  title_ja: "認証不正が全面的に発覚し、全車種の出荷停止"
   detail_zh: 第三方委員會調查認定 64 個車型、174 項不當行為，最早可溯及 1989 年；Daihatsu 暫停所有國內車款出貨。
+  detail_en: "A third-party committee found 64 models and 174 improper acts, going back as far as 1989; Daihatsu suspended shipments of all domestic models."
+  detail_ja: "第三者委員会の調査で64車種・174項目の不正が認定され、最も古いものは1989年にさかのぼる。ダイハツは国内向け全車種の出荷を停止。"
   sources:
   - https://ja.wikipedia.org/wiki/ダイハツ工業
   - https://paultan.org/2024/01/16/daihatsu-procedural-irregularities-rectification-order-issued-3-vehicle-type-approvals-revoked/
@@ -154,7 +226,11 @@ events:
 - date: '2024-01-26'
   type: scandal
   title_zh: 國交省撤銷 3 款商用車型式指定
+  title_en: "Ministry of Land, Infrastructure, Transport and Tourism revokes type approval for three commercial models"
+  title_ja: "国土交通省が商用3車種の型式指定を取り消し"
   detail_zh: 撤銷 Gran Max、Toyota Town Ace、Mazda Bongo 等 OEM 商用車型式指定（1-16 先行公告，1-26 為正式處分日，來源日期略異）。
+  detail_en: "Type approval was revoked for OEM commercial models including the Gran Max, Toyota Town Ace and Mazda Bongo (announced January 16, with January 26 as the formal action date; sources differ slightly)."
+  detail_ja: "グランマックス、トヨタ・タウンエース、マツダ・ボンゴなどOEM商用車の型式指定を取り消し（1月16日に先行公表、1月26日が正式な処分日。出典により日付が少し異なる）。"
   sources:
   - https://paultan.org/2024/01/16/daihatsu-procedural-irregularities-rectification-order-issued-3-vehicle-type-approvals-revoked/
   - https://www.insurancejournal.com/news/international/2024/01/16/755700.htm
@@ -162,28 +238,44 @@ events:
 - date: '2024-03-01'
   type: milestone
   title_zh: 井上雅宏接任社長，董事長職廢止
+  title_en: "Masahiro Inoue becomes president; the chairman post is abolished"
+  title_ja: "井上雅宏氏が社長に就任、会長職は廃止"
   detail_zh: 第 19 任社長 Masahiro Inoue 就任，並廢除會長職，Toyota 介入認證監督。
+  detail_en: "Masahiro Inoue took office as the 19th president and the chairman post was abolished; Toyota stepped in to supervise certification."
+  detail_ja: "第19代社長に井上雅宏氏が就任し、会長職を廃止。トヨタが認証の監督に関与。"
   sources:
   - https://ja.wikipedia.org/wiki/ダイハツ工業
   confidence: high
 - date: '2024-05-07'
   type: milestone
   title_zh: 國內全部工廠恢復生產
+  title_en: "All domestic plants resume production"
+  title_ja: "国内の全工場が生産再開"
   detail_zh: 京都（2-12）、大分（2-26）、滋賀（3-18）依序復工，本社（池田）工廠 5 月 7 日復工。
+  detail_en: "Kyoto (February 12), Oita (February 26) and Shiga (March 18) restarted in turn, and the head-office (Ikeda) plant restarted on May 7."
+  detail_ja: "京都（2月12日）、大分（2月26日）、滋賀（3月18日）の順に再開し、本社（池田）工場は5月7日に再開。"
   sources:
   - https://ja.wikipedia.org/wiki/ダイハツ工業
   confidence: high
 - date: '2025-01-29'
   type: milestone
   title_zh: 宣布重返 CJPT
+  title_en: "Announces its return to CJPT"
+  title_ja: "CJPTへの復帰を発表"
   detail_zh: 2024-02-13 曾退出商用車合作企業 CJPT，2025 年宣布回歸。
+  detail_en: "It left the commercial-vehicle cooperation company CJPT on February 13, 2024, and announced its return in 2025."
+  detail_ja: "2024年2月13日に商用車の協業会社CJPTを脱退し、2025年に復帰を発表。"
   sources:
   - https://ja.wikipedia.org/wiki/ダイハツ工業
   confidence: high
 - date: '2025-06-05'
   type: model_launch
   title_zh: 第七代 Move（LA850/860S）發售
+  title_en: "Seventh-generation Move (LA850/860S) goes on sale"
+  title_ja: "7代目ムーヴ（LA850/860S）発売"
   detail_zh: 認證不正後的復甦象徵車款，2025-10 重新拿回輕自動車單月銷售第一。
+  detail_en: "A car that symbolizes the recovery after the certification scandal; in October 2025 it regained first place in monthly kei car sales."
+  detail_ja: "認証不正後の回復を象徴する車種で、2025年10月に軽自動車の月間販売で首位に返り咲いた。"
   models:
   - daihatsu-move
   sources:
@@ -193,7 +285,11 @@ events:
 - date: '2026-08-31'
   type: exit
   title_zh: 第二代 Copen 結束生產
+  title_en: "Second-generation Copen ends production"
+  title_ja: "2代目コペンが生産終了"
   detail_zh: LA400K 自 2014-06-19 銷售至 2026-08-31；Daihatsu 表示正在評估後繼車型，K-OPEN 概念車於 JMS 2025 亮相。
+  detail_en: "The LA400K was sold from June 19, 2014 to August 31, 2026; Daihatsu says it is evaluating a successor, and the K-OPEN concept appeared at JMS 2025."
+  detail_ja: "LA400Kは2014年6月19日から2026年8月31日まで販売。ダイハツは後継車を検討中としており、K-OPENコンセプトはJMS 2025で披露された。"
   models:
   - daihatsu-copen
   sources:
@@ -202,7 +298,11 @@ events:
 - date: '2026-12-22'
   type: milestone
   title_zh: 公布輕自動車用強混合動力 e-SMART HYBRID
+  title_en: "Announces e-SMART HYBRID, a strong hybrid for kei cars"
+  title_ja: "軽自動車向けストロングハイブリッド「e-SMART HYBRID」を発表"
   detail_zh: 串聯式混合動力，宣稱省油 20～30%，搭載新車預計 2027 年春季前後上市（哪款車尚未官方確認）。
+  detail_en: "A series hybrid claimed to save 20–30% fuel; cars carrying it are expected around spring 2027 (which model is not officially confirmed)."
+  detail_ja: "シリーズ式ハイブリッドで、燃料を20〜30％節約するとされる。搭載車は2027年春ごろに発売予定（どの車種かは公式には未確認）。"
   sources:
   - https://www.webcg.net/articles/-/54717
   - https://ja.wikipedia.org/wiki/ダイハツ工業

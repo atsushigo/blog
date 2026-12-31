@@ -4,7 +4,6 @@
   <p class="crumb"><a href="{{ "/topics/" | relLangURL }}">{{ i18n "tp_crumb" }}</a></p>
   <h1 class="page-title">{{ .Title }}</h1>
   {{ with .Params.description }}<p class="lead-text">{{ . }}</p>{{ end }}
-  {{ partial "cars/langnotice.html" . }}
   <article class="topic-body cars-intro">{{ .Content }}</article>
 
   {{ $segs := .Params.segments_shown }}

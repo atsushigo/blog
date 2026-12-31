@@ -16,12 +16,18 @@ generations:
 - code: 510
   years: 1967-
   note: 英文維基 Nissan 頁記載 1967 年推出，與 L 系列引擎同年登場；停產年份未查證。
+  note_en: English Wikipedia's Nissan page says it launched in 1967, the same year as the L-series engine; the end of production has not been verified.
+  note_ja: 英語版Wikipediaの日産のページには1967年発売で、Lシリーズエンジンと同年登場と記載。生産終了年は未確認。
 why_known_zh: Datsun 於 1960 年代末推出的小型房車，與 L 系列引擎同年登場。
+why_known_en: A small sedan Datsun launched in the late 1960s, debuting the same year as the L-series engine.
+why_known_ja: 1960年代末にダットサンが発売した小型セダンで、Lシリーズエンジンと同じ年に登場。
 description: Datsun 於 1960 年代末推出的小型房車，與 L 系列引擎同年登場。
 sources:
 - https://en.wikipedia.org/wiki/Nissan
 image: /img/cars/models/datsun-510.jpg
 image_caption: 1972 年式 Datsun 510 Wagon（第一代 510，旅行車車身，美國車聚拍攝）
+image_caption_en: 1972 Datsun 510 Wagon (first-generation 510, station wagon body, photographed at a US car meet)
+image_caption_ja: 1972年式 ダットサン510ワゴン（初代510、ステーションワゴン、米国のミーティングで撮影）
 image_credit: MercurySable99
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0

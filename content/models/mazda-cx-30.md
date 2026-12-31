@@ -16,12 +16,18 @@ generations:
 - code: DM
   years: 2019-
   note: 2019 年 3 月日內瓦發表；日本 2019-10-24 發售，在廣島（宇品）生產
+  note_en: Unveiled in Geneva in March 2019; on sale in Japan on October 24, 2019, built in Hiroshima (Ujina)
+  note_ja: 2019年3月にジュネーブで発表。日本では2019年10月24日に発売、広島（宇品）で生産
 why_known_zh: 介於 CX-3 與 CX-5 之間的都會 SUV，日本市場的小型 Mazda SUV 主力。
+why_known_en: An urban SUV between the CX-3 and CX-5, the mainstay of Mazda's small SUVs in the Japanese market.
+why_known_ja: CX-3とCX-5の間に位置する都市型SUVで、日本市場でのマツダの小型SUVの主力。
 description: 介於 CX-3 與 CX-5 之間的都會 SUV，日本市場的小型 Mazda SUV 主力。
 sources:
 - https://en.wikipedia.org/wiki/Mazda_CX-30
 image: /img/cars/models/mazda-cx-30.jpg
 image_caption: CX-30 DM（2019-）SKYACTIV-G 2.0 Signature Style，日本市場，側前 3/4
+image_caption_en: CX-30 DM (2019–) SKYACTIV-G 2.0 Signature Style, Japanese market, side-front three-quarter
+image_caption_ja: CX-30 DM（2019年〜）SKYACTIV-G 2.0 Signature Style、日本市場、側前3/4ビュー
 image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en

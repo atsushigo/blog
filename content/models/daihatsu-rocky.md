@@ -16,15 +16,23 @@ generations:
 - code: F300S
   years: 1990-06～2002
   note: 初代越野車，日本 1997 停售
+  note_en: First-generation off-roader, ended sales in Japan in 1997
+  note_ja: 初代はオフロード車で、日本では1997年に販売終了
 - code: A200S/A210S
   years: 2019-11-05～
   note: 與 Toyota Raize 同期；2021-11 e-SMART HYBRID；2023-05 因認證不正停產，2024-07-17 恢復
+  note_en: Same period as the Toyota Raize; e-SMART HYBRID in November 2021; production halted in May 2023 due to the certification scandal and resumed on July 17, 2024
+  note_ja: トヨタ・ライズと同時期。2021年11月にe-SMART HYBRID。2023年5月に認証不正で生産停止、2024年7月17日に再開
 why_known_zh: Daihatsu 的小型跨界 SUV，與 Toyota Raize 為姊妹車。
+why_known_en: Daihatsu's compact crossover SUV, a sister car to the Toyota Raize.
+why_known_ja: ダイハツの小型クロスオーバーSUVで、トヨタ・ライズの姉妹車。
 description: Daihatsu 的小型跨界 SUV，與 Toyota Raize 為姊妹車。
 sources:
 - https://ja.wikipedia.org/wiki/ダイハツ・ロッキー
 image: /img/cars/models/daihatsu-rocky.jpg
 image_caption: 2019年第二代 Daihatsu Rocky G（A200S）前側 3/4 視角
+image_caption_en: 2019 second-generation Daihatsu Rocky G (A200S), front three-quarter view
+image_caption_ja: 2019年 2代目 ダイハツ・ロッキー G（A200S）前側3/4ビュー
 image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0

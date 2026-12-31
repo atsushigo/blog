@@ -2,28 +2,44 @@ events:
 - date: '1914'
   type: founding
   title_zh: DAT 第一輛汽車誕生
+  title_en: "The first DAT car is born"
+  title_ja: "DAT第1号車が誕生"
   detail_zh: 快進社在東京製造 DAT，名稱為三位出資者姓氏首字母，是 Datsun 名稱的源頭。
+  detail_en: "Kaishinsha built the DAT in Tokyo; the name is the initials of its three backers' surnames and the origin of the Datsun name."
+  detail_ja: "快進社が東京でDATを製造。名称は出資者3人の姓の頭文字で、ダットサンの名前の由来。"
   sources:
   - https://en.wikipedia.org/wiki/Datsun
   confidence: medium
 - date: '1931'
   type: model_launch
   title_zh: 小型車定名「Datson」
+  title_en: "The small car is named \"Datson\""
+  title_ja: "小型車が「ダットソン」と命名"
   detail_zh: DAT 汽車的小型車以「Datson」之名（DAT 之子）推出，1933 年起改稱 Datsun。
+  detail_en: "DAT Motorcar's small car was launched as \"Datson\" (son of DAT) and was renamed Datsun from 1933."
+  detail_ja: "DAT自動車商会の小型車が「ダットソン」（DATの息子）の名で発売され、1933年から「ダットサン」に改称。"
   sources:
   - https://en.wikipedia.org/wiki/Datsun
   confidence: medium
 - date: '1958'
   type: milestone
   title_zh: Datsun 進入美國市場
+  title_en: "Datsun enters the US market"
+  title_ja: "ダットサンが米国市場に進出"
   detail_zh: 自加州開始銷售，Bluebird 等車款開啟日產在北美的事業；1960 年成立美國日產（NMC）。
+  detail_en: "Sales began in California, and models such as the Bluebird started Nissan's business in North America; Nissan Motor Corporation in USA (NMC) was founded in 1960."
+  detail_ja: "カリフォルニアで販売を開始し、ブルーバードなどが日産の北米事業の幕開けとなった。1960年に米国日産（NMC）を設立。"
   sources:
   - https://en.wikipedia.org/wiki/Datsun
   confidence: medium
 - date: '1969'
   type: model_launch
   title_zh: Datsun 240Z（Fairlady Z）登場
+  title_en: "Datsun 240Z (Fairlady Z) debuts"
+  title_ja: "ダットサン240Z（フェアレディZ）登場"
   detail_zh: 平價的後輪驅動 GT 跑車，成為 Datsun 在北美最具代表性的車款。
+  detail_en: "An affordable rear-wheel-drive GT sports car that became Datsun's signature model in North America."
+  detail_ja: "手頃な後輪駆動のGTスポーツカーで、北米でのダットサンを最も象徴する車種となった。"
   models:
   - datsun-240z
   sources:
@@ -33,14 +49,22 @@ events:
 - date: '1981'
   type: milestone
   title_zh: 宣布美國市場由 Datsun 改用 Nissan 名稱
+  title_en: "Announces the US market will switch from Datsun to the Nissan name"
+  title_ja: "米国市場でダットサンからニッサンの名称へ切り替えると発表"
   detail_zh: 1981 年秋天宣布，1982～1984 年進行更名宣傳。
+  detail_en: "Announced in the autumn of 1981, with the renaming campaign running from 1982 to 1984."
+  detail_ja: "1981年秋に発表し、1982〜1984年に名称変更のキャンペーンを実施。"
   sources:
   - https://en.wikipedia.org/wiki/Datsun
   confidence: medium
 - date: 1986-03
   type: exit
   title_zh: 日產逐步停用 Datsun 品牌
+  title_en: "Nissan phases out the Datsun brand"
+  title_ja: "日産がダットサンのブランドを段階的に廃止"
   detail_zh: 英文維基 Datsun 頁寫 1986 年 3 月完成；日產頁寫 1984 年淘汰、1985 年完全停用，來源不一致。
+  detail_en: "English Wikipedia's Datsun page says it was completed in March 1986; the Nissan page says it was phased out in 1984 and fully retired in 1985; the sources do not agree."
+  detail_ja: "英語版Wikipediaのダットサンのページは1986年3月に完了、日産のページは1984年に廃止開始、1985年に完全廃止と記載。出典が一致しない。"
   sources:
   - https://en.wikipedia.org/wiki/Datsun
   - https://en.wikipedia.org/wiki/Nissan
@@ -48,14 +72,22 @@ events:
 - date: '2012-03-20'
   type: brand_launch
   title_zh: 宣布復活 Datsun，定位新興市場低價品牌
+  title_en: "Announces Datsun's revival as a low-price brand for emerging markets"
+  title_ja: "ダットサンの復活を発表、新興国向けの低価格ブランドに"
   detail_zh: 鎖定印尼、印度、俄羅斯、南非與尼泊爾。
+  detail_en: "Targeting Indonesia, India, Russia, South Africa and Nepal."
+  detail_ja: "インドネシア、インド、ロシア、南アフリカ、ネパールを対象とする。"
   sources:
   - https://en.wikipedia.org/wiki/Datsun
   confidence: medium
 - date: '2013-07-15'
   type: model_launch
   title_zh: 在新德里以 Datsun Go 正式重新亮相
+  title_en: "Officially relaunched in New Delhi with the Datsun Go"
+  title_ja: "ニューデリーでダットサン・ゴーとともに正式に再登場"
   detail_zh: 英文維基的導言寫 2013 年 6 月、內文寫 7 月 15 日，此處採內文日期；之後有 Go+、on-DO、redi-GO、mi-DO、Cross。
+  detail_en: "English Wikipedia's introduction says June 2013 and its body says July 15; the body date is used here; the Go+, on-DO, redi-GO, mi-DO and Cross followed."
+  detail_ja: "英語版Wikipediaの冒頭は2013年6月、本文は7月15日と記載しており、ここでは本文の日付を採用。その後Go+、on-DO、redi-GO、mi-DO、Crossが続いた。"
   models:
   - datsun-go
   sources:
@@ -64,14 +96,22 @@ events:
 - date: 2019-11
   type: exit
   title_zh: 宣布印尼與俄羅斯 2020 年停產
+  title_en: "Announces production in Indonesia and Russia will end in 2020"
+  title_ja: "インドネシアとロシアで2020年に生産終了すると発表"
   detail_zh: 市場表現不佳，兩國生產於 2020 年結束。
+  detail_en: "Performance in the markets was poor, and production in both countries ended in 2020."
+  detail_ja: "市場での成績が振るわず、両国での生産は2020年に終了。"
   sources:
   - https://en.wikipedia.org/wiki/Datsun
   confidence: medium
 - date: 2022-04
   type: exit
   title_zh: 宣布終止印度生產，Datsun 品牌再度消失
+  title_en: "Announces the end of production in India; the Datsun brand disappears again"
+  title_ja: "インドでの生産終了を発表し、ダットサンのブランドは再び消滅"
   detail_zh: Go 與 redi-GO 為最後產品，品牌就此結束；英文維基 Nissan 頁寫 2022 年 Datsun 銷售終止。
+  detail_en: "The Go and redi-GO were the last products and the brand ended there; English Wikipedia's Nissan page says Datsun sales ended in 2022."
+  detail_ja: "ゴーとredi-GOが最後の製品となり、ブランドはここで終了。英語版Wikipediaの日産のページは2022年にダットサンの販売が終了したと記載。"
   sources:
   - https://en.wikipedia.org/wiki/Datsun
   - https://en.wikipedia.org/wiki/Nissan

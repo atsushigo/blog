@@ -7,6 +7,7 @@
   {{- else if eq .Section "models" -}}{{- if .IsPage -}}{{- $t = .Params.name_en -}}{{- else -}}{{- $t = i18n "t_models" -}}{{- end -}}
   {{- else if eq .Section "topics" -}}{{- if not .IsPage -}}{{- $t = i18n "t_topics" -}}{{- end -}}
   {{- else if eq .Section "relationships" -}}{{- $t = i18n "t_rel" -}}
+  {{- else if or (eq .Section "series") (eq .Section "segments") -}}{{- $t = partial "cars/t.html" (dict "o" .Params "k" "title") | default .Title -}}
   {{- else if eq .Section "about" -}}{{- $t = i18n "t_about" -}}
   {{- end -}}
 {{- end -}}

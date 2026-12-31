@@ -1,4 +1,0 @@
-{{- /* 非繁中語言時提醒：此頁說明文字仍是中文。呼叫：partial "cars/langnotice.html" . （頁面）。只在頁面有內文時顯示。 */ -}}
-{{- if ne (partial "cars/lang.html" .) "zh" -}}
-<p class="lang-notice" role="note">{{ i18n "lang_notice" }}</p>
-{{- end -}}

@@ -2,7 +2,11 @@ events:
 - date: '1989-11-08'
   type: brand_launch
   title_zh: Infiniti 於美國創立，推出 Q45 與 M30
+  title_en: "Infiniti founded in the US, launching the Q45 and M30"
+  title_ja: "インフィニティが米国で創立、Q45とM30を発売"
   detail_zh: 日產的高級品牌首批車款為旗艦 Q45 與雙門 M30；Q45 在日本以「日產 Infiniti Q45」經 Prince 店銷售。
+  detail_en: "The first models of Nissan's premium brand were the flagship Q45 and the two-door M30; in Japan the Q45 was sold as the \"Nissan Infiniti Q45\" through Prince dealers."
+  detail_ja: "日産の高級ブランドの最初の車種は、フラッグシップのQ45と2ドアのM30。日本ではQ45が「日産インフィニティQ45」としてプリンス店で販売された。"
   models:
   - infiniti-q45
   sources:
@@ -12,14 +16,22 @@ events:
 - date: 1990-09
   type: model_launch
   title_zh: 小型房車 G20 登場
+  title_en: "The compact sedan G20 debuts"
+  title_ja: "コンパクトセダンのG20登場"
   detail_zh: Infiniti 第二款車型，以入門房車擴充產品線。
+  detail_en: "Infiniti's second model, widening the lineup with an entry-level sedan."
+  detail_ja: "インフィニティの2車種目で、エントリー向けのセダンでラインナップを拡充。"
   sources:
   - https://en.wikipedia.org/wiki/Infiniti
   confidence: medium
 - date: '2002'
   type: model_launch
   title_zh: G35 登場（日本名 Skyline）
+  title_en: "G35 debuts (the Skyline in Japan)"
+  title_ja: "G35登場（日本名スカイライン）"
   detail_zh: 以 V35 Skyline 為基礎，2003 年獲 Motor Trend 年度風雲車，確立品牌運動定位。
+  detail_en: "Based on the V35 Skyline, it won Motor Trend Car of the Year in 2003 and established the brand's sporty positioning."
+  detail_ja: "V35スカイラインをベースにし、2003年にモータートレンドのカー・オブ・ザ・イヤーを獲得し、ブランドのスポーティな位置づけを確立。"
   models:
   - infiniti-q50
   sources:
@@ -28,28 +40,44 @@ events:
 - date: '2003'
   type: model_launch
   title_zh: 跑旅 SUV FX35／FX45 登場
+  title_en: "The sporty SUVs FX35/FX45 debut"
+  title_ja: "スポーティSUVのFX35／FX45登場"
   detail_zh: FX 系列為品牌早期代表性的運動休旅車。
+  detail_en: "The FX series was the brand's early representative sporty SUV."
+  detail_ja: "FXシリーズは、ブランド初期の代表的なスポーティSUV。"
   sources:
   - https://en.wikipedia.org/wiki/Infiniti
   confidence: medium
 - date: '2008'
   type: milestone
   title_zh: 正式進軍歐洲市場
+  title_en: "Officially enters the European market"
+  title_ja: "欧州市場に正式に進出"
   detail_zh: 2008 年 3 月日內瓦車展亮相，同年年底在歐洲正式開賣。
+  detail_en: "Shown at the Geneva Motor Show in March 2008, with official sales in Europe at the end of the year."
+  detail_ja: "2008年3月のジュネーブモーターショーで公開し、同年末に欧州で正式に販売開始。"
   sources:
   - https://en.wikipedia.org/wiki/Infiniti
   confidence: medium
 - date: '2012'
   type: milestone
   title_zh: 全球總部由橫濱遷至香港
+  title_en: "Global headquarters moves from Yokohama to Hong Kong"
+  title_ja: "グローバル本社を横浜から香港へ移転"
   detail_zh: 品牌總部移往香港，由 Johan de Nysschen 出任品牌負責人。
+  detail_en: "The brand headquarters moved to Hong Kong, with Johan de Nysschen becoming head of the brand."
+  detail_ja: "ブランド本社が香港へ移り、ヨハン・デ・ニスチェン氏がブランドの責任者に就任。"
   sources:
   - https://en.wikipedia.org/wiki/Infiniti
   confidence: medium
 - date: '2013'
   type: milestone
   title_zh: 全車系改為 Q／QX 命名
+  title_en: "Whole lineup renamed with Q/QX naming"
+  title_ja: "全車種をQ／QX系の名称に変更"
   detail_zh: M 改名 Q70、G 房車改名 Q50、QX56 改名 QX80。
+  detail_en: "The M became the Q70, the G sedan the Q50 and the QX56 the QX80."
+  detail_ja: "MはQ70、GセダンはQ50、QX56はQX80に改名。"
   models:
   - infiniti-q50
   - infiniti-qx80
@@ -59,14 +87,22 @@ events:
 - date: '2019'
   type: exit
   title_zh: 退出西歐、澳紐市場，總部遷回橫濱
+  title_en: "Withdraws from Western Europe and Australia/New Zealand, and the headquarters moves back to Yokohama"
+  title_ja: "西欧とオセアニアから撤退し、本社を横浜へ戻す"
   detail_zh: 3 月宣布退出西歐，9 月 3 日宣布退出澳洲與紐西蘭，Sunderland 廠停止 Infiniti 組裝，總部同年遷回橫濱；2020 年另退出韓國、香港等市場。
+  detail_en: "In March it announced the exit from Western Europe and on September 3 the exit from Australia and New Zealand; the Sunderland plant stopped Infiniti assembly, and the headquarters moved back to Yokohama that year; in 2020 it also left markets such as South Korea and Hong Kong."
+  detail_ja: "3月に西欧からの撤退、9月3日にオーストラリアとニュージーランドからの撤退を発表。サンダーランド工場でのインフィニティの組み立ては停止し、同年に本社は横浜へ戻った。2020年には韓国や香港などの市場からも撤退。"
   sources:
   - https://en.wikipedia.org/wiki/Infiniti
   confidence: high
 - date: 2024-08
   type: milestone
   title_zh: Q50 停產，車系僅剩 SUV
+  title_en: "Q50 ends production; the lineup is only SUVs"
+  title_ja: "Q50が生産終了し、車種はSUVのみに"
   detail_zh: 長壽房車 Q50 停產後，Infiniti 全面轉為 SUV 陣容。
+  detail_en: "After the long-running Q50 sedan ended, Infiniti turned fully to an SUV lineup."
+  detail_ja: "長寿セダンのQ50が生産終了となり、インフィニティはSUVのラインナップに全面転換。"
   models:
   - infiniti-q50
   sources:

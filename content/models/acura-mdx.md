@@ -14,12 +14,22 @@ era: current
 debut: '2001'
 generations:
 - code: 初代
+  code_en: 1st gen
+  code_ja: 初代
   years: 2001-2006
   note: 2001 年登場。
+  note_en: Debuted in 2001.
+  note_ja: 2001年登場。
 - code: 第二代
+  code_en: 2nd gen
+  code_ja: 2代目
   years: 2006-
   note: 2006 年秋改款；其後世代細節未查證。
+  note_en: Redesigned in autumn 2006; details of later generations have not been verified.
+  note_ja: 2006年秋にモデルチェンジ。以降の世代の詳細は未確認。
 why_known_zh: Acura 的中大型 SUV，2001 年起販售。
+why_known_en: Acura's mid-to-large SUV, on sale since 2001.
+why_known_ja: アキュラの中大型SUVで、2001年から販売。
 description: Acura 的中大型 SUV，2001 年起販售。
 sources:
 - https://en.wikipedia.org/wiki/Acura

@@ -5,7 +5,6 @@
 <div class="container cars-page nav-pad" role="main">
   <h1 class="page-title">{{ partial "cars/ptitle.html" . }}</h1>
   <p class="lead-text">{{ partial "cars/pdesc.html" . }}{{ i18n "sep_period" }}{{ i18n "mk_lead" }}</p>
-  {{ partial "cars/langnotice.html" . }}
 
   {{ range $g := slice "toyota-group" "nissan-alliance" "honda-group" "independent" }}
     {{ $in := where $all "Params.group" $g }}

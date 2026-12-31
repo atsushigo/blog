@@ -2,7 +2,11 @@ events:
 - date: '1917'
   type: model_launch
   title_zh: 三菱造船製造 Model A，日本首款量產乘用車
+  title_en: "Mitsubishi Shipbuilding builds the Model A, Japan's first mass-produced passenger car"
+  title_ja: "三菱造船がモデルAを製造、日本初の量産乗用車"
   detail_zh: 三菱造船神戶造船所製造的 Model A，僅生產約 22 輛、1921 年停產，被視為三菱汽車的原點。
+  detail_en: "Built at the Kobe Shipyard of Mitsubishi Shipbuilding, only about 22 were made and production ended in 1921; it is seen as the origin of Mitsubishi Motors."
+  detail_ja: "三菱造船の神戸造船所が製造したモデルAは、生産は約22台にとどまり、1921年に生産終了。三菱自動車の原点と見られている。"
   sources:
   - https://en.wikipedia.org/wiki/Mitsubishi_Motors
   - https://ja.wikipedia.org/wiki/三菱自動車工業
@@ -10,7 +14,11 @@ events:
 - date: '1970-04-22'
   type: founding
   title_zh: 三菱汽車工業成立
+  title_en: "Mitsubishi Motors founded"
+  title_ja: "三菱自動車工業を設立"
   detail_zh: 由三菱重工業全額出資設立，同年 6 月起自重工業接手汽車事業。
+  detail_en: "Established with full funding from Mitsubishi Heavy Industries, and from June it took over the automobile business from Heavy Industries."
+  detail_ja: "三菱重工業の全額出資で設立され、同年6月から重工業から自動車事業を引き継いだ。"
   sources:
   - https://ja.wikipedia.org/wiki/三菱自動車工業
   - https://en.wikipedia.org/wiki/Mitsubishi_Motors
@@ -18,14 +26,22 @@ events:
 - date: '1971'
   type: investment
   title_zh: 美國 Chrysler 取得 15% 股權
+  title_en: "US Chrysler takes a 15% stake"
+  title_ja: "米国クライスラーが15％を取得"
   detail_zh: 三菱重工業出售 15% 給 Chrysler，Galant 以 Dodge Colt 在美國銷售；Chrysler 持股至 1992～1993 年間逐步退出。
+  detail_en: "Mitsubishi Heavy Industries sold 15% to Chrysler, and the Galant was sold in the US as the Dodge Colt; Chrysler gradually exited by 1992–1993."
+  detail_ja: "三菱重工業が15％をクライスラーに売却し、ギャランは米国でダッジ・コルトとして販売。クライスラーは1992〜1993年にかけて段階的に撤退。"
   sources:
   - https://en.wikipedia.org/wiki/Mitsubishi_Motors
   confidence: high
 - date: 1982-05
   type: model_launch
   title_zh: 初代 Pajero 上市
+  title_en: "First-generation Pajero launched"
+  title_ja: "初代パジェロ発売"
   detail_zh: 短軸三門 4WD，後在達卡拉力賽累積多次冠軍；第五代 Pajero 傳出將在 2026 年復活（細節待確認）。
+  detail_en: "A short-wheelbase three-door 4WD that later piled up several Dakar Rally wins; a fifth-generation Pajero is reported to return in 2026 (details to be confirmed)."
+  detail_ja: "ショートボディの3ドア4WDで、のちにダカールラリーで何度も優勝。5代目パジェロは2026年に復活すると伝えられている（詳細は要確認）。"
   models:
   - mitsubishi-pajero
   sources:
@@ -34,7 +50,11 @@ events:
 - date: 1992-10
   type: model_launch
   title_zh: 初代 Lancer Evolution 上市
+  title_en: "First-generation Lancer Evolution launched"
+  title_ja: "初代ランサーエボリューション発売"
   detail_zh: Evolution I（CD9A）開啟 Evo 系列，Tommi Makinen 曾以 Evo 贏得 WRC 車手冠軍；Evo X 於 2007 年 10 月上市，2016 年停產。
+  detail_en: "The Evolution I (CD9A) started the Evo series, and Tommi Mäkinen won the WRC drivers' title with the Evo; the Evo X went on sale in October 2007 and ended production in 2016."
+  detail_ja: "エボリューションI（CD9A）でエボシリーズが始まり、トミ・マキネンがエボでWRCのドライバーズタイトルを獲得。エボXは2007年10月に発売、2016年に生産終了。"
   models:
   - mitsubishi-lancer-evolution
   sources:
@@ -43,7 +63,11 @@ events:
 - date: '2000'
   type: scandal
   title_zh: 瑕疵隱匿（リコール隠し）曝光
+  title_en: "Defect concealment (recall cover-up) exposed"
+  title_ja: "欠陥隠し（リコール隠し）が発覚"
   detail_zh: 2000 年多起瑕疵被揭發，社長辭任；2004 年再被揭發，高層遭逮捕（2004 年 3 月、6 月）。
+  detail_en: "Several defects were exposed in 2000 and the president resigned; it was exposed again in 2004 and executives were arrested (March and June 2004)."
+  detail_ja: "2000年に複数の欠陥が明るみに出て社長が辞任。2004年に再び発覚し、幹部が逮捕された（2004年3月、6月）。"
   sources:
   - https://en.wikipedia.org/wiki/Mitsubishi_Motors
   - https://ja.wikipedia.org/wiki/三菱自動車工業
@@ -51,14 +75,22 @@ events:
 - date: '2003'
   type: split
   title_zh: 商用車部門分家為三菱扶桑卡車巴士
+  title_en: "Commercial-vehicle division spun off as Mitsubishi Fuso Truck and Bus"
+  title_ja: "商用車部門が三菱ふそうトラック・バスとして分離"
   detail_zh: 三菱的卡車與巴士事業分離為 Mitsubishi Fuso Truck and Bus，後由 Daimler（今 Daimler Truck）取得多數股權。
+  detail_en: "Mitsubishi's truck and bus business was separated as Mitsubishi Fuso Truck and Bus, later with Daimler (now Daimler Truck) taking a majority."
+  detail_ja: "三菱のトラックとバスの事業が三菱ふそうトラック・バスとして分離し、のちにダイムラー（現ダイムラー・トラック）が過半数の株式を取得。"
   sources:
   - https://ja.wikipedia.org/wiki/三菱ふそうトラック・バス
   confidence: medium
 - date: '2005-11-11'
   type: exit
   title_zh: DaimlerChrysler 出售全數持股
+  title_en: "DaimlerChrysler sells all its shares"
+  title_ja: "ダイムラー・クライスラーが全株式を売却"
   detail_zh: 戴姆勒克萊斯勒出清三菱汽車股份，資本關係解消；同年 1 月三菱重工等參與 5,400 億日圓援助。
+  detail_en: "DaimlerChrysler sold all its Mitsubishi Motors shares, ending the capital relationship; in January of the same year Mitsubishi Heavy Industries and others took part in a 540 billion yen support package."
+  detail_ja: "ダイムラー・クライスラーが三菱自動車の株式をすべて売却し、資本関係が解消。同年1月には三菱重工業などが5,400億円の支援に参加。"
   sources:
   - https://ja.wikipedia.org/wiki/三菱自動車工業
   - https://en.wikipedia.org/wiki/Mitsubishi_Motors
@@ -66,7 +98,11 @@ events:
 - date: '2007-01-31'
   type: model_launch
   title_zh: Delica D:5 上市
+  title_en: "Delica D:5 launched"
+  title_ja: "デリカD:5発売"
   detail_zh: 2006 年 10 月先行發表，2019 年 2 月大改款後持續販售。
+  detail_en: "Unveiled first in October 2006, and it has continued on sale since the major change in February 2019."
+  detail_ja: "2006年10月に先行発表され、2019年2月の大幅改良後も販売が続いている。"
   models:
   - mitsubishi-delica-d5
   sources:
@@ -75,14 +111,22 @@ events:
 - date: '2009'
   type: model_launch
   title_zh: i-MiEV 量產電動車開賣
+  title_en: "i-MiEV mass-produced EV goes on sale"
+  title_ja: "i-MiEV量産電気自動車の販売開始"
   detail_zh: 英文維基記載 2009 年夏天起零售，較原訂計畫提前一年。
+  detail_en: "English Wikipedia says retail sales began in summer 2009, a year ahead of the original plan."
+  detail_ja: "英語版Wikipediaは、2009年夏から小売販売が始まり、当初の計画より1年早かったと記載。"
   sources:
   - https://en.wikipedia.org/wiki/Mitsubishi_Motors
   confidence: medium
 - date: '2011-06-01'
   type: investment
   title_zh: 與日產成立 NMKV
+  title_en: "NMKV founded with Nissan"
+  title_ja: "日産とNMKVを設立"
   detail_zh: 雙方各 50% 出資，負責輕自動車的企劃與開發，2013 年推出 eK Wagon 與日產 Dayz。
+  detail_en: "Each owns 50%, responsible for planning and developing kei cars; in 2013 it launched the eK Wagon and the Nissan Dayz."
+  detail_ja: "両社が各50％を出資し、軽自動車の企画と開発を担当。2013年にeKワゴンと日産デイズを発売。"
   sources:
   - https://global.nissannews.com/ja-JP/releases/110620-01-j
   - https://ja.wikipedia.org/wiki/三菱自動車工業
@@ -90,7 +134,11 @@ events:
 - date: 2013-01
   type: model_launch
   title_zh: Outlander PHEV 在日本開賣
+  title_en: "Outlander PHEV goes on sale in Japan"
+  title_ja: "アウトランダーPHEVが日本で発売"
   detail_zh: 第三代 Outlander 的插電式油電版本，約在 2013 年 1 月下旬開賣。
+  detail_en: "The plug-in hybrid version of the third-generation Outlander went on sale around late January 2013."
+  detail_ja: "3代目アウトランダーのプラグインハイブリッド版で、2013年1月下旬ごろに発売。"
   models:
   - mitsubishi-outlander
   sources:
@@ -99,7 +147,11 @@ events:
 - date: '2016-04-20'
   type: scandal
   title_zh: 輕自動車油耗測試不正向國交省報告
+  title_en: "Kei car fuel-economy test falsification reported to the Ministry of Land, Infrastructure, Transport and Tourism"
+  title_ja: "軽自動車の燃費試験の不正を国土交通省に報告"
   detail_zh: 日產發現 NMKV 所開發 eK 系列的油耗數據造假，影響約 62.5 萬輛。
+  detail_en: "Nissan discovered that fuel-economy data for the eK series developed by NMKV had been falsified, affecting about 625,000 cars."
+  detail_ja: "日産が、NMKVが開発したeKシリーズの燃費データの不正を発見。影響は約62.5万台。"
   sources:
   - https://ja.wikipedia.org/wiki/三菱自動車工業
   - https://en.wikipedia.org/wiki/Mitsubishi_Motors
@@ -107,7 +159,11 @@ events:
 - date: '2016-10-20'
   type: acquisition
   title_zh: 日產取得 34% 股權成為最大股東
+  title_en: "Nissan takes a 34% stake and becomes the largest shareholder"
+  title_ja: "日産が34％の株式を取得して筆頭株主に"
   detail_zh: 日產出資約 2,370 億日圓，三菱汽車加入 Renault–Nissan–Mitsubishi Alliance，Ghosn 出任會長。
+  detail_en: "Nissan invested about 237 billion yen, Mitsubishi Motors joined the Renault–Nissan–Mitsubishi Alliance, and Ghosn became chairman."
+  detail_ja: "日産が約2,370億円を出資し、三菱自動車はルノー・日産・三菱アライアンスに加わり、ゴーン氏が会長に就任。"
   sources:
   - https://ja.wikipedia.org/wiki/三菱自動車工業
   - https://kumanichi.com/articles/2039550
@@ -115,14 +171,22 @@ events:
 - date: '2024-08-01'
   type: alliance
   title_zh: 與日產、Honda 簽署策略夥伴關係 MOU
+  title_en: "Signs a strategic partnership MOU with Nissan and Honda"
+  title_ja: "日産、ホンダと戦略的パートナーシップのMOUを締結"
   detail_zh: 三家就智能化與電動化合作架構展開研議，是後續 2024 年 12 月三方統合討論的前奏。
+  detail_en: "The three companies began studying a framework for cooperation on intelligence and electrification, a prelude to the three-way integration talks of December 2024."
+  detail_ja: "3社は知能化と電動化での協業の枠組みの検討を開始。2024年12月の3社統合の協議の前段となった。"
   sources:
   - https://www.acnnewswire.com/press-release/english/92052/nissan,-honda-and-mitsubishi-motors-sign-mou-on-strategic-partnership
   confidence: high
 - date: '2024-11-07'
   type: exit
   title_zh: 自日產買回約 10.02% 自家股份
+  title_en: "Buys back about 10.02% of its own shares from Nissan"
+  title_ja: "日産から自社株約10.02％を買い戻し"
   detail_zh: 日產持股由 34.07% 降至約 24%（庫藏股註銷後約 26.67%），不再控股；三菱稱為降低相互持股、提升資本效率。
+  detail_en: "Nissan's holding fell from 34.07% to about 24% (about 26.67% after the treasury shares were cancelled), ending its control; Mitsubishi said it was to reduce cross-shareholdings and improve capital efficiency."
+  detail_ja: "日産の持株比率は34.07％から約24％（自己株式の消却後は約26.67％）に下がり、支配しなくなった。三菱は持ち合いの解消と資本効率の向上のためと説明。"
   sources:
   - https://global.nissannews.com/en/releases/241107-03-e
   - https://kumanichi.com/articles/2039550
@@ -130,7 +194,11 @@ events:
 - date: '2024-12-23'
   type: alliance
   title_zh: 簽署三方協作研議 MOU，同意參與 Honda／日產統合討論
+  title_en: "Signs a three-party cooperation MOU, agreeing to take part in the Honda/Nissan integration talks"
+  title_ja: "3社の協業検討のMOUを締結し、ホンダ・日産の統合協議への参加に同意"
   detail_zh: 日產、Honda、三菱簽署 MOU；2025 年 2 月 13 日三方同時終止。
+  detail_en: "Nissan, Honda and Mitsubishi signed the MOU; all three ended it together on February 13, 2025."
+  detail_ja: "日産、ホンダ、三菱がMOUを締結。2025年2月13日に3社が同時に終了。"
   sources:
   - https://global.honda/en/newsroom/news/2024/c241223ceng.html
   - https://global.nissannews.com/en/releases/241223-02-e
@@ -138,14 +206,22 @@ events:
 - date: '2025-02-13'
   type: split
   title_zh: 三方 MOU 終止
+  title_en: "Three-party MOU ends"
+  title_ja: "3社のMOUが終了"
   detail_zh: 日產、Honda 與三菱終止三方協作研議 MOU，改在策略夥伴框架內繼續合作。
+  detail_en: "Nissan, Honda and Mitsubishi ended the three-party cooperation MOU and continue to cooperate within the strategic partnership framework."
+  detail_ja: "日産、ホンダ、三菱が3社協業検討のMOUを終了し、戦略的パートナーシップの枠組みの中で協業を継続。"
   sources:
   - https://global.honda/en/newsroom/news/2025/c250213beng.html
   confidence: high
 - date: '2026-04-01'
   type: milestone
   title_zh: 岸浦恵介接任社長
+  title_en: "Keisuke Kishiura becomes president"
+  title_ja: "岸浦恵介氏が社長に就任"
   detail_zh: 加藤隆雄卸任社長並續任 CEO，預定 2026 年 6 月股東會後出任會長；岸浦為 1993 年入社的內部升遷者。
+  detail_en: "Takao Kato stepped down as president and remains CEO, and is expected to become chairman after the June 2026 shareholders' meeting; Kishiura joined in 1993 and was promoted from within."
+  detail_ja: "加藤隆雄氏は社長を退任してCEOに留まり、2026年6月の株主総会後に会長に就任予定。岸浦氏は1993年入社の内部昇格。"
   sources:
   - https://the-shashi.com/tse/7211/executives/ceo/kishiura-keisuke/
   confidence: medium

@@ -16,27 +16,43 @@ generations:
 - code: RF1/RF2
   years: 1996-2001
   note: 1996 年 5 月 8 日開賣。
+  note_en: On sale from May 8, 1996.
+  note_ja: 1996年5月8日に発売。
 - code: RF3-RF8
   years: 2001-2005
   note: 2001 年 4 月。
+  note_en: April 2001.
+  note_ja: 2001年4月。
 - code: RG
   years: 2005-2009
   note: 2005 年 5 月。
+  note_en: May 2005.
+  note_ja: 2005年5月。
 - code: RK
   years: 2009-2015
   note: 2009 年 10 月。
+  note_en: October 2009.
+  note_ja: 2009年10月。
 - code: RP1-RP5
   years: 2015-2022
   note: 2015 年 4 月。
+  note_en: April 2015.
+  note_ja: 2015年4月。
 - code: RP6-RP8
   years: 2022-
   note: 2022 年 1 月 7 日發表。
+  note_en: Unveiled on January 7, 2022.
+  note_ja: 2022年1月7日に発表。
 why_known_zh: Honda 的中型箱型車，日本家庭多人乘用車的長銷車款。
+why_known_en: Honda's mid-size box-type car, a long-selling multi-passenger family vehicle in Japan.
+why_known_ja: ホンダの中型ボックス型車で、日本の家族向け多人数乗用車のロングセラー。
 description: Honda 的中型箱型車，日本家庭多人乘用車的長銷車款。
 sources:
 - https://en.wikipedia.org/wiki/Honda_StepWGN
 image: /img/cars/models/honda-stepwgn.jpg
 image_caption: 第六代 Stepwgn e:HEV Spada Premium Line（RP8，2022 年起）
+image_caption_en: Sixth-generation Stepwgn e:HEV Spada Premium Line (RP8, from 2022)
+image_caption_ja: 6代目 ステップワゴン e:HEV スパーダ プレミアムライン（RP8、2022年〜）
 image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en

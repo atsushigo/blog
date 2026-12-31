@@ -16,19 +16,29 @@ generations:
 - code: E11
   years: 2005-2012
   note: 日本發售 2005 年 1 月（生產自 2004 年 12 月）。
+  note_en: On sale in Japan in January 2005 (production from December 2004).
+  note_ja: 日本では2005年1月に発売（生産は2004年12月から）。
 - code: E12
   years: 2012-2020
   note: 2012 年 9 月登場；2016 年 11 月追加 e-POWER 串聯式油電版。
+  note_en: Debuted in September 2012; the series-hybrid e-POWER version was added in November 2016.
+  note_ja: 2012年9月に登場。2016年11月にシリーズ式ハイブリッドのe-POWER版を追加。
 - code: E13
   years: 2020-
   note: 2020 年 12 月登場，全車 e-POWER。
+  note_en: Debuted in December 2020, with e-POWER on every car.
+  note_ja: 2020年12月に登場。全車e-POWER。
 why_known_zh: 2025 年日本登錄車銷量第 10 名（78,123 輛），日產 e-POWER 的代表車款。
+why_known_en: 10th in Japan's registered-car sales in 2025 (78,123 units), the representative model of Nissan's e-POWER.
+why_known_ja: 2025年の日本の登録車販売台数10位（78,123台）で、日産e-POWERの代表車種。
 description: 2025 年日本登錄車銷量第 10 名（78,123 輛），日產 e-POWER 的代表車款。
 sources:
 - https://en.wikipedia.org/wiki/Nissan_Note
 - https://kuruma-news.jp/post/999457
 image: /img/cars/models/nissan-note.jpg
 image_caption: 第三代 Note（E13）e-POWER，2021 年式，日產全球總部展廳展示車
+image_caption_en: Third-generation Note (E13) e-POWER, 2021 model, display car at the Nissan Global Headquarters showroom
+image_caption_ja: 3代目 ノート（E13）e-POWER、2021年式、日産グローバル本社ギャラリーの展示車
 image_credit: Kazyakuruma
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en

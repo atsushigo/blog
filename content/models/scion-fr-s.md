@@ -16,12 +16,18 @@ generations:
 - code: ZN6
   years: 2012～2016
   note: Toyota 86／Subaru BRZ 的美國版；2017 年式改名 Toyota 86
+  note_en: The US version of the Toyota 86/Subaru BRZ; renamed Toyota 86 for the 2017 model year
+  note_ja: トヨタ86／スバルBRZの米国版。2017年モデルでトヨタ86に改名
 why_known_zh: Scion 最後也最具代表性的運動車，品牌結束後改名 Toyota 86。
+why_known_en: Scion's last and most representative sports car, renamed the Toyota 86 after the brand ended.
+why_known_ja: サイオンの最後で最も象徴的なスポーツカーで、ブランド終了後はトヨタ86に改名。
 description: Scion 最後也最具代表性的運動車，品牌結束後改名 Toyota 86。
 sources:
 - https://en.wikipedia.org/wiki/Scion_(automobile)
 image: /img/cars/models/scion-fr-s.jpg
 image_caption: 2013年式 Scion FR-S（ZN6）前側 3/4 視角
+image_caption_en: 2013 Scion FR-S (ZN6), front three-quarter view
+image_caption_ja: 2013年式 サイオンFR-S（ZN6）前側3/4ビュー
 image_credit: MercurySable99
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0

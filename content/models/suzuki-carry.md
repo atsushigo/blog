@@ -16,16 +16,24 @@ generations:
 - code: FB
   years: 1961-
   note: Suzulight Carry（FB 皮卡），第 1 代 1961 年 10 月；1961-09 豐川工場完工
+  note_en: Suzulight Carry (FB pickup), first generation, October 1961; the Toyokawa plant was completed in September 1961
+  note_ja: スズライト キャリイ（FBピックアップ）、初代は1961年10月。1961年9月に豊川工場が完成
 - code: DA16T
   years: 2013-
   note: 第 11 代；月份與後續改款待確認
+  note_en: Eleventh generation; the month and later changes are to be confirmed
+  note_ja: 11代目。月とその後の改良は要確認
 why_known_zh: 日本農業與物流不可或缺的輕貨車（軽トラ），Mazda 等車廠以 Scrum Truck 等名稱 OEM。
+why_known_en: The kei truck (kei-tora) indispensable to Japanese farming and logistics, OEM-supplied to makers such as Mazda as the Scrum Truck.
+why_known_ja: 日本の農業と物流に欠かせない軽トラックで、マツダなどにスクラムトラックなどの名でOEM供給されている。
 description: 日本農業與物流不可或缺的輕貨車（軽トラ），Mazda 等車廠以 Scrum Truck 等名稱 OEM。
 sources:
 - https://en.wikipedia.org/wiki/Suzuki_Carry
 - https://www.suzuki.co.jp/release/d/2020/0315/index.html
 image: /img/cars/models/suzuki-carry.jpg
 image_caption: 第十一代 DA16T（2013-）Carry 輕型卡車，白色貨斗型，日本
+image_caption_en: Eleventh-generation DA16T (2013–) Carry kei truck, white flatbed type, Japan
+image_caption_ja: 11代目 DA16T（2013年〜）キャリイ 軽トラック、白の荷台タイプ、日本
 image_credit: 円周率３パーセント
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0

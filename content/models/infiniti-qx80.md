@@ -16,15 +16,23 @@ generations:
 - code: QX56
   years: 2004-2013
   note: 2004 年 QX56 登場。
+  note_en: The QX56 debuted in 2004.
+  note_ja: QX56は2004年に登場。
 - code: QX80
   years: 2013-
   note: 2013 年改名 QX80。
+  note_en: Renamed QX80 in 2013.
+  note_ja: 2013年にQX80に改名。
 why_known_zh: Infiniti 目前的旗艦大型 SUV，亦為品牌 SUV-only 陣容的支柱。
+why_known_en: Infiniti's current flagship large SUV and the mainstay of the brand's SUV-only lineup.
+why_known_ja: インフィニティの現在のフラッグシップ大型SUVで、SUVのみとなったブランドのラインナップの柱。
 description: Infiniti 目前的旗艦大型 SUV，亦為品牌 SUV-only 陣容的支柱。
 sources:
 - https://en.wikipedia.org/wiki/Infiniti
 image: /img/cars/models/infiniti-qx80.jpg
 image_caption: Infiniti QX80（Z62）2018 年起的改款型，車展展示車
+image_caption_en: Infiniti QX80 (Z62), the version updated from 2018, car show display car
+image_caption_ja: インフィニティQX80（Z62）、2018年からの改良型、モーターショーの展示車
 image_credit: Kevauto
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0

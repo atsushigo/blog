@@ -16,12 +16,18 @@ generations:
 - code: V37 Nismo
   years: 2023-
   note: 自 2023 年起於日本販售。
+  note_en: On sale in Japan since 2023.
+  note_ja: 2023年から日本で販売。
 why_known_zh: 傳承 R31 GTS-R、GT-R Nismo 血脈的現行運動房車。
+why_known_en: The current sport sedan that carries on the lineage of the R31 GTS-R and the GT-R Nismo.
+why_known_ja: R31 GTS-RやGT-R NISMOの血筋を受け継ぐ、現行のスポーツセダン。
 description: 傳承 R31 GTS-R、GT-R Nismo 血脈的現行運動房車。
 sources:
 - https://en.wikipedia.org/wiki/Nismo
 image: /img/cars/models/nismo-skyline-nismo.jpg
 image_caption: V37 Skyline NISMO（RV37），2023 年式
+image_caption_en: V37 Skyline NISMO (RV37), 2023 model
+image_caption_ja: V37 スカイライン NISMO（RV37）、2023年式
 image_credit: Kazyakuruma
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en

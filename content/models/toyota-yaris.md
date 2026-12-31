@@ -16,16 +16,26 @@ generations:
 - code: XP10
   years: 1999～2005
   note: 日本名 Vitz
+  note_en: Called the Vitz in Japan
+  note_ja: 日本名はヴィッツ
 - code: XP90
   years: 2005～2011
   note: 日本名 Vitz
+  note_en: Called the Vitz in Japan
+  note_ja: 日本名はヴィッツ
 - code: XP130
   years: 2011～2020
   note: 日本名 Vitz
+  note_en: Called the Vitz in Japan
+  note_ja: 日本名はヴィッツ
 - code: KSP210/MXPA1#
   years: 2020-02-10～
   note: 日本改稱 Yaris；2020-08 追加 Yaris Cross（月份未於目前來源驗證）
+  note_en: Renamed the Yaris in Japan; the Yaris Cross was added in August 2020 (month not verified in current sources)
+  note_ja: 日本ではヤリスに改名。2020年8月にヤリスクロスを追加（月は現在の出典では未確認）
 why_known_zh: 2026 年上半年仍是日本登錄車（含 Yaris Cross）銷量冠軍，並衍生 GR Yaris。
+why_known_en: It was still the best-selling registered car in Japan (including the Yaris Cross) in the first half of 2026, and spawned the GR Yaris.
+why_known_ja: 2026年上半期も日本の登録車（ヤリスクロスを含む）の販売1位で、GRヤリスも生まれた。
 description: 2026 年上半年仍是日本登錄車（含 Yaris Cross）銷量冠軍，並衍生 GR Yaris。
 sources:
 - https://ja.wikipedia.org/wiki/トヨタ・ヤリス
@@ -34,6 +44,8 @@ related_models:
 - gr-yaris
 image: /img/cars/models/toyota-yaris.jpg
 image_caption: 第四代 Toyota Yaris（XP210，2020年起，日本 Vitz 後繼）前側 3/4 視角
+image_caption_en: Fourth-generation Toyota Yaris (XP210, from 2020, successor to the Vitz in Japan), front three-quarter view
+image_caption_ja: 4代目 トヨタ・ヤリス（XP210、2020年〜、日本ではヴィッツの後継）前側3/4ビュー
 image_credit: Benespit
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0

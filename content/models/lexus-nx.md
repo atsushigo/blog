@@ -19,12 +19,18 @@ generations:
 - code: AZ20
   years: 2021-11～
   note: 含 PHEV NX450h+；2026-12-07 起有改良型
+  note_en: Includes the PHEV NX450h+; an updated version from December 7, 2026
+  note_ja: PHEVのNX450h+を含む。2026年12月7日から改良型
 why_known_zh: Lexus 日本銷量主力 SUV 之一。
+why_known_en: One of Lexus's best-selling SUVs in Japan.
+why_known_ja: レクサスの日本での販売の主力SUVの一つ。
 description: Lexus 日本銷量主力 SUV 之一。
 sources:
 - https://ja.wikipedia.org/wiki/レクサス・NX
 image: /img/cars/models/lexus-nx.jpg
 image_caption: 2024年式 Lexus NX（AZ20，第二代）前側 3/4 視角，北美規格
+image_caption_en: 2024 Lexus NX (AZ20, second generation), front three-quarter view, North American spec
+image_caption_ja: 2024年式 レクサスNX（AZ20、2代目）前側3/4ビュー、北米仕様
 image_credit: Wlb5V
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0

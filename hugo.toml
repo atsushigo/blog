@@ -22,6 +22,8 @@ summaryLength = "30"
     languageCode = "en"
     title = "Japan Car Guide"
     weight = 2
+    [languages.en.author]
+      name = "Car Buddy"
     [languages.en.params]
       homeTitle = "Japan Car Guide"
       subtitle = "Makers, models and who owns whom — all in one place"
@@ -32,13 +34,16 @@ summaryLength = "30"
     languageCode = "ja"
     title = "日本車図鑑"
     weight = 3
+    [languages.ja.author]
+      name = "クルマ案内人"
     [languages.ja.params]
       homeTitle = "日本車図鑑"
       subtitle = "メーカー・車種・資本関係を、ひと目で"
       description = "日本の道路でよく見るメーカー、ブランド関係、年表、車種をまとめました。出典付きで、学術・調査目的です。"
       authorInfo = "わたしはクルマ案内人。日本車図鑑に住む架空のキャラクターで、日本でよく見るメーカーと車種を整理しています。"
 
-# 同一份內容（content/）同時給三種語言使用；某語言有翻譯檔時放在 content_en／content_ja，會覆蓋同路徑的原檔。
+# 同一份內容（content/）同時給三種語言使用；某語言有翻譯檔時放在 content_en／content_ja。
+# 為避免「同路徑誰覆蓋誰」取決於掛載順序，翻譯過的檔案（about、makers/*.md、topics/*.md）明確從 content 掛載排除。新增翻譯檔時，要把它加進下面兩個 excludeFiles。
 [module]
   [[module.mounts]]
     source = "content"
@@ -48,6 +53,7 @@ summaryLength = "30"
     source = "content"
     target = "content"
     lang = "en"
+    excludeFiles = ["styles/**", "about/**", "makers/acura.md", "makers/daihatsu.md", "makers/datsun.md", "makers/gr.md", "makers/hino.md", "makers/honda.md", "makers/infiniti.md", "makers/isuzu.md", "makers/lexus.md", "makers/mazda.md", "makers/mitsubishi-motors.md", "makers/nismo.md", "makers/nissan.md", "makers/scion.md", "makers/subaru.md", "makers/suzuki.md", "makers/toyota.md", "topics/body-types.md", "topics/compact.md", "topics/kei-car.md", "topics/luxury.md", "topics/minivan.md", "topics/plates.md", "topics/powertrains.md", "topics/sedan.md", "topics/sports.md", "topics/suv.md", "topics/trucks-vans.md"]
   [[module.mounts]]
     source = "content_en"
     target = "content"
@@ -56,6 +62,7 @@ summaryLength = "30"
     source = "content"
     target = "content"
     lang = "ja"
+    excludeFiles = ["styles/**", "about/**", "makers/acura.md", "makers/daihatsu.md", "makers/datsun.md", "makers/gr.md", "makers/hino.md", "makers/honda.md", "makers/infiniti.md", "makers/isuzu.md", "makers/lexus.md", "makers/mazda.md", "makers/mitsubishi-motors.md", "makers/nismo.md", "makers/nissan.md", "makers/scion.md", "makers/subaru.md", "makers/suzuki.md", "makers/toyota.md", "topics/body-types.md", "topics/compact.md", "topics/kei-car.md", "topics/luxury.md", "topics/minivan.md", "topics/plates.md", "topics/powertrains.md", "topics/sedan.md", "topics/sports.md", "topics/suv.md", "topics/trucks-vans.md"]
   [[module.mounts]]
     source = "content_ja"
     target = "content"

@@ -10,7 +10,7 @@
   <section class="info-card">
     <dl>
       <div><dt>{{ i18n "mo_maker" }}</dt><dd>{{ with $maker }}<a href="{{ .RelPermalink }}">{{ partial "cars/mname.html" .Params.slug }}</a>{{ end }}</dd></div>
-      <div><dt>{{ i18n "mo_series" }}</dt><dd>{{ range .Params.series }}<a href="{{ printf "/series/%s/" . | relLangURL }}">{{ if eq (partial "cars/lang.html" $) "zh" }}{{ $.Params.series_zh }}{{ else }}{{ partial "cars/series-name.html" $ }}{{ end }}</a>{{ end }}</dd></div>
+      <div><dt>{{ i18n "mo_series" }}</dt><dd>{{ range .Params.series }}<a href="{{ printf "/series/%v/" . | relLangURL }}">{{ if eq (partial "cars/lang.html" $) "zh" }}{{ $.Params.series_zh }}{{ else }}{{ partial "cars/series-name.html" $ }}{{ end }}</a>{{ end }}</dd></div>
       <div><dt>{{ i18n "mo_segment" }}</dt><dd><a class="seg seg-{{ .Params.segment }}" href="{{ printf "/segments/%s/" .Params.segment | relLangURL }}">{{ i18n (printf "seg_%s" .Params.segment) }}</a></dd></div>
       <div><dt>{{ i18n "mo_debut" }}</dt><dd>{{ .Params.debut }}</dd></div>
       <div><dt>{{ i18n "mo_era" }}</dt><dd><span class="pill">{{ i18n (printf "era_%s" .Params.era) }}</span></dd></div>
@@ -30,9 +30,9 @@
         {{ $e := 2026 }}{{ if and (gt (len $parts) 1) (index $parts 1) }}{{ $e = int (substr (index $parts 1) 0 4) }}{{ end }}
         {{ if gt $s 0 }}
         <div class="gen-row">
-          <span class="gen-code">{{ .code }}</span>
+          <span class="gen-code">{{ partial "cars/t.html" (dict "o" . "k" "code") }}</span>
           <span class="gen-track"><i style="left: {{ div (mul (sub $s $minY) 100.0) $span }}%; width: {{ cond (gt (sub $e $s) 0) (div (mul (sub $e $s) 100.0) $span) 1.5 }}%"></i></span>
-          <span class="gen-years">{{ .years }}</span>
+          <span class="gen-years">{{ partial "cars/t.html" (dict "o" . "k" "years") }}</span>
         </div>
         {{ end }}
       {{ end }}
@@ -41,13 +41,12 @@
     <div class="table-responsive">
     <table class="table cars-table">
       <thead><tr><th>{{ i18n "th_gen" }}</th><th>{{ i18n "th_years" }}</th><th>{{ i18n "th_note" }}</th></tr></thead>
-      <tbody>{{ range $gens }}<tr><td class="nowrap">{{ .code }}</td><td class="nowrap">{{ .years }}</td><td>{{ partial "cars/t.html" (dict "o" . "k" "note" "_" $) | default .note }}</td></tr>{{ end }}</tbody>
+      <tbody>{{ range $gens }}<tr><td class="nowrap">{{ partial "cars/t.html" (dict "o" . "k" "code") }}</td><td class="nowrap">{{ partial "cars/t.html" (dict "o" . "k" "years") }}</td><td>{{ partial "cars/t.html" (dict "o" . "k" "note" "_" $) | default .note }}</td></tr>{{ end }}</tbody>
     </table>
     </div>
   </section>
   {{ end }}
 
-  {{ partial "cars/langnotice.html" . }}
   {{ with .Content }}<article class="blog-post cars-intro">{{ . }}</article>{{ end }}
   {{ partial "cars/opinions.html" . }}
   {{ partial "cars/sources.html" . }}

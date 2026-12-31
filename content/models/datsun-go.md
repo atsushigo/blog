@@ -16,12 +16,18 @@ generations:
 - code: Go／Go+
   years: 2013-2022
   note: 2013 年 7 月 15 日於新德里亮相，2014 年初印度開賣；Go+ 為 2013 年 9 月。
+  note_en: Unveiled in New Delhi on July 15, 2013 and on sale in India in early 2014; the Go+ followed in September 2013.
+  note_ja: 2013年7月15日にニューデリーで発表、2014年初めにインドで発売。Go+は2013年9月。
 why_known_zh: 2013 年 Datsun 復活後的首款車，新興市場低價小型車。
+why_known_en: The first car after Datsun's 2013 revival, a low-price small car for emerging markets.
+why_known_ja: 2013年のダットサン復活後の最初の車で、新興国向けの低価格小型車。
 description: 2013 年 Datsun 復活後的首款車，新興市場低價小型車。
 sources:
 - https://en.wikipedia.org/wiki/Datsun
 image: /img/cars/models/datsun-go.jpg
 image_caption: 2013 年新德里發表會的初代 Datsun Go
+image_caption_en: First-generation Datsun Go at the 2013 launch in New Delhi
+image_caption_ja: 2013年ニューデリーでの発表会に登場した初代ダットサン・ゴー
 image_credit: Bertel Schmitt
 image_license: CC BY-SA 3.0
 image_license_url: https://creativecommons.org/licenses/by-sa/3.0

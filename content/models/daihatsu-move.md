@@ -14,6 +14,8 @@ era: current
 debut: 1995-08
 generations:
 - code: L600S 等
+  code_en: L600S etc.
+  code_ja: L600Sなど
   years: 1995-08～1998
   note: ''
 - code: LA100S/110S
@@ -25,13 +27,19 @@ generations:
 - code: LA850S/860S
   years: 2025-06-05～
   note: 第七代；認證不正後的復甦象徵，2025-10 重回輕自動車月銷第一
+  note_en: Seventh generation; a symbol of the recovery after the certification scandal, it returned to first place in monthly kei car sales in October 2025
+  note_ja: 7代目。認証不正後の回復の象徴で、2025年10月に軽自動車の月間販売で首位に返り咲いた
 why_known_zh: Daihatsu 的主力輕自動車，新型號帶動 2025 年復甦。
+why_known_en: Daihatsu's main kei car; the new model drove its recovery in 2025.
+why_known_ja: ダイハツの主力軽自動車で、新型が2025年の回復を牽引した。
 description: Daihatsu 的主力輕自動車，新型號帶動 2025 年復甦。
 sources:
 - https://ja.wikipedia.org/wiki/ダイハツ・ムーヴ
 - https://bestcarweb.jp/feature/column/1445790
 image: /img/cars/models/daihatsu-move.jpg
 image_caption: 2025年第七代 Daihatsu Move X（LA850S）前側 3/4 視角
+image_caption_en: 2025 seventh-generation Daihatsu Move X (LA850S), front three-quarter view
+image_caption_ja: 2025年 7代目 ダイハツ・ムーヴ X（LA850S）前側3/4ビュー
 image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en

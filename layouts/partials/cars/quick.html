@@ -18,7 +18,7 @@
     <ul class="quick-rows">
       <li><svg class="ic"><use href="#ic-car"/></svg><span class="q-k">{{ i18n "mo_segment" }}</span><span class="q-v"><a href="{{ printf "/segments/%s/" .Params.segment | relLangURL }}">{{ i18n (printf "seg_%s" .Params.segment) }}</a></span></li>
       <li><svg class="ic"><use href="#ic-cal"/></svg><span class="q-k">{{ i18n "mo_debut" }}</span><span class="q-v">{{ .Params.debut }}</span></li>
-      {{ if $last }}<li><svg class="ic"><use href="#ic-layers"/></svg><span class="q-k">{{ cond (eq .Params.era "current") (i18n "q_cur") (i18n "q_last") }}</span><span class="q-v">{{ $last.code }}<small>{{ i18n "q_gens" (dict "years" $last.years "n" (len $gens)) }}</small></span></li>{{ end }}
+      {{ if $last }}<li><svg class="ic"><use href="#ic-layers"/></svg><span class="q-k">{{ cond (eq .Params.era "current") (i18n "q_cur") (i18n "q_last") }}</span><span class="q-v">{{ partial "cars/t.html" (dict "o" $last "k" "code") }}<small>{{ i18n "q_gens" (dict "years" (partial "cars/t.html" (dict "o" $last "k" "years")) "n" (len $gens)) }}</small></span></li>{{ end }}
       <li><svg class="ic"><use href="#ic-flag"/></svg><span class="q-k">{{ i18n "mo_era" }}</span><span class="q-v">{{ i18n (printf "era_%s" .Params.era) }}</span></li>
     </ul>
     {{ with (partial "cars/tlist.html" (dict "o" .Params "k" "fit_for")) }}

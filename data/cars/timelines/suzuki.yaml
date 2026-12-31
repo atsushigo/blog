@@ -2,7 +2,11 @@ events:
 - date: 1909-10
   type: founding
   title_zh: 鈴木道雄在濱松創立「鈴木式織機製作所」
+  title_en: "Michio Suzuki founds Suzuki Loom Works in Hamamatsu"
+  title_ja: "鈴木道雄が浜松で鈴木式織機製作所を創業"
   detail_zh: 以發明專利的腳踏式織布機起家；1920 年 3 月改組為鈴木式織機株式会社（資本額 50 萬日圓）。
+  detail_en: "It began with a patented foot-operated loom; in March 1920 it was reorganized as Suzuki Loom Manufacturing Co., Ltd. (capital of 500,000 yen)."
+  detail_ja: "特許を取った足踏み式織機から始まった。1920年3月に鈴木式織機株式会社（資本金50万円）に改組。"
   sources:
   - https://www.suzuki.co.jp/release/d/2020/0315/index.html
   - https://ja.wikipedia.org/wiki/スズキ_(企業)
@@ -10,14 +14,22 @@ events:
 - date: 1954-06
   type: milestone
   title_zh: 改名鈴木自動車工業株式会社
+  title_en: "Renamed Suzuki Motor Industries Co., Ltd."
+  title_ja: "鈴木自動車工業株式会社に改称"
   detail_zh: 1952 年推出「Power Free」自行車用動力後轉型為運輸機械廠商，1954 年起以汽機車為主業；1990 年 10 月再改為 Suzuki 株式会社。
+  detail_en: "After launching the \"Power Free\" bicycle motor in 1952 it shifted to a transport machinery maker, and from 1954 it focused on cars and motorcycles; in October 1990 it was renamed Suzuki Motor Corporation."
+  detail_ja: "1952年に自転車用動力「パワーフリー」を発売したのち輸送機械メーカーへ転換し、1954年から自動車とオートバイを主力とした。1990年10月にスズキ株式会社へ再度改称。"
   sources:
   - https://www.suzuki.co.jp/release/d/2020/0315/index.html
   confidence: high
 - date: 1955-10
   type: model_launch
   title_zh: Suzulight 上市，輕四輪乘用車的先驅
+  title_en: "Suzulight launched, a pioneer of four-wheeled kei passenger cars"
+  title_ja: "スズライト発売、四輪軽乗用車の先駆け"
   detail_zh: 360cc 二行程、前置前驅的輕自動車；官方沿革稱其為日本輕自動車的先驅。
+  detail_en: "A 360cc two-stroke, front-engine front-wheel-drive kei car; the official history calls it a pioneer of Japanese kei cars."
+  detail_ja: "360cc 2ストローク、前置エンジン前輪駆動の軽自動車。公式の沿革は日本の軽自動車の先駆けとしている。"
   models:
   - suzuki-suzulight
   sources:
@@ -27,7 +39,11 @@ events:
 - date: 1970-04
   type: model_launch
   title_zh: 初代 Jimny（LJ10）上市
+  title_en: "First-generation Jimny (LJ10) launched"
+  title_ja: "初代ジムニー（LJ10）発売"
   detail_zh: 日本首款量產的輕自動車級四輪驅動越野車，此後成為 Suzuki 的長壽招牌。
+  detail_en: "Japan's first mass-produced four-wheel-drive off-road car in the kei class, which became Suzuki's long-running signature."
+  detail_ja: "日本で初めて量産された軽の四輪駆動オフロード車で、スズキの長寿の看板となった。"
   models:
   - suzuki-jimny
   sources:
@@ -37,7 +53,11 @@ events:
 - date: 1979-05
   type: model_launch
   title_zh: 初代 Alto 上市，以 47 萬日圓的低價引爆輕自動車市場
+  title_en: "First-generation Alto launched, setting off the kei car market at a low price of 470,000 yen"
+  title_ja: "初代アルト発売、47万円の低価格で軽自動車市場に火をつけた"
   detail_zh: 首款車型 SS30V 為輕貨車（Alto van），2 人座、550cc 二行程，定價 47 萬日圓，成為日本平價輕自動車的代表。
+  detail_en: "The first model, the SS30V, was a kei van (Alto van), a two-seater with a 550cc two-stroke engine priced at 470,000 yen, and became the representative of Japan's affordable kei cars."
+  detail_ja: "最初の車種SS30Vは軽ボンネットバン（アルトバン）で、2人乗り、550cc 2ストローク、価格は47万円。日本の手頃な軽自動車の代表となった。"
   models:
   - suzuki-alto
   sources:
@@ -47,7 +67,11 @@ events:
 - date: 1981-08
   type: alliance
   title_zh: 與 GM 結盟，GM 入股
+  title_en: "Allies with GM, which takes a stake"
+  title_ja: "GMと提携し、GMが出資"
   detail_zh: GM 取得約 5% 持股，後來逐步提高到 2000 年的約 20%；2006 年減持至約 3%，2008 年 3 月全數由 Suzuki 買回。
+  detail_en: "GM took about 5%, later raising it step by step to about 20% by 2000; it cut to about 3% in 2006 and Suzuki bought back all of it in March 2008."
+  detail_ja: "GMは約5％を取得し、その後2000年に約20％まで段階的に引き上げた。2006年に約3％まで減らし、2008年3月にスズキがすべてを買い戻した。"
   sources:
   - https://ja.wikipedia.org/wiki/スズキ_(企業)
   - https://en.wikipedia.org/wiki/Suzuki
@@ -56,7 +80,11 @@ events:
 - date: 1982-10
   type: alliance
   title_zh: 與印度政府簽署 Maruti Udyog 合資契約（1983 年 12 月開始生產）
+  title_en: "Signs the Maruti Udyog joint-venture agreement with the Indian government (production began in December 1983)"
+  title_ja: "インド政府とマルチ・ウドヨグの合弁契約を締結（1983年12月に生産開始）"
   detail_zh: Suzuki 1982 年 4 月與印度政府達成基本共識，同年 10 月簽合資契約，初期持股約 26%；1983 年 12 月 Maruti 開始量產 Suzuki 四輪車。
+  detail_en: "Suzuki reached a basic agreement with the Indian government in April 1982 and signed the JV in October that year, initially holding about 26%; Maruti began mass-producing Suzuki four-wheelers in December 1983."
+  detail_ja: "スズキは1982年4月にインド政府と基本合意し、同年10月に合弁契約を締結。当初の持株比率は約26％。1983年12月にマルチがスズキの四輪車の量産を開始。"
   sources:
   - https://www.suzuki.co.jp/release/d/2020/0315/index.html
   - https://ja.wikipedia.org/wiki/スズキ_(企業)
@@ -65,14 +93,22 @@ events:
 - date: 1990-10
   type: milestone
   title_zh: 社名改為スズキ株式会社（Suzuki Motor Corporation）
+  title_en: "Company name changed to Suzuki Motor Corporation"
+  title_ja: "社名をスズキ株式会社に変更"
   detail_zh: 由「鈴木自動車工業」更名為現行公司名。
+  detail_en: "Renamed from \"Suzuki Jidosha Kogyo\" to the current company name."
+  detail_ja: "「鈴木自動車工業」から現在の社名に変更。"
   sources:
   - https://www.suzuki.co.jp/release/d/2020/0315/index.html
   confidence: high
 - date: 1993-09
   type: model_launch
   title_zh: 初代 Wagon R 上市
+  title_en: "First-generation Wagon R launched"
+  title_ja: "初代ワゴンR発売"
   detail_zh: 高車身的輕自動車（Tall wagon）始祖，獲 1993 年 RJC 年度風雲車。
+  detail_en: "The originator of the tall kei wagon, it won the 1993 RJC Car of the Year."
+  detail_ja: "背の高い軽自動車（トールワゴン）の元祖で、1993年RJCカー・オブ・ザ・イヤーを獲得。"
   models:
   - suzuki-wagon-r
   sources:
@@ -82,7 +118,11 @@ events:
 - date: 2002-05
   type: acquisition
   title_zh: 取得 Maruti 過半股權，轉為子公司（2007 年 7 月更名 Maruti Suzuki）
+  title_en: "Takes a majority of Maruti and makes it a subsidiary (renamed Maruti Suzuki in July 2007)"
+  title_ja: "マルチの過半数の株式を取得して子会社化（2007年7月にマルチ・スズキに改称）"
   detail_zh: 官方沿革記載 2002 年 5 月取得印度 Maruti 過半股份；目前持股約 58%。
+  detail_en: "The official history says it took a majority of India's Maruti in May 2002; it now holds about 58%."
+  detail_ja: "公式の沿革は、2002年5月にインドのマルチの過半数の株式を取得したと記載。現在の持株比率は約58％。"
   sources:
   - https://www.suzuki.co.jp/release/d/2020/0315/index.html
   - https://www.business-standard.com/article/companies/suzuki-motor-ups-stake-in-maruti-to-56-37-buys-284-322-equity-shares-120091001697_1.html
@@ -90,14 +130,22 @@ events:
 - date: 2008-03
   type: exit
   title_zh: GM 資本完全撤出
+  title_en: "GM exits completely"
+  title_ja: "GMが資本から完全に撤退"
   detail_zh: Suzuki 買回 GM 剩餘股份，結束 1981 年以來的資本關係。
+  detail_en: "Suzuki bought back GM's remaining shares, ending the capital relationship that began in 1981."
+  detail_ja: "スズキがGMの残りの株式を買い戻し、1981年から続いた資本関係が終わった。"
   sources:
   - https://ja.wikipedia.org/wiki/スズキ_(企業)
   confidence: high
 - date: 2009-12
   type: alliance
   title_zh: 與 Volkswagen 發表全面性合作，VW 入股約 19.9%
+  title_en: "Announces comprehensive cooperation with Volkswagen, with VW taking about 19.9%"
+  title_ja: "フォルクスワーゲンとの包括的な提携を発表、VWが約19.9％を出資"
   detail_zh: VW 在 2010 年完成認購 Suzuki 19.9% 股份。
+  detail_en: "VW completed its subscription for 19.9% of Suzuki in 2010."
+  detail_ja: "VWは2010年にスズキの19.9％の株式の引き受けを完了。"
   sources:
   - https://ja.wikipedia.org/wiki/スズキ_(企業)
   - https://en.wikipedia.org/wiki/Suzuki
@@ -105,7 +153,11 @@ events:
 - date: 2011-09
   type: exit
   title_zh: Suzuki 決定解除與 Volkswagen 的合作並提出仲裁
+  title_en: "Suzuki decides to end its cooperation with Volkswagen and files for arbitration"
+  title_ja: "スズキがフォルクスワーゲンとの提携解消を決定し、仲裁を申し立て"
   detail_zh: 雙方對合作內容與技術供應爭執不下；2015 年 8 月仲裁庭判定 VW 須出售持股，Suzuki 於 2015 年 9 月以約 4,603 億日圓買回全部股份。
+  detail_en: "The two could not agree on the content of the cooperation and technology supply; in August 2015 the arbitration tribunal ruled that VW must sell its stake, and in September 2015 Suzuki bought back all the shares for about 460.3 billion yen."
+  detail_ja: "協業の内容と技術の供給をめぐって折り合えなかった。2015年8月に仲裁廷がVWに持株の売却を命じ、2015年9月にスズキが約4,603億円で全株を買い戻した。"
   sources:
   - https://ja.wikipedia.org/wiki/スズキ_(企業)
   - https://japantimes.co.jp/news/2015/09/17/business/corporate-business/suzuki-seals-¥460-3-billion-buyback-marking-end-volkswagen-stake
@@ -114,7 +166,11 @@ events:
 - date: 2014-01
   type: model_launch
   title_zh: Hustler 上市，輕自動車休旅風格新類型
+  title_en: "Hustler launched, a new type with a kei crossover style"
+  title_ja: "ハスラー発売、軽クロスオーバーの新ジャンル"
   detail_zh: 首年銷量 104,233 台；2020 年 1 月二代目接棒，Mazda 以 Flair Crossover 名稱 OEM 販售。
+  detail_en: "It sold 104,233 in its first year; the second generation took over in January 2020, with Mazda selling it under OEM as the Flair Crossover."
+  detail_ja: "初年度の販売は104,233台。2020年1月に2代目が登場し、マツダがフレア クロスオーバーの名でOEM販売。"
   models:
   - suzuki-hustler
   sources:
@@ -124,14 +180,22 @@ events:
 - date: 2016-05
   type: scandal
   title_zh: 燃費測定不正曝光
+  title_en: "Fuel-economy measurement irregularities exposed"
+  title_ja: "燃費測定の不正が発覚"
   detail_zh: 日文維基百科記載 2016 年 5 月查出燃費測定違規（26 車款、約 214 萬輛）；Suzuki 實際承認時間在 2016 年 4 月下旬，需再確認。
+  detail_en: "Japanese Wikipedia says fuel-economy measurement violations were found in May 2016 (26 models, about 2.14 million cars); Suzuki actually acknowledged it in late April 2016, to be confirmed."
+  detail_ja: "日本語版Wikipediaは、2016年5月に燃費測定の違反（26車種、約214万台）が見つかったと記載。スズキが実際に認めたのは2016年4月下旬で、要確認。"
   sources:
   - https://ja.wikipedia.org/wiki/スズキ_(企業)
   confidence: medium
 - date: '2016-10-12'
   type: alliance
   title_zh: Suzuki 與 Toyota 宣布開始檢討業務提攜
+  title_en: "Suzuki and Toyota announce they will begin studying a business partnership"
+  title_ja: "スズキとトヨタが業務提携の検討開始を発表"
   detail_zh: 雙方強調 Suzuki 仍保持獨立經營；2017 年 2 月 6 日簽署備忘錄展開具體檢討。
+  detail_en: "Both stressed that Suzuki would keep its independent management; they signed a memorandum on February 6, 2017 to begin a concrete study."
+  detail_ja: "両社はスズキが独立経営を維持することを強調。2017年2月6日に覚書を締結して具体的な検討を開始。"
   sources:
   - https://global.toyota/en/detail/13868901
   - https://global.toyota/en/detail/14960790
@@ -140,14 +204,22 @@ events:
 - date: 2018-08
   type: scandal
   title_zh: 完成車檢查不當問題公布（8 至 9 月）
+  title_en: "Improper final vehicle inspections announced (August–September)"
+  title_ja: "完成車検査の不備を公表（8〜9月）"
   detail_zh: 日文維基百科記載 2018 年 8 至 9 月公布完成車排氣等檢查有不當情事；細節與規模尚未逐項核對。
+  detail_en: "Japanese Wikipedia says improprieties in final inspections such as emissions were announced in August–September 2018; details and scale have not been checked item by item."
+  detail_ja: "日本語版Wikipediaは、2018年8〜9月に排出ガスなどの完成検査に不適切な点があったと公表したと記載。詳細と規模は項目ごとには確認していない。"
   sources:
   - https://ja.wikipedia.org/wiki/スズキ_(企業)
   confidence: low
 - date: '2019-08-28'
   type: alliance
   title_zh: Toyota 與 Suzuki 簽署資本提攜
+  title_en: "Toyota and Suzuki sign a capital tie-up"
+  title_ja: "トヨタとスズキが資本提携を締結"
   detail_zh: Toyota 取得 Suzuki 庫藏股 2,400 萬股（約 4.94%、960 億日圓），Suzuki 以市場買進約 480 億日圓的 Toyota 股份（約 0.2%）。
+  detail_en: "Toyota took 24 million Suzuki treasury shares (about 4.94%, 96 billion yen), and Suzuki bought about 48 billion yen of Toyota shares on the market (about 0.2%)."
+  detail_ja: "トヨタがスズキの自己株式2,400万株（約4.94％、960億円）を取得し、スズキは市場で約480億円のトヨタ株（約0.2％）を買い付けた。"
   sources:
   - https://global.toyota/en/newsroom/corporate/29375884.html
   - https://www.suzuki.co.jp/release/d/2020/0315/index.html
@@ -155,7 +227,11 @@ events:
 - date: 2021-06
   type: milestone
   title_zh: 鈴木修會長退任，由長男鈴木俊宏全面接班
+  title_en: "Chairman Osamu Suzuki steps down, and his eldest son Toshihiro Suzuki takes full charge"
+  title_ja: "鈴木修会長が退任し、長男の鈴木俊宏氏が全面的に引き継ぐ"
   detail_zh: 鈴木修自 1978 年任社長，長期主導 Suzuki；鈴木俊宏自 2015 年 6 月擔任社長。
+  detail_en: "Osamu Suzuki had been president since 1978 and led Suzuki for many years; Toshihiro Suzuki has been president since June 2015."
+  detail_ja: "鈴木修氏は1978年から社長を務め、長年スズキを率いた。鈴木俊宏氏は2015年6月から社長。"
   sources:
   - https://ja.wikipedia.org/wiki/スズキ_(企業)
   - https://www.suzuki.co.jp/release/d/2020/0315/index.html

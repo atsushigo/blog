@@ -1,7 +1,7 @@
 {{ define "header" }}<!-- list page: custom heading below -->{{ end }}
 {{ define "main" }}
 <div class="container cars-page nav-pad" role="main">
-  {{ $tn := .Title }}{{ if eq .Data.Plural "segments" }}{{ $tn = i18n (printf "seg_%s" (lower .Title)) }}{{ end }}
+  {{ $tn := partial "cars/t.html" (dict "o" .Params "k" "title") | default .Title }}
   <h1 class="page-title">{{ if eq (partial "cars/lang.html" .) "zh" }}{{ .Title }}{{ else }}{{ $tn }}{{ end }} <small class="muted">（{{ i18n "n_models" (dict "n" (len .Pages)) }}）</small></h1>
   <p class="lead-text"><a href="{{ "/models/" | relLangURL }}">{{ i18n "term_back" }}</a></p>
   <div class="model-grid">{{ range .Pages.ByParam "debut" }}{{ partial "cars/model-card.html" . }}{{ end }}</div>

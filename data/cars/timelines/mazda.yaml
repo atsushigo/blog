@@ -2,7 +2,11 @@ events:
 - date: '1920-01-30'
   type: founding
   title_zh: 東洋軟木工業（Toyo Cork Kogyo）成立
+  title_en: "Toyo Cork Kogyo founded"
+  title_ja: "東洋コルク工業を設立"
   detail_zh: 在廣島由地方財界人士出資接手瀕臨倒閉的軟木製造廠，松田重次郎（Jujiro Matsuda）後來接任社長。這是 Mazda 的起點。
+  detail_en: "Local business figures in Hiroshima funded the takeover of a nearly bankrupt cork factory, and Jujiro Matsuda later became president. This is Mazda's starting point."
+  detail_ja: "広島の地元財界人が出資して倒産寸前のコルク工場を引き継ぎ、のちに松田重次郎が社長に就任。マツダの出発点。"
   sources:
   - https://www2.mazda.com/en/100th/virtual_museum/history/
   - https://en.wikipedia.org/wiki/Mazda
@@ -11,7 +15,11 @@ events:
 - date: '1927'
   type: milestone
   title_zh: 改名東洋工業（Toyo Kogyo）
+  title_en: "Renamed Toyo Kogyo"
+  title_ja: "東洋工業に改称"
   detail_zh: 公司由軟木加工轉向機械製造，社名改為東洋工業株式会社。
+  detail_en: "The company shifted from cork processing to machinery manufacturing, and the name became Toyo Kogyo Co., Ltd."
+  detail_ja: "会社はコルク加工から機械製造へ転換し、社名を東洋工業株式会社に変更。"
   sources:
   - https://www.mazda.com/en/about/history/highlights/
   - https://www.mazda.com/content/dam/mazda/corporate/mazda-com/en/pdf/investors/library/integrated-report/ir2025e_all.pdf
@@ -19,7 +27,11 @@ events:
 - date: '1931'
   type: model_launch
   title_zh: 三輪貨車「Mazda-go」量產，總部遷至府中
+  title_en: "Three-wheeled truck \"Mazda-go\" enters mass production, and the headquarters moves to Fuchū"
+  title_ja: "三輪トラック「マツダ号」の量産開始、本社を府中へ移転"
   detail_zh: 開始生產三輪貨車 Mazda-go，「Mazda」名稱首次出現在產品上；新廠與總部移到安芸郡府中村（現府中町）。日文維基百科記為 1931 年 10 月 DA 型。
+  detail_en: "It began producing the Mazda-go three-wheeled truck, the first time the name \"Mazda\" appeared on a product; the new plant and headquarters moved to Fuchū Village, Aki District (now Fuchū-chō). Japanese Wikipedia records the DA type in October 1931."
+  detail_ja: "三輪トラックのマツダ号の生産を開始し、製品に初めて「マツダ」の名が登場。新工場と本社は安芸郡府中村（現在の府中町）へ移転。日本語版Wikipediaは1931年10月のDA型と記載。"
   sources:
   - https://www.mazda.com/en/about/history/highlights/
   - https://www.mazda.com/content/dam/mazda/corporate/mazda-com/en/pdf/investors/library/integrated-report/ir2025e_all.pdf
@@ -28,7 +40,11 @@ events:
 - date: '1960'
   type: model_launch
   title_zh: R360 Coupe 上市，進入乘用車市場
+  title_en: "R360 Coupe launched, entering the passenger-car market"
+  title_ja: "R360クーペ発売、乗用車市場へ参入"
   detail_zh: R360 Coupe 是 Mazda 第一款乘用車，屬輕自動車規格。
+  detail_en: "The R360 Coupe was Mazda's first passenger car, built to kei car specifications."
+  detail_ja: "R360クーペはマツダ初の乗用車で、軽自動車規格。"
   sources:
   - https://www.mazda.com/en/about/history/highlights/
   - https://en.wikipedia.org/wiki/Mazda
@@ -36,7 +52,11 @@ events:
 - date: 1967-05
   type: model_launch
   title_zh: Cosmo Sport 上市，世界首款量產雙轉子引擎車
+  title_en: "Cosmo Sport launched, the world's first mass-produced twin-rotor car"
+  title_ja: "コスモスポーツ発売、世界初の量産ツインロータリー車"
   detail_zh: 與 NSU 合作取得 Wankel 技術授權，Cosmo Sport 成為 Mazda 轉子引擎的代表作，原型車 1964 年東京車展首次亮相。
+  detail_en: "Mazda obtained a Wankel license through cooperation with NSU, and the Cosmo Sport became Mazda's signature rotary car; the prototype first appeared at the 1964 Tokyo Motor Show."
+  detail_ja: "NSUとの協業でバンケルの技術ライセンスを得て、コスモスポーツはマツダのロータリーの代表作となった。プロトタイプは1964年東京モーターショーで初公開。"
   models:
   - mazda-cosmo-sport
   sources:
@@ -47,7 +67,11 @@ events:
 - date: '1975'
   type: milestone
   title_zh: 石油危機衝擊轉子引擎車，住友銀行介入重整
+  title_en: "The oil crisis hits rotary cars, and Sumitomo Bank steps in to restructure"
+  title_ja: "オイルショックでロータリー車が打撃を受け、住友銀行が再建に介入"
   detail_zh: 1973 年石油危機使耗油的轉子引擎車滯銷，1975 年出現巨額虧損，主要往來銀行住友銀行主導重整（日文維基百科記為 1974 至 75 年）。
+  detail_en: "The 1973 oil crisis left thirsty rotary cars unsold, and a huge loss appeared in 1975; its main bank, Sumitomo Bank, led the restructuring (Japanese Wikipedia says 1974–75)."
+  detail_ja: "1973年のオイルショックで燃費の悪いロータリー車が売れなくなり、1975年に巨額の赤字が発生。主力取引銀行の住友銀行が再建を主導（日本語版Wikipediaは1974〜75年と記載）。"
   sources:
   - https://en.wikipedia.org/wiki/Mazda
   - https://ja.wikipedia.org/wiki/マツダ
@@ -55,7 +79,11 @@ events:
 - date: 1978-03
   type: model_launch
   title_zh: Savanna RX-7 上市
+  title_en: "Savanna RX-7 launched"
+  title_ja: "サバンナRX-7発売"
   detail_zh: RX-7 系列（SA22C、FC3S、FD3S）一路生產到 2002 年，全球累計約 81 萬輛。
+  detail_en: "The RX-7 series (SA22C, FC3S, FD3S) was produced until 2002, about 810,000 cars worldwide."
+  detail_ja: "RX-7シリーズ（SA22C、FC3S、FD3S）は2002年まで生産され、世界で累計約81万台。"
   models:
   - mazda-rx-7
   sources:
@@ -65,7 +93,11 @@ events:
 - date: 1979-11
   type: investment
   title_zh: Ford 入股 24.5%，雙方資本提攜
+  title_en: "Ford takes 24.5%, forming a capital tie-up"
+  title_ja: "フォードが24.5％を出資し、資本提携"
   detail_zh: Ford 把持股由約 7% 提高到 24.5%，Mazda 成為 Ford 的關係企業。
+  detail_en: "Ford raised its stake from about 7% to 24.5%, making Mazda a Ford affiliate."
+  detail_ja: "フォードが持株比率を約7％から24.5％に引き上げ、マツダはフォードの関係会社となった。"
   sources:
   - https://ja.wikipedia.org/wiki/マツダ
   - https://www.mazda.com/en/about/history/highlights/
@@ -74,7 +106,11 @@ events:
 - date: 1984-05
   type: milestone
   title_zh: 社名由東洋工業改為 Mazda 株式会社
+  title_en: "Company name changed from Toyo Kogyo to Mazda Co., Ltd."
+  title_ja: "社名を東洋工業からマツダ株式会社に変更"
   detail_zh: 正式採用品牌名「Mazda」作為公司名稱，英文為 Mazda Motor Corporation。
+  detail_en: "The brand name \"Mazda\" was formally adopted as the company name, Mazda Motor Corporation in English."
+  detail_ja: "ブランド名の「マツダ」を正式に社名として採用。英語ではMazda Motor Corporation。"
   sources:
   - https://ja.wikipedia.org/wiki/マツダ
   - https://www.mazda.com/en/about/history/highlights/
@@ -82,7 +118,11 @@ events:
 - date: 1989-09
   type: model_launch
   title_zh: Eunos Roadster（MX-5）在日本上市
+  title_en: "Eunos Roadster (MX-5) launched in Japan"
+  title_ja: "ユーノス・ロードスター（MX-5）が日本で発売"
   detail_zh: 初代 MX-5 於 1989 年 2 月在芝加哥車展首次亮相，日本以 Eunos 通路的 Eunos Roadster 名稱發售，1998 年起改稱 Mazda Roadster。
+  detail_en: "The first-generation MX-5 debuted at the Chicago Auto Show in February 1989; in Japan it was sold as the Eunos Roadster through the Eunos channel and renamed the Mazda Roadster from 1998."
+  detail_ja: "初代MX-5は1989年2月のシカゴモーターショーで初公開。日本ではユーノス店でユーノス・ロードスターとして発売され、1998年からマツダ・ロードスターに改称。"
   models:
   - mazda-roadster
   sources:
@@ -92,7 +132,11 @@ events:
 - date: 1991-06
   type: milestone
   title_zh: 787B 奪得 Le Mans 24 小時總冠軍
+  title_en: "787B wins the Le Mans 24 Hours overall"
+  title_ja: "787Bがル・マン24時間で総合優勝"
   detail_zh: Mazda 787B 成為首款拿下 Le Mans 總冠軍的日本車廠車款。
+  detail_en: "The Mazda 787B became the first car from a Japanese maker to win Le Mans overall."
+  detail_ja: "マツダ787Bは、日本のメーカーの車として初めてル・マンで総合優勝を果たした。"
   sources:
   - https://ja.wikipedia.org/wiki/マツダ
   - https://en.wikipedia.org/wiki/Mazda
@@ -100,7 +144,11 @@ events:
 - date: 1996-05
   type: investment
   title_zh: Ford 持股升至 33.4%，Mazda 首度由外國人擔任社長
+  title_en: "Ford's stake rises to 33.4% and Mazda gets its first foreign president"
+  title_ja: "フォードの持株比率が33.4％に上昇、マツダ初の外国人社長"
   detail_zh: Ford 持股升至 33.4%、取得經營主導權，Mazda 首度任命外籍社長；英文維基百科內文對年份前後不一（1995 或 1996），Mazda 官方與日文來源為 1996 年。
+  detail_en: "Ford's stake rose to 33.4% and it gained management control, and Mazda appointed a foreign president for the first time; English Wikipedia's body is inconsistent on the year (1995 or 1996), and Mazda's official and Japanese sources say 1996."
+  detail_ja: "フォードの持株比率が33.4％に上がって経営の主導権を握り、マツダは初めて外国人の社長を任命。英語版Wikipediaの本文は年が1995年と1996年で揺れているが、マツダの公式と日本語の出典は1996年。"
   sources:
   - https://ja.wikipedia.org/wiki/マツダ
   - https://www.mazda.com/en/about/history/highlights/
@@ -109,7 +157,11 @@ events:
 - date: 2008-11
   type: exit
   title_zh: Ford 出售 20% 股份，持股降至約 13.4%
+  title_en: "Ford sells 20%, reducing its stake to about 13.4%"
+  title_ja: "フォードが20％を売却し、持株比率が約13.4％に低下"
   detail_zh: 雷曼風暴後 Ford 財務吃緊，放棄對 Mazda 的支配權；Mazda 同時買回約 6.8% 自家股票。
+  detail_en: "After the Lehman shock Ford's finances tightened and it gave up control of Mazda; Mazda also bought back about 6.8% of its own shares."
+  detail_ja: "リーマンショック後にフォードの財務が厳しくなり、マツダへの支配権を手放した。マツダも同時に約6.8％の自社株を買い戻した。"
   sources:
   - https://en.wikipedia.org/wiki/Mazda
   - https://www.mazda.com/en/about/history/highlights/
@@ -117,14 +169,22 @@ events:
 - date: 2010-11
   type: exit
   title_zh: Ford 再減持，剩約 3%
+  title_en: "Ford cuts again, to about 3%"
+  title_ja: "フォードがさらに売却し、約3％に"
   detail_zh: Ford 於 2010 年 11 月將持股再降到 3%，只剩象徵性持股。
+  detail_en: "In November 2010 Ford reduced its holding to 3%, leaving only a token stake."
+  detail_ja: "2010年11月にフォードは持株比率を3％まで下げ、象徴的な持株だけが残った。"
   sources:
   - https://en.wikipedia.org/wiki/Mazda
   confidence: medium
 - date: 2012-02
   type: model_launch
   title_zh: CX-5 上市，SKYACTIV 與魂動設計全面導入的第一款車
+  title_en: "CX-5 launched, the first car to fully adopt SKYACTIV and Kodo design"
+  title_ja: "CX-5発売、SKYACTIVと魂動デザインを全面採用した最初の車"
   detail_zh: CX-5 於 2011 年東京車展亮相、2012 年 2 月日本開賣，成為 Mazda 最暢銷車款。SKYACTIV 技術則在 2010 至 2011 年間陸續發表。
+  detail_en: "The CX-5 appeared at the 2011 Tokyo Motor Show and went on sale in Japan in February 2012, becoming Mazda's best-selling model. SKYACTIV technology was announced in stages from 2010 to 2011."
+  detail_ja: "CX-5は2011年東京モーターショーで公開され、2012年2月に日本で発売されて、マツダで最も売れる車種となった。SKYACTIV技術は2010年から2011年にかけて順次発表された。"
   models:
   - mazda-cx-5
   sources:
@@ -134,7 +194,11 @@ events:
 - date: 2015-05
   type: alliance
   title_zh: 與 Toyota 簽署長期合作夥伴關係協議
+  title_en: "Signs a long-term partnership agreement with Toyota"
+  title_ja: "トヨタと長期的なパートナーシップ契約を締結"
   detail_zh: 雙方就引擎技術、氫燃料電池等領域展開合作，但此時尚未交換股權；資本提攜要到 2017 年。
+  detail_en: "The two began cooperating on engine technology, hydrogen fuel cells and other areas, but did not yet exchange shares; the capital tie-up came only in 2017."
+  detail_ja: "両社はエンジン技術や水素燃料電池などの分野で協業を開始したが、この時点では株式の持ち合いはなく、資本提携は2017年。"
   sources:
   - https://en.wikipedia.org/wiki/Mazda
   - https://www.mazda.com/en/about/history/highlights/
@@ -142,7 +206,11 @@ events:
 - date: 2015-09
   type: exit
   title_zh: Ford 出清 Mazda 全部持股
+  title_en: "Ford sells all its Mazda shares"
+  title_ja: "フォードがマツダの全株式を売却"
   detail_zh: Ford 於 2015 年 9 月 30 日前後賣掉剩餘股份，Ford 與 Mazda 的資本關係完全結束。
+  detail_en: "Ford sold its remaining shares around September 30, 2015, ending the capital relationship between Ford and Mazda."
+  detail_ja: "フォードは2015年9月30日前後に残りの株式を売却し、フォードとマツダの資本関係は完全に終わった。"
   sources:
   - https://ja.wikipedia.org/wiki/マツダ
   - https://en.wikipedia.org/wiki/Mazda
@@ -150,7 +218,11 @@ events:
 - date: '2017-08-04'
   type: alliance
   title_zh: Toyota 與 Mazda 簽署業務資本提攜
+  title_en: "Toyota and Mazda sign a business and capital tie-up"
+  title_ja: "トヨタとマツダが業務資本提携を締結"
   detail_zh: Toyota 以約 500 億日圓認購 Mazda 新股 31,928,500 股（約 5.05%），Mazda 以同額取得 Toyota 庫藏股（約 0.25%）；股款支付日為 2017-10-02，並約定在美國合資設廠。
+  detail_en: "Toyota subscribed to 31,928,500 new Mazda shares (about 5.05%) for about 50 billion yen, and Mazda acquired the same amount of Toyota treasury shares (about 0.25%); payment was due on October 2, 2017, and they agreed to build a joint-venture plant in the US."
+  detail_ja: "トヨタが約500億円でマツダの新株31,928,500株（約5.05％）を引き受け、マツダも同額でトヨタの自己株式（約0.25％）を取得。払込日は2017年10月2日で、米国に合弁工場を設けることで合意。"
   sources:
   - https://global.toyota/en/detail/18012215
   - https://newsroom.mazda.com/en/publicity/release/2017/201708/170804c.pdf
@@ -158,7 +230,11 @@ events:
 - date: 2022-03
   type: model_launch
   title_zh: CX-60 發表，後驅 Large 平台與直列六缸引擎
+  title_en: "CX-60 unveiled with the rear-drive Large platform and inline-six engine"
+  title_ja: "CX-60を発表、後輪駆動のラージプラットフォームと直列6気筒エンジン"
   detail_zh: CX-60 為 Mazda「Large Product Group」第一款車，採縱置引擎後驅平台，搭載 3.3L 直列六缸柴油與 PHEV；日本實際開賣晚於發表日。
+  detail_en: "The CX-60 is the first car of Mazda's \"Large Product Group\", on a longitudinal-engine rear-drive platform with a 3.3L inline-six diesel and a PHEV; actual sales in Japan began after the unveiling date."
+  detail_ja: "CX-60はマツダの「ラージ商品群」の第1弾で、縦置きエンジンの後輪駆動プラットフォームに3.3L直列6気筒ディーゼルとPHEVを搭載。日本での実際の発売は発表日より後。"
   models:
   - mazda-cx-60
   sources:
@@ -168,7 +244,11 @@ events:
 - date: 2023-11
   type: model_launch
   title_zh: MX-30 Rotary-EV 在日本上市，轉子引擎以增程器形式復活
+  title_en: "MX-30 Rotary-EV launched in Japan, reviving the rotary engine as a range extender"
+  title_ja: "MX-30 Rotary-EVが日本で発売、ロータリーエンジンがレンジエクステンダーとして復活"
   detail_zh: 轉子引擎自 2012 年 RX-8 停產後，改作為 e-SKYACTIV R-EV 的發電用增程器重新登場。
+  detail_en: "After the RX-8 ended production in 2012, the rotary engine returned as the generator range extender of the e-SKYACTIV R-EV."
+  detail_ja: "2012年にRX-8が生産終了してから、ロータリーエンジンはe-SKYACTIV R-EVの発電用レンジエクステンダーとして再登場した。"
   models:
   - mazda-mx-30
   sources:

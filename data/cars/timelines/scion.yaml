@@ -2,7 +2,11 @@ events:
 - date: 2003-06
   type: brand_launch
   title_zh: Scion 在加州試銷
+  title_en: "Scion test-marketed in California"
+  title_ja: "サイオンをカリフォルニアで先行販売"
   detail_zh: 首批車款為 xA 與 xB，xB 為日本 Toyota bB 的外銷版；先於 105 家加州 Toyota 經銷商開賣。
+  detail_en: "The first models were the xA and xB, the xB being the export version of Japan's Toyota bB; sales began first at 105 Toyota dealers in California."
+  detail_ja: "最初の車種はxAとxBで、xBは日本のトヨタbBの輸出版。まずカリフォルニアのトヨタ販売店105店で販売を開始。"
   models:
   - scion-xb
   sources:
@@ -13,7 +17,11 @@ events:
 - date: 2004-06
   type: model_launch
   title_zh: tC 全美上市，品牌擴及全國
+  title_en: "tC goes on sale nationwide, and the brand expands across the US"
+  title_ja: "tCが全米で発売され、ブランドが全国に拡大"
   detail_zh: 雙門跑車 tC 於 2004 年 6 月起全國銷售（2005 年式）。
+  detail_en: "The two-door sports coupe tC was sold nationwide from June 2004 (2005 model year)."
+  detail_ja: "2ドアのスポーツクーペtCは2004年6月から全国で販売（2005年モデル）。"
   models:
   - scion-tc
   sources:
@@ -22,21 +30,33 @@ events:
 - date: '2006'
   type: milestone
   title_zh: 銷量高峰 173,034 台
+  title_en: "Sales peak at 173,034 cars"
+  title_ja: "販売台数のピークは173,034台"
   detail_zh: 此後逐年下滑。
+  detail_en: "Sales fell year after year afterward."
+  detail_ja: "その後は年々下がった。"
   sources:
   - https://en.wikipedia.org/wiki/Scion_(automobile)
   confidence: high
 - date: 2010-09
   type: milestone
   title_zh: 品牌進入加拿大
+  title_en: "The brand enters Canada"
+  title_ja: "ブランドがカナダに進出"
   detail_zh: Scion 於 2010 年 9 月在加拿大開賣。
+  detail_en: "Scion went on sale in Canada in September 2010."
+  detail_ja: "サイオンは2010年9月にカナダで販売を開始。"
   sources:
   - https://en.wikipedia.org/wiki/Scion_(automobile)
   confidence: high
 - date: '2012'
   type: model_launch
   title_zh: FR-S 上市（2013 年式）
+  title_en: "FR-S launched (2013 model year)"
+  title_ja: "FR-S発売（2013年モデル）"
   detail_zh: 與 Subaru 共同開發的後驅跑車，日本稱 Toyota 86。
+  detail_en: "A rear-drive sports car developed jointly with Subaru, called the Toyota 86 in Japan."
+  detail_ja: "スバルと共同開発した後輪駆動のスポーツカーで、日本名はトヨタ86。"
   models:
   - scion-fr-s
   - toyota-86
@@ -46,7 +66,11 @@ events:
 - date: '2016-02-03'
   type: exit
   title_zh: Toyota 宣布終止 Scion
+  title_en: "Toyota announces the end of Scion"
+  title_ja: "トヨタがサイオンの終了を発表"
   detail_zh: Scion 2015 年銷量 56,167 台；Toyota 稱不再需要專屬品牌鎖定年輕族群。
+  detail_en: "Scion sold 56,167 cars in 2015; Toyota said it no longer needed a dedicated brand to target young people."
+  detail_ja: "サイオンの2015年の販売は56,167台。トヨタは、若者向けの専用ブランドはもう必要ないとした。"
   sources:
   - https://www.npr.org/sections/thetwo-way/2016/02/03/465428540/sayonara-scion-toyota-ending-brand-geared-toward-younger-drivers
   - https://en.wikipedia.org/wiki/Scion_(automobile)
@@ -54,7 +78,11 @@ events:
 - date: 2016-08
   type: exit
   title_zh: Scion 品牌結束，車款併入 Toyota
+  title_en: "The Scion brand ends, with models folded into Toyota"
+  title_ja: "サイオンのブランドが終了し、車種はトヨタに統合"
   detail_zh: FR-S、iA、iM 於 2017 年式分別改為 Toyota 86、Yaris iA、Corolla iM，tC 停產。
+  detail_en: "For the 2017 model year the FR-S, iA and iM became the Toyota 86, Yaris iA and Corolla iM, and the tC ended production."
+  detail_ja: "2017年モデルでFR-S、iA、iMはそれぞれトヨタ86、ヤリスiA、カローラiMに改名し、tCは生産終了。"
   models:
   - scion-fr-s
   - scion-tc

@@ -2,7 +2,11 @@ events:
 - date: '1986-03-27'
   type: brand_launch
   title_zh: Acura 在北美創立
+  title_en: "Acura founded in North America"
+  title_ja: "アキュラが北米で創立"
   detail_zh: 以 Legend 與 Integra 為首批車款，北美約 60 家專屬經銷商同步開業。
+  detail_en: "The Legend and Integra were the first models, and about 60 dedicated dealers opened in North America at the same time."
+  detail_ja: "レジェンドとインテグラが最初の車種で、北米で約60の専売ディーラーが同時に開業。"
   models:
   - acura-legend
   - acura-integra
@@ -12,7 +16,11 @@ events:
 - date: '1990'
   type: model_launch
   title_zh: NSX 登場
+  title_en: "NSX debuts"
+  title_ja: "NSX登場"
   detail_zh: 中置引擎超級跑車，1991 年車型年起品牌採用 A 形標誌（Acura 的「A-badge」）。
+  detail_en: "A mid-engine supercar; from the 1991 model year the brand used the \"A-badge\" logo."
+  detail_ja: "ミッドシップのスーパーカー。1991年モデルからブランドは「Aバッジ」のエンブレムを採用。"
   models:
   - honda-nsx
   sources:
@@ -22,14 +30,22 @@ events:
 - date: '1996'
   type: milestone
   title_zh: 車名改為英數字命名
+  title_en: "Model names switch to alphanumeric"
+  title_ja: "車名が英数字に変更"
   detail_zh: 3.5 RL 取代 Legend，Acura 此後採 RL、TL 等英文字母命名。
+  detail_en: "The 3.5 RL replaced the Legend, and Acura has used letter names such as RL and TL since."
+  detail_ja: "3.5 RLがレジェンドに代わり、アキュラはその後RL、TLなどのアルファベットの名称を使用。"
   sources:
   - https://en.wikipedia.org/wiki/Acura
   confidence: high
 - date: '2001'
   type: model_launch
   title_zh: MDX 休旅與 RSX 登場
+  title_en: "MDX SUV and RSX debut"
+  title_ja: "MDXとRSX登場"
   detail_zh: MDX 成為 Acura 的銷量支柱。
+  detail_en: "The MDX became Acura's sales pillar."
+  detail_ja: "MDXはアキュラの販売の柱になった。"
   models:
   - acura-mdx
   sources:
@@ -38,14 +54,22 @@ events:
 - date: '2008'
   type: milestone
   title_zh: 日本導入計畫因金融海嘯延後
+  title_en: "Japan launch plan postponed by the financial crisis"
+  title_ja: "日本導入計画が金融危機で延期"
   detail_zh: Acura 原訂進入日本市場，後被延後，此後長期未在日本販售。
+  detail_en: "Acura had planned to enter the Japanese market but was delayed, and it has long not been sold in Japan since."
+  detail_ja: "アキュラは日本市場への進出を予定していたが延期され、その後長く日本では販売されていない。"
   sources:
   - https://en.wikipedia.org/wiki/Acura
   confidence: high
 - date: '2016'
   type: model_launch
   title_zh: 第二代 NSX 上市
+  title_en: "Second-generation NSX launched"
+  title_ja: "2代目NSX発売"
   detail_zh: 混合動力（三馬達）全時四驅 NSX，在美國俄亥俄州 Marysville 設計生產。
+  detail_en: "A hybrid (three-motor) all-wheel-drive NSX, designed and built in Marysville, Ohio, USA."
+  detail_ja: "ハイブリッド（3モーター）の全輪駆動NSXで、米国オハイオ州メアリズビルで設計・生産。"
   models:
   - honda-nsx
   sources:
@@ -55,7 +79,11 @@ events:
 - date: 2022-11
   type: milestone
   title_zh: 第二代 NSX 停產
+  title_en: "Second-generation NSX ends production"
+  title_ja: "2代目NSX生産終了"
   detail_zh: 最後版本為 NSX Type S（2021 年 8 月發表，602 hp）。英文維基寫 2022 年 11 月停產。
+  detail_en: "The final version was the NSX Type S (unveiled in August 2021, 602 hp). English Wikipedia says production ended in November 2022."
+  detail_ja: "最終版はNSX Type S（2021年8月発表、602hp）。英語版Wikipediaは2022年11月に生産終了と記載。"
   models:
   - honda-nsx
   sources:
@@ -64,14 +92,22 @@ events:
 - date: 2026-03
   type: milestone
   title_zh: Acura RSX 電動 SUV 計畫取消
+  title_en: "Acura RSX electric SUV plan cancelled"
+  title_ja: "アキュラRSX電動SUV計画を中止"
   detail_zh: Honda 取消原訂 2026 年底量產的 RSX，品牌電動化步調放緩。
+  detail_en: "Honda cancelled the RSX that had been due to enter production at the end of 2026, slowing the brand's electrification."
+  detail_ja: "ホンダは2026年末に量産予定だったRSXを中止し、ブランドの電動化のペースが落ちた。"
   sources:
   - https://www.carscoops.com/2026/03/honda-acura-ev-strategy-reset/
   confidence: medium
 - date: '2026'
   type: milestone
   title_zh: Integra Type S 開始在日本販售（待確認）
+  title_en: "Integra Type S goes on sale in Japan (to be confirmed)"
+  title_ja: "インテグラType Sが日本で販売開始（要確認）"
   detail_zh: 英文維基記載 2026 年起於日本販售 Integra Type S，這是 Acura 首度正式進入日本，本站未取得官方來源。
+  detail_en: "English Wikipedia says the Integra Type S will be sold in Japan from 2026, Acura's first official entry into Japan; this site has no official source."
+  detail_ja: "英語版Wikipediaは2026年から日本でインテグラType Sを販売すると記載。アキュラ初の正式な日本進出となるが、本サイトでは公式の出典を確認できていない。"
   models:
   - acura-integra
   sources:

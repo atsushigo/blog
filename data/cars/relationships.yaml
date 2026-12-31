@@ -6,6 +6,8 @@ relations:
   since: '1937-08-28'
   until: '1937-08-28'
   note_zh: 豐田自動織機製作所（今 Toyota Industries）於 1933-09-01 設汽車部，1937-08-28 獨立為 Toyota Motor Co., Ltd.。Toyota 是從織機公司分出的，不是反過來。
+  note_en: "Toyoda Automatic Loom Works (now Toyota Industries) set up an automobile division on September 1, 1933, and it became independent as Toyota Motor Co., Ltd. on August 28, 1937. Toyota was split off from the loom company, not the other way round."
+  note_ja: "豊田自動織機製作所（現Toyota Industries）は1933年9月1日に自動車部を設け、1937年8月28日にトヨタ自動車工業として独立した。トヨタは織機会社から分かれたもので、その逆ではない。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1931.html
 - from: toyota
@@ -15,6 +17,8 @@ relations:
   since: null
   until: 2026-03
   note_zh: Toyota 長期持有 Toyota Industries 約 25%（作為防禦敵意併購的穩定持股；英文維基記載）；2026 年公開收購時出售持股並改以約 7,000 億日圓投資無表決權特別股。起始年未查證。
+  note_en: "Toyota has long held about 25% of Toyota Industries as a stable shareholding against hostile takeovers (per English Wikipedia); in the 2026 tender offer it sold its shares and instead invested about 700 billion yen in non-voting preferred shares. The starting year has not been verified."
+  note_ja: "トヨタは敵対的買収への備えとなる安定株主として、長くToyota Industriesの約25％を保有していた（英語版Wikipediaによる）。2026年の公開買付けでは保有株を売却し、代わりに約7,000億円を無議決権の優先株に投資。開始年は未確認。"
   sources:
   - https://en.wikipedia.org/wiki/Toyota_Industries
   - https://global.toyota/en/newsroom/corporate/42882940.html
@@ -25,6 +29,8 @@ relations:
   since: null
   until: '2026'
   note_zh: Toyota Industries 曾持有 Toyota Motor 約 9.15%（英文維基）；計畫中由 Toyota 以自己股份回購方式處理，詳細完成時點未查證。
+  note_en: "Toyota Industries once held about 9.15% of Toyota Motor (English Wikipedia); the plan is for Toyota to handle it by buying back its own shares, and the exact completion date has not been verified."
+  note_ja: "Toyota IndustriesはかつてトヨタTo自動車の約9.15％を保有していた（英語版Wikipedia）。計画ではトヨタが自己株式の取得で処理するが、正確な完了時期は未確認。"
   sources:
   - https://en.wikipedia.org/wiki/Toyota_Industries
   - https://global.toyota/en/newsroom/corporate/42882940.html
@@ -35,6 +41,8 @@ relations:
   since: '2026-03-30'
   until: null
   note_zh: 公開收購由 Toyota Fudosan 設立的收購主體（Toyota Asset Preparatory）執行，每股 20,600 日圓，取得約 63.6% 表決權（3/24 公告成功，3/30 結算）；後續股份合併完成後 Toyota Industries 於 2026-06-01 下市，成為完全持股。最終持股比例以 100% 為預期，未查到完成後的官方數字。
+  note_en: "The tender offer was carried out by an acquisition vehicle (Toyota Asset Preparatory) set up by Toyota Fudosan, at 20,600 yen per share, securing about 63.6% of the voting rights (success announced on March 24, settled on March 30); after the follow-up share consolidation, Toyota Industries was delisted on June 1, 2026 and became wholly owned. 100% is the expected final stake, and no official post-completion figure was found."
+  note_ja: "公開買付けはトヨタ不動産が設立した買収主体（Toyota Asset Preparatory）が1株20,600円で実施し、議決権の約63.6％を取得（3月24日に成立を発表、3月30日に決済）。その後の株式併合を経て、Toyota Industriesは2026年6月1日に上場廃止となり完全子会社となった。最終的な持株比率は100％が見込まれるが、完了後の公式の数字は確認できていない。"
   sources:
   - https://www.nationthailand.com/news/world/40064211
   - https://www.marketscreener.com/news/toyota-fudosan-co-ltd-and-akio-toyoda-completed-the-acquisition-of-63-59-stake-in-toyota-industr-ce7e5edddf8aff23
@@ -45,6 +53,8 @@ relations:
   since: '1967-11-09'
   until: 1998-08
   note_zh: 1967 年業務提攜備忘錄；1998 年後升級為資本控制關係。
+  note_en: "A business partnership memorandum in 1967; after 1998 it was upgraded to a capital-controlled relationship."
+  note_ja: "1967年の業務提携の覚書。1998年以降は資本による支配関係に格上げされた。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1961.html
 - from: daihatsu
@@ -54,6 +64,8 @@ relations:
   since: 1998-08
   until: '2016-08-01'
   note_zh: Toyota 取得過半持股（1998 年）；2016 年換股前持股 51.2%。起始月份依 Toyota 年表 1998-08-28「強化提攜」與日文維基推定。
+  note_en: "Toyota took a majority (1998); before the 2016 share exchange it held 51.2%. The starting month is inferred from Toyota's chronology entry for August 28, 1998 (\"strengthened partnership\") and Japanese Wikipedia."
+  note_ja: "トヨタが過半数の株式を取得（1998年）。2016年の株式交換前の持株比率は51.2％。開始月はトヨタの年表の1998年8月28日「提携強化」と日本語版Wikipediaから推定。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1991.html
   - https://global.toyota/en/detail/11038357
@@ -64,6 +76,8 @@ relations:
   since: '2016-08-01'
   until: null
   note_zh: '2016-01-29 換股契約（1 Daihatsu : 0.26 Toyota），2016-07-27 下市，8 月起完全子公司。Daihatsu 是被 Toyota 收購，並非從 Toyota 分出。'
+  note_en: "A share-exchange agreement on January 29, 2016 (1 Daihatsu : 0.26 Toyota); delisted on July 27, 2016 and wholly owned from August. Daihatsu was acquired by Toyota, not split off from it."
+  note_ja: "2016年1月29日の株式交換契約（ダイハツ1：トヨタ0.26）。2016年7月27日に上場廃止となり、8月から完全子会社。ダイハツはトヨタに買収されたのであって、トヨタから分かれたのではない。"
   sources:
   - https://global.toyota/en/detail/11038357
   - https://ja.wikipedia.org/wiki/ダイハツ工業
@@ -73,6 +87,8 @@ relations:
   since: '1989'
   until: null
   note_zh: Lexus 為 Toyota 自創的高級品牌：1987-08-24 宣布，1989 年美國首發，2005-08-30 日本開業。不是被分出或收購的公司。
+  note_en: "Lexus is Toyota's own premium brand: announced on August 24, 1987, launched in the US in 1989 and opened in Japan on August 30, 2005. It is not a company that was split off or acquired."
+  note_ja: "レクサスはトヨタが自ら立ち上げた高級ブランド。1987年8月24日に発表、1989年に米国で発売、2005年8月30日に日本で開業。分離や買収された会社ではない。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1981.html
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/2001.html
@@ -82,6 +98,8 @@ relations:
   since: '2017'
   until: null
   note_zh: GR 為 Toyota 的運動品牌（2007 年 Team GAZOO 為源頭，2017 年成立 GAZOO Racing Company／GR 品牌）。2026-01 改名 Gazoo Racing 並被媒體稱為集團獨立品牌，但仍是 Toyota 內部事業，不是獨立法人。
+  note_en: "GR is Toyota's sporting brand (it began with Team GAZOO in 2007, and the GAZOO Racing Company / GR brand was founded in 2017). It was renamed Gazoo Racing in January 2026 and the media call it an independent group brand, but it is still a Toyota internal business and not a separate legal entity."
+  note_ja: "GRはトヨタのスポーツブランド（2007年のTeam GAZOOが源流で、2017年にGAZOO Racing Company／GRブランドが発足）。2026年1月にGazoo Racingに改名し、メディアはグループの独立ブランドと呼ぶが、依然としてトヨタ社内の事業であり、独立した法人ではない。"
   sources:
   - https://ja.wikipedia.org/wiki/GAZOO_Racing
   - https://media.toyota.co.uk/?p=65123
@@ -92,6 +110,8 @@ relations:
   since: 2003-06
   until: 2016-08
   note_zh: 美國青年品牌，2016-02-03 宣布終止，8 月結束，車款併入 Toyota 品牌。
+  note_en: "A US youth brand; its end was announced on February 3, 2016 and finished in August, with the models folded into the Toyota brand."
+  note_ja: "米国の若者向けブランド。2016年2月3日に終了を発表し、8月に終了、車種はトヨタブランドに統合された。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/2001.html
   - https://www.npr.org/sections/thetwo-way/2016/02/03/465428540/sayonara-scion-toyota-ending-brand-geared-toward-younger-drivers
@@ -101,6 +121,8 @@ relations:
   since: 2025-10
   until: null
   note_zh: Century 原為 Toyota 品牌下的旗艦房車，2025 年日本移動展期間宣布升格為獨立品牌（定位高於 Lexus）。
+  note_en: "The Century was originally the flagship sedan under the Toyota brand; around the 2025 Japan Mobility Show it was announced that it would be promoted to an independent brand (positioned above Lexus)."
+  note_ja: "センチュリーはもともとトヨタブランドのフラッグシップセダン。2025年のジャパンモビリティショーの時期に、独立ブランド（レクサスより上の位置づけ）に昇格すると発表された。"
   sources:
   - https://paultan.org/2025/10/29/century-one-of-one-concept-toyotas-flagship-now-a-standalone-brand-to-rival-rolls-royce-and-bentley/
   - https://ja.wikipedia.org/wiki/レクサス
@@ -110,6 +132,8 @@ relations:
   since: 2026-01
   until: null
   note_zh: GR GT（2025-12 發表）預定透過部分 Lexus 經銷商販售；僅為通路合作，來源為英文媒體，尚無日方官方文件確認。
+  note_en: "The GR GT (unveiled in December 2025) is due to be sold through some Lexus dealers; this is only a sales-channel tie-up, sourced from English-language media, with no official Japanese document confirming it yet."
+  note_ja: "GR GT（2025年12月発表）は一部のレクサス販売店を通じて販売される予定。販売チャネルでの協力にすぎず、情報源は英語のメディアで、日本側の公式文書による確認はまだない。"
   sources:
   - https://www.motor1.com/news/783601/toyota-turns-gazoo-racing-sub-brand/
   - https://www.carscoops.com/2026/01/gazoo-racing-drops-toyota-name-becomes-standalone-brand/
@@ -119,6 +143,8 @@ relations:
   since: '1966-10-15'
   until: '2001-08-30'
   note_zh: 1966 年業務提攜。
+  note_en: "Business partnership in 1966."
+  note_ja: "1966年の業務提携。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1961.html
 - from: hino
@@ -127,6 +153,8 @@ relations:
   since: '2001-08-30'
   until: '2026-04-01'
   note_zh: Toyota 透過第三方配股取得過半股份。日野 2026-04-01 起為 ARCHION 100% 子公司，Toyota 轉為 ARCHION 約 25% 股東。過半持股的確切比例（常見說法約 50.1%）未於官方資料確認。
+  note_en: "Toyota obtained a majority through a third-party share allotment. From April 1, 2026 Hino is a 100% subsidiary of ARCHION and Toyota became a roughly 25% shareholder of ARCHION. The exact majority stake (commonly said to be about 50.1%) has not been confirmed in official materials."
+  note_ja: "トヨタは第三者割当増資で過半数の株式を取得。日野は2026年4月1日からARCHIONの100％子会社となり、トヨタはARCHIONの約25％の株主になった。過半数の正確な持株比率（一般には約50.1％といわれる）は公式資料では確認されていない。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/2001.html
   - https://ja.wikipedia.org/wiki/日野自動車
@@ -136,6 +164,8 @@ relations:
   since: '1942'
   until: '1942'
   note_zh: 1942 年戰時體制下，日野重工業自 Diesel 自動車工業（Isuzu 前身）分出；日文維基的敘述，細節為中等信心。
+  note_en: "In 1942, under the wartime system, Hino Heavy Industry was split off from Diesel Jidosha Kogyo (Isuzu's predecessor); this is Japanese Wikipedia's account, with medium confidence in the details."
+  note_ja: "1942年の戦時体制下で、日野重工業はヂーゼル自動車工業（いすゞの前身）から分離した。日本語版Wikipediaの記述で、詳細の確度は中程度。"
   sources:
   - https://ja.wikipedia.org/wiki/日野自動車
   - https://en.wikipedia.org/wiki/Hino_Motors
@@ -146,6 +176,8 @@ relations:
   since: '2026-04-01'
   until: null
   note_zh: ARCHION 持有 Hino 與 Mitsubishi Fuso 各 100%，品牌各自保留；2026-03-30 Hino 下市。
+  note_en: "ARCHION holds 100% each of Hino and Mitsubishi Fuso, and each brand is kept; Hino was delisted on March 30, 2026."
+  note_ja: "ARCHIONは日野と三菱ふそうをそれぞれ100％保有し、ブランドはそれぞれ維持。日野は2026年3月30日に上場廃止。"
   sources:
   - https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-completes-integration-of-its-subsidiary-mitsubishi-fuso-into-new-archion-corporation-53420564
   - https://ja.wikipedia.org/wiki/日野自動車
@@ -156,6 +188,8 @@ relations:
   since: '2026-04-01'
   until: null
   note_zh: Toyota 與 Daimler Truck 各自「計畫」保留約 25%，其餘公眾持股。just-auto 報導 Daimler 賣股前雙方原各約 41.4%；Toyota 實際當前持股未查到官方確認。
+  note_en: "Toyota and Daimler Truck each \"plan\" to keep about 25%, with the rest publicly held. just-auto reported that before Daimler's sell-down each held about 41.4%; Toyota's actual current stake has not been officially confirmed."
+  note_ja: "トヨタとダイムラー・トラックはそれぞれ約25％を保持する「計画」で、残りは一般株主。just-autoは、ダイムラーの売却前は双方が約41.4％ずつ保有していたと報じた。トヨタの実際の現在の持株比率は公式には未確認。"
   sources:
   - https://global.toyota/en/newsroom/corporate/42912574.html
   - https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-completes-integration-of-its-subsidiary-mitsubishi-fuso-into-new-archion-corporation-53420564
@@ -166,6 +200,8 @@ relations:
   since: 2023-05
   until: '2026-04-01'
   note_zh: 2023-05 宣布經營統合基本合意，2025-06-10 簽署最終協議，2026-04-01 起兩者同為 ARCHION 100% 子公司。並非 2023 年就合併完成。
+  note_en: "A basic agreement on business integration was announced in May 2023, a final agreement was signed on June 10, 2025, and from April 1, 2026 both are 100% subsidiaries of ARCHION. The merger was not completed in 2023."
+  note_ja: "2023年5月に経営統合の基本合意を発表し、2025年6月10日に最終契約を締結、2026年4月1日から両社はARCHIONの100％子会社となった。2023年に統合が完了したわけではない。"
   sources:
   - https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-affiliate-mitsubishi-fuso-and-hino-motors-with-updates-on-the-integration-53230624
   - https://global.toyota/en/newsroom/corporate/42912574.html
@@ -176,6 +212,8 @@ relations:
   since: 2021-01
   until: null
   note_zh: Subaru 依 2019 年協議買入 Toyota 股份（上限 800 億日圓），2021-01 報導已取得約 0.3%、金額約 700 億日圓。
+  note_en: "Under the 2019 agreement Subaru bought Toyota shares (up to 80 billion yen); by January 2021 it was reported to have acquired about 0.3%, for about 70 billion yen."
+  note_ja: "スバルは2019年の契約に基づいてトヨタ株を購入（上限800億円）。2021年1月には約0.3％、金額は約700億円を取得したと報じられた。"
   sources:
   - https://www.just-auto.com/news/subaru-acquires-0-3-stake-in-toyota/
   - https://www.japantimes.co.jp/news/2021/01/20/business/corporate-business/subaru-toyota-stake/
@@ -185,6 +223,8 @@ relations:
   since: 2015-05
   until: null
   note_zh: 2015-05 宣布中長期合作；2017-08-04 升級為業務與資本提攜，含美國合資工廠與電動車技術。
+  note_en: "A medium-to-long-term cooperation was announced in May 2015; on August 4, 2017 it was upgraded to a business and capital tie-up, including a US joint-venture plant and EV technology."
+  note_ja: "2015年5月に中長期的な協業を発表。2017年8月4日に業務・資本提携に格上げされ、米国の合弁工場と電気自動車の技術を含む。"
   sources:
   - https://ja.wikipedia.org/wiki/マツダ
   - https://global.toyota/en/detail/18012215
@@ -195,6 +235,8 @@ relations:
   since: '2017-10-02'
   until: null
   note_zh: 2017-08-04 協議，投資 500 億日圓取得 Mazda 新發行股票（約 5.05%），交割日 2017-10-02；日文維基顯示 2025-09-30 為 5.1%。Mazda 也以同額（約 0.25%）取得 Toyota 庫藏股。
+  note_en: "Under the August 4, 2017 agreement, Toyota invested 50 billion yen for newly issued Mazda shares (about 5.05%), settled on October 2, 2017; Japanese Wikipedia shows 5.1% on September 30, 2025. Mazda also took the same amount (about 0.25%) of Toyota treasury shares."
+  note_ja: "2017年8月4日の契約で、トヨタは500億円を投じてマツダの新株（約5.05％）を取得し、決済日は2017年10月2日。日本語版Wikipediaは2025年9月30日時点で5.1％と記載。マツダも同額（約0.25％）のトヨタの自己株式を取得した。"
   sources:
   - https://global.toyota/en/detail/18012215
   - https://newsroom.mazda.com/en/publicity/release/2017/201708/170804d.pdf
@@ -206,6 +248,8 @@ relations:
   since: '2017-10-02'
   until: null
   note_zh: Mazda 以庫藏股處分方式取得 500 億日圓規模的 Toyota 股份。
+  note_en: "Mazda acquired about 50 billion yen of Toyota shares by way of a treasury-share disposal."
+  note_ja: "マツダは自己株式の処分により、約500億円規模のトヨタ株を取得した。"
   sources:
   - https://global.toyota/en/detail/18012215
 - from: toyota
@@ -214,6 +258,8 @@ relations:
   since: '2016-10-12'
   until: null
   note_zh: 2016-10-12 宣布開始研議合作；2017-02-06 簽署備忘錄；2018-03-29 就印度互相供車簽訂基本合意；2019-08-28 資本提攜。
+  note_en: "On October 12, 2016 they announced they would begin studying cooperation; a memorandum was signed on February 6, 2017; a basic agreement on supplying each other with cars in India was signed on March 29, 2018; and the capital tie-up came on August 28, 2019."
+  note_ja: "2016年10月12日に協業の検討開始を発表。2017年2月6日に覚書を締結、2018年3月29日にインドでの相互の車両供給で基本合意、2019年8月28日に資本提携。"
   sources:
   - https://global.toyota/en/detail/14960790
   - https://global.toyota/en/newsroom/corporate/21867360.html
@@ -224,6 +270,8 @@ relations:
   since: '2019-08-28'
   until: null
   note_zh: 以 960 億日圓取得 Suzuki 自股處分 2,400 萬股（4.94%）；日文維基顯示 2026-03-31 時 Toyota 為 5.0%。
+  note_en: "Toyota took 24 million Suzuki treasury shares (4.94%) for 96 billion yen; Japanese Wikipedia shows Toyota at 5.0% on March 31, 2026."
+  note_ja: "トヨタは960億円でスズキの自己株式2,400万株（4.94％）を取得。日本語版Wikipediaは2026年3月31日時点のトヨタの持株比率を5.0％と記載。"
   sources:
   - https://global.toyota/en/newsroom/corporate/29375884.html
   - https://ja.wikipedia.org/wiki/スズキ_(企業)
@@ -234,6 +282,8 @@ relations:
   since: '2019-08-28'
   until: null
   note_zh: Suzuki 以 480 億日圓規模在市場買入 Toyota 股份；0.2% 取自 S&P Global 二手報導，官方新聞稿僅寫金額。
+  note_en: "Suzuki bought about 48 billion yen of Toyota shares on the market; the 0.2% comes from a secondary S&P Global report, as the official press release gives only the amount."
+  note_ja: "スズキは市場で約480億円規模のトヨタ株を購入。0.2％はS&P Globalの二次的な報道によるもので、公式のプレスリリースは金額のみ記載。"
   sources:
   - https://global.toyota/en/newsroom/corporate/29375884.html
   - https://autotechinsight.spglobal.com/news/5251347/toyota-enters-capital-alliance-with-suzuki-to-strengthen-strategic-partnership
@@ -243,6 +293,8 @@ relations:
   since: '2006-11-07'
   until: 2018-08
   note_zh: 2006-11-07 基本合意（資本與業務提攜；二手報導稱 Toyota 約持 5.9%，官方年表未載比例，故不填 pct）。2018-08 解除。
+  note_en: "A basic agreement on November 7, 2006 (a capital and business tie-up; secondary reports say Toyota held about 5.9%, but the official chronology gives no ratio, so pct is left blank). It was dissolved in August 2018."
+  note_ja: "2006年11月7日の基本合意（資本・業務提携。二次的な報道はトヨタの持株比率を約5.9％とするが、公式年表には比率の記載がないためpctは空欄）。2018年8月に解消。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/2001.html
   - https://ja.wikipedia.org/wiki/いすゞ自動車
@@ -253,6 +305,8 @@ relations:
   since: '2021-03-24'
   until: null
   note_zh: Isuzu 以庫藏股第三方配售 3,900 萬股（428 億日圓）給 Toyota，持股約 4.6%（表決權比 5.02%）；Isuzu 以同額市場買入 Toyota 股份。日文維基顯示 2025-03-31 股東名簿 Toyota 為 5.47%（口徑可能不同，未查證）。
+  note_en: "Isuzu allotted 39 million treasury shares (42.8 billion yen) to Toyota in a third-party allotment, giving about 4.6% (5.02% of voting rights); Isuzu bought the same amount of Toyota shares on the market. Japanese Wikipedia shows Toyota at 5.47% in the March 31, 2025 shareholder register (the basis may differ; not verified)."
+  note_ja: "いすゞは自己株式3,900万株（428億円）をトヨタに第三者割当し、持株比率は約4.6％（議決権比率5.02％）。いすゞも同額のトヨタ株を市場で購入。日本語版Wikipediaは2025年3月31日の株主名簿でトヨタを5.47％と記載（算出基準が異なる可能性があり、未確認）。"
   sources:
   - https://global.toyota/en/newsroom/corporate/34957217.html
   - https://ja.wikipedia.org/wiki/いすゞ自動車
@@ -262,6 +316,8 @@ relations:
   since: '2021-03-24'
   until: null
   note_zh: Toyota、Isuzu、Hino 合作電動化與 CASE，共同成立 CJPT（Toyota 80%、Isuzu 10%、Hino 10%），2021-04-01 開始營運。
+  note_en: "Toyota, Isuzu and Hino cooperate on electrification and CASE and jointly founded CJPT (Toyota 80%, Isuzu 10%, Hino 10%), which began operating on April 1, 2021."
+  note_ja: "トヨタ、いすゞ、日野は電動化とCASEで協業し、CJPT（トヨタ80％、いすゞ10％、日野10％）を共同で設立。2021年4月1日に営業を開始。"
   sources:
   - https://global.toyota/en/newsroom/corporate/34957217.html
 - from: nissan
@@ -270,6 +326,8 @@ relations:
   since: '1934-06-01'
   until: null
   note_zh: 1933 年 12 月設立的「自動車製造株式会社」於 1934 年 6 月改稱日產自動車。
+  note_en: "\"Jidosha Seizo Co., Ltd.\", established in December 1933, was renamed Nissan Motor in June 1934."
+  note_ja: "1933年12月に設立された「自動車製造株式会社」は、1934年6月に日産自動車に改称。"
   sources:
   - https://ja.wikipedia.org/wiki/日産自動車
 - from: prince-motor
@@ -278,6 +336,8 @@ relations:
   since: '1966-08-01'
   until: null
   note_zh: Prince 自動車工業併入日產，Skyline 與 Gloria 系列由日產繼承。
+  note_en: "Prince Motor was merged into Nissan, and the Skyline and Gloria lines were inherited by Nissan."
+  note_ja: "プリンス自動車工業は日産に合併され、スカイラインとグロリアのシリーズは日産が引き継いだ。"
   sources:
   - https://ja.wikipedia.org/wiki/日産自動車
   - https://en.wikipedia.org/wiki/Prince_Motor_Company
@@ -287,6 +347,8 @@ relations:
   since: 1989-11
   until: null
   note_zh: 日產的海外高級品牌。
+  note_en: "Nissan's overseas premium brand."
+  note_ja: "日産の海外向け高級ブランド。"
   sources:
   - https://en.wikipedia.org/wiki/Infiniti
 - from: nismo
@@ -295,6 +357,8 @@ relations:
   since: 1984-09
   until: null
   note_zh: 日產的賽車與高性能品牌；2022 年 4 月與 Autech 合併為 Nissan Motorsports & Customizing，Nismo 成為品牌／部門。
+  note_en: "Nissan's racing and high-performance brand; in April 2022 it merged with Autech to form Nissan Motorsports & Customizing, and Nismo became a brand/division."
+  note_ja: "日産のレースと高性能のブランド。2022年4月にオーテックと合併してNissan Motorsports & Customizingとなり、ニスモはブランド／部門になった。"
   sources:
   - https://en.wikipedia.org/wiki/Nismo
 - from: autech
@@ -303,6 +367,8 @@ relations:
   since: '2022-04-01'
   until: null
   note_zh: Autech 與 Nismo 合併為 Nissan Motorsports & Customizing Co., Ltd.；此邊以 nismo 代表存續品牌。
+  note_en: "Autech and Nismo merged into Nissan Motorsports & Customizing Co., Ltd.; this edge uses nismo to represent the surviving brand."
+  note_ja: "オーテックとニスモが合併してNissan Motorsports & Customizing Co., Ltd.となった。この関係では、存続するブランドとしてニスモを代表に立てている。"
   sources:
   - https://en.wikipedia.org/wiki/Nismo
 - from: datsun
@@ -311,6 +377,8 @@ relations:
   since: '1934'
   until: 1986-03
   note_zh: 日產自 1934 年接管 DAT 後以 Datsun 為出口主力品牌，1980 年代逐步改用 Nissan（終止年份各來源 1984～1986 不一）。
+  note_en: "After Nissan took over DAT in 1934, Datsun was its main export brand; in the 1980s it gradually switched to Nissan (sources give the end year as anywhere from 1984 to 1986)."
+  note_ja: "日産は1934年にDATを引き継いで以降、ダットサンを輸出の主力ブランドとした。1980年代に段階的にニッサンへ切り替えた（終了年は出典によって1984〜1986年とばらつく）。"
   sources:
   - https://en.wikipedia.org/wiki/Datsun
 - from: datsun
@@ -319,6 +387,8 @@ relations:
   since: 2013-07
   until: 2022-04
   note_zh: 復活的 Datsun（新興市場低價品牌），2020 年起印尼與俄羅斯停產，2022 年 4 月宣布終止印度生產而消失。
+  note_en: "The revived Datsun (a low-price brand for emerging markets): production in Indonesia and Russia ended in 2020, and it disappeared when the end of production in India was announced in April 2022."
+  note_ja: "復活したダットサン（新興国向けの低価格ブランド）。インドネシアとロシアでは2020年から生産が止まり、2022年4月にインドでの生産終了を発表して消滅した。"
   sources:
   - https://en.wikipedia.org/wiki/Datsun
 - from: nissan
@@ -327,6 +397,8 @@ relations:
   since: '1999-03-27'
   until: null
   note_zh: Renault–Nissan–Mitsubishi Alliance 的成員。
+  note_en: "A member of the Renault–Nissan–Mitsubishi Alliance."
+  note_ja: "ルノー・日産・三菱アライアンスの一員。"
   sources:
   - https://en.wikipedia.org/wiki/Renault%E2%80%93Nissan%E2%80%93Mitsubishi_Alliance
   - https://global.nissannews.com/en/releases/231108-03-e
@@ -337,6 +409,8 @@ relations:
   since: '1999-03-27'
   until: '2001'
   note_zh: Renault 以約 35 億美元取得日產 36.8%；2001 年升至 43.4%。
+  note_en: "Renault took 36.8% of Nissan for about 3.5 billion dollars, rising to 43.4% in 2001."
+  note_ja: "ルノーは約35億ドルで日産の36.8％を取得し、2001年に43.4％に上昇。"
   sources:
   - https://en.wikipedia.org/wiki/Renault%E2%80%93Nissan%E2%80%93Mitsubishi_Alliance
 - from: renault
@@ -346,6 +420,8 @@ relations:
   since: '2001'
   until: '2023-11-08'
   note_zh: Renault 持有日產 43.4%（持有表決權），2023 年重整前的結構。
+  note_en: "Renault held 43.4% of Nissan (with voting rights), the structure before the 2023 restructuring."
+  note_ja: "ルノーは日産の43.4％（議決権あり）を保有。2023年の再編前の構造。"
   sources:
   - https://en.wikipedia.org/wiki/Renault%E2%80%93Nissan%E2%80%93Mitsubishi_Alliance
   - https://global.nissannews.com/en/releases/231108-03-e
@@ -356,11 +432,15 @@ relations:
   since: '2023-11-08'
   until: null
   note_zh: 直接持股 15%（可行使表決權，上限 15%）。另有一部分移入法國信託（見下一筆）；2025 年 3 月協議允許雙方降至 10%，是否已實際降低未查證。
+  note_en: "A direct 15% stake (voting rights exercisable, capped at 15%). Another part was moved into a French trust (see the next entry); the March 2025 agreement allows both sides to fall to 10%, and whether that has actually happened has not been verified."
+  note_ja: "直接保有は15％（議決権を行使でき、上限は15％）。別の一部はフランスの信託に移された（次の項目を参照）。2025年3月の合意で双方が10％まで下げることが認められたが、実際に下げたかどうかは未確認。"
   sources:
   - https://global.nissannews.com/en/releases/231108-03-e
   - https://fortune.com/europe/2025/03/31/renault-nissan-loosen-alliance-japanese-carmaker-financial-trouble/
   review: true
   review_note_zh: Renault 現持股的最新比例未查到官方數字，待核。
+  review_note_en: "The latest figure for Renault's current stake has not been found in official data; to be checked."
+  review_note_ja: "ルノーの現在の持株比率の最新の数字は公式データで確認できておらず、要確認。"
 - from: nissan
   to: renault
   relation: equity_stake
@@ -368,6 +448,8 @@ relations:
   since: '2001'
   until: null
   note_zh: 日產持有 Renault 15%；2023 年 11 月起附表決權（上限 15%）。2025 年 6 月報導日產執行長稱計畫降至 10%，截至 2026 年底是否實施未查證。
+  note_en: "Nissan holds 15% of Renault, with voting rights (capped at 15%) from November 2023. A June 2025 report says Nissan's CEO plans to reduce it to 10%; whether this had been done by the end of 2026 has not been verified."
+  note_ja: "日産はルノーの15％を保有し、2023年11月から議決権付き（上限15％）。2025年6月の報道では日産のCEOが10％への引き下げを計画していると述べたが、2026年末までに実施されたかどうかは未確認。"
   sources:
   - https://en.wikipedia.org/wiki/Renault%E2%80%93Nissan%E2%80%93Mitsubishi_Alliance
   - https://global.nissannews.com/en/releases/231108-03-e
@@ -378,6 +460,8 @@ relations:
   since: '1999-03-27'
   until: null
   note_zh: 1999 年起的 Renault–Nissan Alliance；2002 年 3 月設 Renault-Nissan B.V.，2023 年 11 月起依新聯盟協議運作。
+  note_en: "The Renault–Nissan Alliance since 1999; Renault-Nissan B.V. was set up in March 2002, and from November 2023 it has run under the new alliance agreement."
+  note_ja: "1999年からのルノー・日産アライアンス。2002年3月にRenault-Nissan B.V.を設立し、2023年11月からは新たなアライアンス契約のもとで運営されている。"
   sources:
   - https://global.nissannews.com/en/releases/231108-03-e
   - https://en.wikipedia.org/wiki/Nissan
@@ -388,6 +472,8 @@ relations:
   since: '2016-10-20'
   until: '2024-11-08'
   note_zh: 日產出資約 2,370 億日圓取得三菱汽車 34%（正式 34.07%），成為最大股東並實質控股。
+  note_en: "Nissan invested about 237 billion yen for 34% of Mitsubishi Motors (formally 34.07%), becoming the largest shareholder with effective control."
+  note_ja: "日産は約2,370億円を出資して三菱自動車の34％（正式には34.07％）を取得し、筆頭株主となって実質的に支配した。"
   sources:
   - https://ja.wikipedia.org/wiki/三菱自動車工業
   - https://global.nissannews.com/en/releases/241107-03-e
@@ -398,17 +484,23 @@ relations:
   since: '2024-11-08'
   until: null
   note_zh: 三菱汽車買回 10.02% 自家股份後日產持股降至約 24%（以庫藏股計入的發行股數）；庫藏股註銷後的持股比例為 26.67%（共同通信 2026-09 報導與大股東表）。日產仍是最大股東但不再控股；2026-09 報導稱日產暫不出售。
+  note_en: "After Mitsubishi Motors bought back 10.02% of its own shares, Nissan's stake fell to about 24% (based on issued shares including treasury shares); after the treasury shares were cancelled it is 26.67% (per Kyodo News, September 2026, and the major-shareholder table). Nissan is still the largest shareholder but no longer controls it; a September 2026 report says Nissan has no plan to sell for now."
+  note_ja: "三菱自動車が自社株10.02％を買い戻したあと、日産の持株比率は約24％（自己株式を含む発行済株式数で計算）に下がった。自己株式の消却後の比率は26.67％（共同通信2026年9月の報道と大株主表）。日産は引き続き筆頭株主だが支配はしなくなった。2026年9月の報道は、日産は当面売却しないとしている。"
   sources:
   - https://global.nissannews.com/en/releases/241107-03-e
   - https://kumanichi.com/articles/2039550
   review: true
   review_note_zh: 日產持股在不同來源出現 24% 與 26.67%，可能是庫藏股分母不同，待核。
+  review_note_en: "Nissan's stake appears as both 24% and 26.67% in different sources, possibly because the denominator differs by treasury shares; to be checked."
+  review_note_ja: "日産の持株比率は出典によって24％と26.67％があり、自己株式の扱いで分母が異なる可能性がある。要確認。"
 - from: mitsubishi-motors
   to: nissan-alliance
   relation: alliance
   since: '2016-10-20'
   until: null
   note_zh: 2016 年 10 月加入 Renault–Nissan Alliance，三方為 Renault–Nissan–Mitsubishi Alliance 成員。
+  note_en: "It joined the Renault–Nissan Alliance in October 2016, and the three are members of the Renault–Nissan–Mitsubishi Alliance."
+  note_ja: "2016年10月にルノー・日産アライアンスに加わり、3社でルノー・日産・三菱アライアンスを構成。"
   sources:
   - https://en.wikipedia.org/wiki/Renault%E2%80%93Nissan%E2%80%93Mitsubishi_Alliance
   - https://global.nissannews.com/en/releases/231108-03-e
@@ -418,6 +510,8 @@ relations:
   since: '2016-10-20'
   until: null
   note_zh: 三菱為聯盟成員；歐洲市場另有 Renault 車款改名銷售（Colt／ASX，2023 年起）。
+  note_en: "Mitsubishi is an alliance member; in Europe, renamed Renault models are also sold (Colt/ASX, from 2023)."
+  note_ja: "三菱はアライアンスの一員で、欧州ではルノー車の名前を変えた車種（コルト／ASX、2023年から）も販売している。"
   sources:
   - https://en.wikipedia.org/wiki/Mitsubishi_Motors
 - from: mitsubishi-motors
@@ -426,6 +520,8 @@ relations:
   since: '2011-06-01'
   until: null
   note_zh: 輕自動車合資 NMKV（2011）、日產 Dayz／Roox 與三菱 eK 系列、Sakura／eK X EV 共同開發；三菱計畫約 2026 年起改用日產車體平台做日本車款。
+  note_en: "The kei car joint venture NMKV (2011), the Nissan Dayz/Roox and the Mitsubishi eK series, and the jointly developed Sakura/eK X EV; Mitsubishi plans to use Nissan's body platform for Japan models from about 2026."
+  note_ja: "軽自動車の合弁会社NMKV（2011年）、日産デイズ／ルークスと三菱eKシリーズ、共同開発したサクラ／eK X EV。三菱は2026年ごろから日本向け車種に日産の車体プラットフォームを使う計画。"
   sources:
   - https://global.nissannews.com/ja-JP/releases/110620-01-j
   - https://en.wikipedia.org/wiki/Mitsubishi_Motors
@@ -436,6 +532,8 @@ relations:
   since: '2011-06-01'
   until: null
   note_zh: Nissan Mitsubishi Kei Vehicle（NMKV）合資公司，日產出資 50%，負責輕自動車企劃與專案管理。
+  note_en: "Nissan Mitsubishi Kei Vehicle (NMKV) is a joint venture in which Nissan holds 50%, responsible for kei car planning and project management."
+  note_ja: "Nissan Mitsubishi Kei Vehicle（NMKV）は日産が50％を出資する合弁会社で、軽自動車の企画とプロジェクト管理を担当。"
   sources:
   - https://global.nissannews.com/ja-JP/releases/110620-01-j
 - from: mitsubishi-motors
@@ -445,6 +543,8 @@ relations:
   since: '2011-06-01'
   until: null
   note_zh: 三菱汽車出資 50%；Dayz／eK 系列等主要在水島製作所生產。
+  note_en: "Mitsubishi Motors holds 50%; the Dayz and eK series and others are mainly built at the Mizushima plant."
+  note_ja: "三菱自動車が50％を出資。デイズやeKシリーズなどは主に水島製作所で生産。"
   sources:
   - https://global.nissannews.com/ja-JP/releases/110620-01-j
   - https://en.wikipedia.org/wiki/Nissan_Sakura
@@ -454,6 +554,8 @@ relations:
   since: '2024-03-15'
   until: null
   note_zh: 2024 年 3 月起的策略夥伴關係（電動化、智能化）；2024 年 12 月至 2025 年 2 月曾洽談經營統合但破局；2026 年 8 月 31 日簽 SDV 共通 ECU／軟體共同開發協議，無資本關係。
+  note_en: "A strategic partnership since March 2024 (electrification, intelligence); they discussed business integration from December 2024 to February 2025 but talks collapsed; on August 31, 2026 they signed a joint-development agreement for a common SDV ECU/software, with no capital relationship."
+  note_ja: "2024年3月からの戦略的パートナーシップ（電動化、知能化）。2024年12月から2025年2月に経営統合を協議したが破談。2026年8月31日にSDV共通ECU／ソフトウェアの共同開発契約を締結。資本関係はない。"
   sources:
   - https://global.honda/en/newsroom/news/2024/c240801aeng.html
   - https://global.honda/en/newsroom/news/2025/c250213beng.html
@@ -464,6 +566,8 @@ relations:
   since: '2024-08-01'
   until: null
   note_zh: 2024 年 8 月 1 日三家簽署策略夥伴 MOU；2024-12 三方 MOU 於 2025-02 終止，但策略夥伴框架保留。
+  note_en: "On August 1, 2024 the three signed a strategic partnership MOU; the December 2024 three-party MOU ended in February 2025, but the strategic partnership framework remains."
+  note_ja: "2024年8月1日に3社が戦略的パートナーシップのMOUを締結。2024年12月の3社MOUは2025年2月に終了したが、戦略的パートナーシップの枠組みは維持された。"
   sources:
   - https://www.acnnewswire.com/press-release/english/92052/nissan,-honda-and-mitsubishi-motors-sign-mou-on-strategic-partnership
   - https://global.honda/en/newsroom/news/2025/c250213beng.html
@@ -473,6 +577,8 @@ relations:
   since: '1986-03-27'
   until: null
   note_zh: Honda 的北美高級品牌。
+  note_en: "Honda's North American premium brand."
+  note_ja: "ホンダの北米向け高級ブランド。"
   sources:
   - https://en.wikipedia.org/wiki/Acura
 - from: honda
@@ -482,6 +588,8 @@ relations:
   since: '2022-10-13'
   until: null
   note_zh: 與 Sony 各出資 50% 的合資公司，品牌 Afeela；2026 年 3 月宣布取消 Afeela 1 與 SUV 量產、4 月重整，所有權未變動。
+  note_en: "A joint venture in which Honda and Sony each put in 50%, with the brand Afeela; in March 2026 it announced the cancellation of the Afeela 1 and SUV production, and restructured in April; ownership is unchanged."
+  note_ja: "ソニーと各50％を出資する合弁会社で、ブランドはAfeela。2026年3月にAfeela 1とSUVの量産中止を発表し、4月に再編。所有関係は変わっていない。"
   sources:
   - https://en.wikipedia.org/wiki/Sony_Honda_Mobility
 - from: mitsubishi-motors
@@ -490,6 +598,8 @@ relations:
   since: '1970-04-22'
   until: null
   note_zh: 由三菱重工業汽車部門獨立，當時為三菱重工業全資子公司。
+  note_en: "Split off from the automobile division of Mitsubishi Heavy Industries; at the time it was a wholly owned subsidiary of Mitsubishi Heavy Industries."
+  note_ja: "三菱重工業の自動車部門から独立。当時は三菱重工業の完全子会社だった。"
   sources:
   - https://ja.wikipedia.org/wiki/三菱自動車工業
 - from: mitsubishi-corporation
@@ -499,6 +609,8 @@ relations:
   since: 2025-03
   until: null
   note_zh: 三菱商事為大股東（2025 年 3 月統計 22.23%，來源為第三方股東資料網站），為三菱グループ成員。
+  note_en: "Mitsubishi Corporation is a major shareholder (22.23% in March 2025, from a third-party shareholder-data site) and a member of the Mitsubishi Group."
+  note_ja: "三菱商事は大株主（2025年3月時点で22.23％、出典は第三者の株主データサイト）で、三菱グループの一員。"
   sources:
   - https://kumanichi.com/articles/2039550
   - https://finboard.jp/companies/JP:7211/ownership
@@ -508,6 +620,8 @@ relations:
   since: '1970-04-22'
   until: null
   note_zh: 三菱汽車是三菱集團（三菱グループ）核心成員，共用三鑽石標誌；三菱グループ 3 社與日產同為主要股東（共同通信 2026-09）。
+  note_en: "Mitsubishi Motors is a core member of the Mitsubishi Group, sharing the three-diamond logo; three Mitsubishi Group companies, like Nissan, are major shareholders (Kyodo News, September 2026)."
+  note_ja: "三菱自動車は三菱グループの中核メンバーで、スリーダイヤのマークを共用。三菱グループ3社は日産と並ぶ主要株主（共同通信、2026年9月）。"
   sources:
   - https://ja.wikipedia.org/wiki/三菱自動車工業
   - https://kumanichi.com/articles/2039550
@@ -518,6 +632,8 @@ relations:
   since: '1971'
   until: '1993'
   note_zh: 1971 年 Chrysler 取得 15%，1992 年降至 3% 以下，1993 年宣布出清。
+  note_en: "Chrysler took 15% in 1971, cut to under 3% in 1992, and announced a full exit in 1993."
+  note_ja: "クライスラーは1971年に15％を取得し、1992年に3％未満に下げ、1993年に全株の売却を発表。"
   sources:
   - https://en.wikipedia.org/wiki/Mitsubishi_Motors
 - from: mitsubishi-fuso
@@ -526,6 +642,8 @@ relations:
   since: '2003'
   until: null
   note_zh: 卡車巴士事業於 2003 年自三菱汽車分家為 Mitsubishi Fuso Truck and Bus Corporation，現已與三菱汽車無資本關係。
+  note_en: "The truck and bus business was split off from Mitsubishi Motors in 2003 as Mitsubishi Fuso Truck and Bus Corporation, and it now has no capital relationship with Mitsubishi Motors."
+  note_ja: "トラック・バス事業は2003年に三菱自動車から分離して三菱ふそうトラック・バスとなり、現在は三菱自動車との資本関係はない。"
   sources:
   - https://ja.wikipedia.org/wiki/三菱ふそうトラック・バス
 - from: archion
@@ -535,6 +653,8 @@ relations:
   since: '2026-04-01'
   until: null
   note_zh: ARCHION Corporation 為控股公司，100% 持有 Mitsubishi Fuso 與 Hino（Hino 由他人負責）；Daimler Truck 與 Toyota 各預定保留約 25%。官方稿未提及三菱汽車持股。
+  note_en: "ARCHION Corporation is a holding company holding 100% of both Mitsubishi Fuso and Hino (Hino is handled by another entry); Daimler Truck and Toyota each plan to keep about 25%. The official release does not mention Mitsubishi Motors holding any shares."
+  note_ja: "ARCHION株式会社は持株会社で、三菱ふそうと日野の両方を100％保有（日野は別の項目で扱う）。ダイムラー・トラックとトヨタは各約25％を保持する予定。公式の発表には三菱自動車の持株への言及はない。"
   sources:
   - https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-completes-integration-of-its-subsidiary-mitsubishi-fuso-into-new-archion-corporation-53420564
 - from: archion
@@ -552,6 +672,8 @@ relations:
   since: '2026-04-01'
   until: null
   note_zh: 預定保留約 25%（報導稱後續二次發行後降至 25%，日期待確認）。
+  note_en: "It plans to keep about 25% (reports say it falls to 25% after a later secondary offering; the date is to be confirmed)."
+  note_ja: "約25％を保持する予定（報道では、その後の二次売り出しを経て25％に下がるとされる。日付は要確認）。"
   sources:
   - https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-completes-integration-of-its-subsidiary-mitsubishi-fuso-into-new-archion-corporation-53420564
 - from: ford
@@ -561,6 +683,8 @@ relations:
   since: 1979-11
   until: 2015-09
   note_zh: Ford 1979 年入股 24.5%（此前約 7%），1996 年 5 月升至 33.4% 取得經營主導權；2008 年 11 月降到約 13.4%，2010 年 11 月剩約 3%，2015 年 9 月全數出清。pct 取最高值。
+  note_en: "Ford took 24.5% in 1979 (from about 7% before), rose to 33.4% in May 1996 and gained management control; fell to about 13.4% in November 2008, to about 3% in November 2010, and sold out entirely in September 2015. pct takes the highest value."
+  note_ja: "フォードは1979年に24.5％を取得（それ以前は約7％）、1996年5月に33.4％に上げて経営の主導権を握った。2008年11月に約13.4％、2010年11月に約3％に下がり、2015年9月に全株を売却。pctは最高値を採用。"
   sources:
   - https://ja.wikipedia.org/wiki/マツダ
   - https://www.mazda.com/en/about/history/highlights/
@@ -571,6 +695,8 @@ relations:
   since: 2015-05
   until: null
   note_zh: 2015 年 5 月簽署長期合作協議，2017 年升級為資本業務提攜；合作包括美國阿拉巴馬州合資工廠（Mazda Toyota Manufacturing，2021 年投產）、電動化與連網技術。
+  note_en: "A long-term cooperation agreement was signed in May 2015 and upgraded to a capital and business tie-up in 2017; the cooperation includes the joint-venture plant in Alabama, USA (Mazda Toyota Manufacturing, in production since 2021) and electrification and connected technology."
+  note_ja: "2015年5月に長期的な協業契約を締結し、2017年に資本・業務提携に格上げ。協業には米国アラバマ州の合弁工場（Mazda Toyota Manufacturing、2021年に稼働）と電動化、コネクテッド技術が含まれる。"
   sources:
   - https://en.wikipedia.org/wiki/Mazda
   - https://global.toyota/en/detail/18012215
@@ -580,6 +706,8 @@ relations:
   since: 1989-10
   until: null
   note_zh: Suzuki 長年以 OEM 供應輕自動車給 Mazda：Carol（以 Alto 為基礎，自 1989 年 Autozam Carol 起）、Flair Crossover（Hustler）、Scrum（Every／Carry）。
+  note_en: "Suzuki has long supplied kei cars to Mazda as OEM: the Carol (based on the Alto, since the 1989 Autozam Carol), the Flair Crossover (Hustler) and the Scrum (Every/Carry)."
+  note_ja: "スズキは長年、軽自動車をマツダにOEM供給してきた。キャロル（アルトがベース、1989年のオートザム・キャロルから）、フレア クロスオーバー（ハスラー）、スクラム（エブリイ／キャリイ）。"
   sources:
   - https://en.wikipedia.org/wiki/Mazda_Carol
   - https://en.wikipedia.org/wiki/Suzuki_Hustler
@@ -590,6 +718,8 @@ relations:
   since: '2016-07-11'
   until: null
   note_zh: 皮卡合作：Isuzu 在泰國生產，Mazda 以 BT-50 名義販售（第三代 2020 年 6 月）。另有 Elf／Titan 小型貨車的 OEM 關係（Isuzu 官方沿革記 2003 年 Mazda 同意 OEM 供應 Elf；細節待確認）。
+  note_en: "Pickup cooperation: Isuzu builds it in Thailand and Mazda sells it as the BT-50 (third generation in June 2020). There is also an OEM relationship on the Elf/Titan light trucks (Isuzu's official history says Mazda agreed to OEM supply of the Elf in 2003; details to be confirmed)."
+  note_ja: "ピックアップでの協業。いすゞがタイで生産し、マツダがBT-50として販売（3代目は2020年6月）。エルフ／タイタン小型トラックのOEM関係もある（いすゞの公式沿革は2003年にマツダがエルフのOEM供給に同意したと記載。詳細は要確認）。"
   sources:
   - https://en.wikipedia.org/wiki/Isuzu_D-Max
   - https://www.isuzu-global.com/ja/company/history.html
@@ -599,6 +729,8 @@ relations:
   since: 1953-07
   until: null
   note_zh: Subaru 源自中島飛行機（1917 年創業），戰後財閥解體，部分拆分單位於 1953 年合組為富士重工業。
+  note_en: "Subaru comes from Nakajima Aircraft (founded in 1917); after the postwar zaibatsu dissolution, some of the split-off units regrouped as Fuji Heavy Industries in 1953."
+  note_ja: "スバルは中島飛行機（1917年創業）に由来し、戦後の財閥解体で分割された単位の一部が1953年に再編されて富士重工業となった。"
   sources:
   - https://www.subaru.co.jp/outline/
   - https://en.wikipedia.org/wiki/Subaru_Corporation
@@ -609,6 +741,8 @@ relations:
   since: '2005-10-05'
   until: '2019-09-27'
   note_zh: 2005 年 10 月向 GM 買下約 8.7%（雙方約定 10% 以下），之後逐步增持至約 16.83%（2019 年 9 月）。下一筆邊記錄 2019 年起的 20% 以上持股。
+  note_en: "Bought about 8.7% from GM in October 2005 (the two agreed to stay under 10%), then gradually raised it to about 16.83% (September 2019). The next entry records the stake of over 20% from 2019."
+  note_ja: "2005年10月にGMから約8.7％を取得（双方で10％未満に保つことで合意）し、その後、約16.83％（2019年9月）まで段階的に増やした。次の項目は2019年以降の20％超の持株を記録。"
   sources:
   - https://www.subaru.co.jp/en/news/archives/press/2005/05_10_05_6e.html
   - https://japantimes.co.jp/news/2005/10/06/national/toyota-to-buy-fuji-shares-in-gm-selloff
@@ -620,6 +754,8 @@ relations:
   since: '2019-09-27'
   until: null
   note_zh: 2019-09-27 宣布提高至 20% 以上，2020-02-06 完成並使 Subaru 成為持分法適用關聯公司；日文維基百科記 2026-03-31 持股 21.46%，英文維基百科記 20.42%（2024-09-30）。
+  note_en: "On September 27, 2019 it announced a rise to over 20%, completed on February 6, 2020, making Subaru an equity-method affiliate; Japanese Wikipedia gives 21.46% on March 31, 2026 and English Wikipedia 20.42% (September 30, 2024)."
+  note_ja: "2019年9月27日に20％超への引き上げを発表し、2020年2月6日に完了してスバルは持分法適用関連会社となった。日本語版Wikipediaは2026年3月31日時点で21.46％、英語版Wikipediaは20.42％（2024年9月30日）と記載。"
   sources:
   - https://www.subaru.co.jp/press/news-en/2019_09_27_7760/
   - https://www.subaru.co.jp/press/file/uploads/en2020_0206_1.pdf
@@ -627,6 +763,8 @@ relations:
   - https://en.wikipedia.org/wiki/Subaru_Corporation
   review: true
   review_note_zh: 2019-09 宣布增持至 20%，各來源日期不同（2019-09-27／2020-02-06）；2008 年前後曾升至約 16.8%，數字待核。
+  review_note_en: "Announced in September 2019 as an increase to 20%; the dates differ by source (September 27, 2019 / February 6, 2020); the stake once rose to about 16.8% around 2008, and the figures are to be checked."
+  review_note_ja: "2019年9月に20％への引き上げを発表。日付は出典により異なる（2019年9月27日／2020年2月6日）。2008年前後に約16.8％に上がったことがあり、数字は要確認。"
 - from: gm
   to: subaru
   relation: equity_stake
@@ -634,6 +772,8 @@ relations:
   since: '1999-12-10'
   until: '2005-10-05'
   note_zh: GM 於 1999 年 12 月宣布入股（約 14 億美元），2000 年 4 月完成；2005 年 10 月出清，其中 8.7% 轉 Toyota。
+  note_en: "GM announced its investment in December 1999 (about 1.4 billion dollars), completed in April 2000; it sold out in October 2005, with 8.7% going to Toyota."
+  note_ja: "GMは1999年12月に出資を発表（約14億ドル）し、2000年4月に完了。2005年10月に全株を売却し、そのうち8.7％がトヨタに移った。"
   sources:
   - https://subaru.co.jp/en/news/archives/press/1210news/12_10gm_news.htm
   - https://money.cnn.com/1999/12/10/deals/gm_fuji/
@@ -645,6 +785,8 @@ relations:
   since: '1968'
   until: 2000-04
   note_zh: 日文維基百科記 1968 年起與 Nissan 提攜（含委託生產）；GM 入股前 Nissan 為最大股東（約 4.1%）。起訖年份只有單一來源，起點為推定。
+  note_en: "Japanese Wikipedia says the tie-up with Nissan began in 1968 (including contract manufacturing); before GM's investment Nissan was the largest shareholder (about 4.1%). The start and end years rest on a single source, and the start is inferred."
+  note_ja: "日本語版Wikipediaは1968年から日産と提携（委託生産を含む）と記載。GMが出資する前は日産が筆頭株主（約4.1％）だった。開始・終了年は単一の出典のみで、開始は推定。"
   sources:
   - https://ja.wikipedia.org/wiki/SUBARU_(企業)
   - https://money.cnn.com/1999/12/10/deals/gm_fuji/
@@ -654,6 +796,8 @@ relations:
   since: 1987-03
   until: 2003-01
   note_zh: 合資 Subaru-Isuzu Automotive（SIA，印第安那州），1989 年 9 月量產；2003 年 1 月 Subaru 以 1 美元買下 Isuzu 持股並改名 Subaru of Indiana Automotive。
+  note_en: "The joint venture Subaru-Isuzu Automotive (SIA, in Indiana) began mass production in September 1989; in January 2003 Subaru bought Isuzu's stake for one dollar and renamed it Subaru of Indiana Automotive."
+  note_ja: "合弁会社のSubaru-Isuzu Automotive（SIA、インディアナ州）は1989年9月に量産を開始。2003年1月にスバルがいすゞの持株を1ドルで買い取り、Subaru of Indiana Automotiveに改称。"
   sources:
   - https://en.wikipedia.org/wiki/Subaru_of_Indiana_Automotive
 - from: subaru
@@ -662,6 +806,8 @@ relations:
   since: 2012-04
   until: null
   note_zh: Subaru 結束自家輕自動車生產後，Sambar 改為 Daihatsu Hijet 的 OEM 版本。
+  note_en: "After Subaru ended in-house kei car production, the Sambar became an OEM version of the Daihatsu Hijet."
+  note_ja: "スバルが自社での軽自動車の生産を終えたあと、サンバーはダイハツ・ハイゼットのOEM版になった。"
   sources:
   - https://en.wikipedia.org/wiki/Subaru_Sambar
 - from: subaru
@@ -670,6 +816,8 @@ relations:
   since: 2005-10
   until: null
   note_zh: 共同開發 86／BRZ（2012 年）與 bZ4X／Solterra（2022 年）；BRZ 與 GR86 皆在 Subaru 群馬縣太田工廠生產。
+  note_en: "Joint development of the 86/BRZ (2012) and the bZ4X/Solterra (2022); both the BRZ and the GR86 are built at Subaru's Ota plant in Gunma."
+  note_ja: "86／BRZ（2012年）とbZ4X／ソルテラ（2022年）を共同開発。BRZもGR86もスバルの群馬県太田工場で生産。"
   sources:
   - https://en.wikipedia.org/wiki/Subaru_BRZ
   - https://en.wikipedia.org/wiki/Subaru_Solterra
@@ -679,6 +827,8 @@ relations:
   since: '2016-10-12'
   until: null
   note_zh: 2016-10 宣布檢討，2017-02 簽備忘錄，2018-03 同意在印度與歐洲互相 OEM 供應，2019-08 資本提攜；Suzuki 保持獨立經營。
+  note_en: "A study was announced in October 2016, a memorandum signed in February 2017, an agreement on mutual OEM supply in India and Europe in March 2018, and the capital tie-up in August 2019; Suzuki keeps independent management."
+  note_ja: "2016年10月に検討を発表、2017年2月に覚書を締結、2018年3月にインドと欧州での相互のOEM供給に合意、2019年8月に資本提携。スズキは独立経営を維持。"
   sources:
   - https://global.toyota/en/detail/13868901
   - https://global.toyota/en/detail/14960790
@@ -690,6 +840,8 @@ relations:
   since: 1981-08
   until: 2008-03
   note_zh: 1981 年 GM 結盟入股約 5%，逐步升至約 20%（2000 年）；2006 年減持至約 3%，2008 年 3 月全數退出。pct 取最高值；中間階段只見單一來源（英文維基百科的混合敘述）。
+  note_en: "GM allied with Suzuki and took about 5% in 1981, raising it step by step to about 20% (2000); it cut to about 3% in 2006 and exited completely in March 2008. pct takes the highest value; the intermediate stages rest on a single source (a mixed account in English Wikipedia)."
+  note_ja: "GMは1981年にスズキと提携して約5％を取得し、段階的に約20％（2000年）まで引き上げた。2006年に約3％に減らし、2008年3月に完全に撤退。pctは最高値を採用。中間の段階は単一の出典（英語版Wikipediaの混在した記述）による。"
   sources:
   - https://ja.wikipedia.org/wiki/スズキ_(企業)
   - https://en.wikipedia.org/wiki/Suzuki
@@ -701,6 +853,8 @@ relations:
   since: 2010-01
   until: 2015-09
   note_zh: 2009 年 12 月結盟，2010 年 VW 取得 19.9%；2011 年 9 月 Suzuki 終止合作，2015 年 8 月仲裁判 VW 須出售，同年 9 月 Suzuki 以約 4,603 億日圓買回。
+  note_en: "The alliance began in December 2009, and VW took 19.9% in 2010; Suzuki ended the cooperation in September 2011, an arbitration in August 2015 ruled that VW must sell, and that September Suzuki bought the shares back for about 460.3 billion yen."
+  note_ja: "2009年12月に提携し、2010年にVWが19.9％を取得。2011年9月にスズキが提携を解消し、2015年8月の仲裁でVWに売却が命じられ、同年9月にスズキが約4,603億円で買い戻した。"
   sources:
   - https://ja.wikipedia.org/wiki/スズキ_(企業)
   - https://en.wikipedia.org/wiki/Suzuki
@@ -712,6 +866,8 @@ relations:
   since: 2002-05
   until: null
   note_zh: 1982-10 與印度政府合資（Maruti Udyog，初期約 26%），2002-05 取得過半，2007-07 更名 Maruti Suzuki；持股約 58.19%（報導值，58.19% 至 58.28% 間）。2025-12-01 Maruti 合併 Suzuki Motor Gujarat。
+  note_en: "A joint venture with the Indian government in October 1982 (Maruti Udyog, initially about 26%); it took a majority in May 2002 and was renamed Maruti Suzuki in July 2007; it holds about 58.19% (reported value, between 58.19% and 58.28%). On December 1, 2025 Maruti merged with Suzuki Motor Gujarat."
+  note_ja: "1982年10月にインド政府と合弁（マルチ・ウドヨグ、当初約26％）。2002年5月に過半数を取得し、2007年7月にマルチ・スズキに改称。持株比率は約58.19％（報道値で、58.19〜58.28％の間）。2025年12月1日にマルチはスズキ・モーター・グジャラートを合併。"
   sources:
   - https://www.suzuki.co.jp/release/d/2020/0315/index.html
   - https://www.business-standard.com/topic/suzuki-motors
@@ -722,6 +878,8 @@ relations:
   since: '2013'
   until: null
   note_zh: Every 的 OEM：Nissan NV100 Clipper（2013 年起）；2024 年改名 Clipper Van／Rio。起點年份依英文維基百科推定。
+  note_en: "OEM of the Every: the Nissan NV100 Clipper (from 2013), renamed Clipper Van/Rio in 2024. The start year is inferred from English Wikipedia."
+  note_ja: "エブリイのOEM。日産NV100クリッパー（2013年から）で、2024年にクリッパー バン／リオに改名。開始年は英語版Wikipediaから推定。"
   sources:
   - https://en.wikipedia.org/wiki/Suzuki_Every
 - from: suzuki
@@ -730,6 +888,8 @@ relations:
   since: 2005-08
   until: null
   note_zh: Every 的 OEM：Mitsubishi Minicab／Town Box（第 5、6 代 Every）。
+  note_en: "OEM of the Every: the Mitsubishi Minicab/Town Box (fifth- and sixth-generation Every)."
+  note_ja: "エブリイのOEM。三菱ミニキャブ／タウンボックス（5代目・6代目エブリイ）。"
   sources:
   - https://en.wikipedia.org/wiki/Suzuki_Every
 - from: gm
@@ -739,6 +899,8 @@ relations:
   since: 1971-09
   until: 2006-04
   note_zh: 1971 年資本合作協議，1972 年約 34%；1999 年升至 49%；2002 年重整後約 12%；2006 年 4 月賣出剩餘約 7.9%（買家為三菱商事、伊藤忠、瑞穗企業銀行）。pct 取最高值。
+  note_en: "A capital cooperation agreement in 1971, about 34% in 1972; 49% in 1999; about 12% after the 2002 restructuring; the remaining about 7.9% was sold in April 2006 (to Mitsubishi Corporation, Itochu and Mizuho Corporate Bank). pct takes the highest value."
+  note_ja: "1971年に資本提携の契約、1972年に約34％。1999年に49％、2002年の再編後に約12％。2006年4月に残りの約7.9％を売却（買い手は三菱商事、伊藤忠、みずほコーポレート銀行）。pctは最高値を採用。"
   sources:
   - https://www.isuzu-global.com/ja/company/history.html
   - https://en.wikipedia.org/wiki/Isuzu
@@ -750,6 +912,8 @@ relations:
   since: 2006-11
   until: 2018-08
   note_zh: 2006 年合作開發小型柴油引擎並入股約 5.9%，2018 年 8 月資本關係解除。
+  note_en: "Cooperated on small diesel engines in 2006 and took about 5.9%; the capital relationship was dissolved in August 2018."
+  note_ja: "2006年に小型ディーゼルエンジンで協業して約5.9％を取得し、2018年8月に資本関係を解消。"
   sources:
   - https://en.wikipedia.org/wiki/Isuzu
   - https://www.isuzu-global.com/ja/company/history.html
@@ -759,6 +923,8 @@ relations:
   since: '2021-03-24'
   until: null
   note_zh: Isuzu 在市場購入與 Toyota 取得的 Isuzu 股份等值（約 428 億日圓）的 Toyota 股份；持股比例未公布於來源。
+  note_en: "Isuzu bought Toyota shares on the market equal in value to the Isuzu shares Toyota acquired (about 42.8 billion yen); the stake ratio is not given in the sources."
+  note_ja: "いすゞは、トヨタが取得したいすゞ株と同額（約428億円）のトヨタ株を市場で購入した。持株比率は出典に記載がない。"
   sources:
   - https://global.toyota/en/newsroom/corporate/34957217.html
 - from: isuzu
@@ -767,6 +933,8 @@ relations:
   since: '2021-03-24'
   until: null
   note_zh: 與 Toyota、Hino 成立 CJPT（Toyota 80%、Isuzu 10%、Hino 10%），推進商用車 CASE；2025 年 9 月另宣布共同開發燃料電池路線巴士。Hino 於 2026 年 4 月併入 ARCHION，CJPT 股權結構據報導調整（待確認）。
+  note_en: "It founded CJPT with Toyota and Hino (Toyota 80%, Isuzu 10%, Hino 10%) to advance CASE for commercial vehicles; in September 2025 it also announced joint development of a fuel-cell route bus. Hino joined ARCHION in April 2026, and CJPT's ownership structure is reportedly being adjusted (to be confirmed)."
+  note_ja: "トヨタ、日野とCJPT（トヨタ80％、いすゞ10％、日野10％）を設立し、商用車のCASEを推進。2025年9月には燃料電池路線バスの共同開発も発表。日野は2026年4月にARCHIONに統合され、CJPTの出資構成は調整されると報じられている（要確認）。"
   sources:
   - https://global.toyota/en/newsroom/corporate/34957217.html
   - https://www.isuzu-global.com/ja/company/history.html
@@ -778,6 +946,8 @@ relations:
   since: '2021-04-01'
   until: null
   note_zh: 向 Volvo 集團收購（企業價值 2,430 億日圓）；2026-05-13 宣布檢討吸收合併，品牌保留，目標 2027 年度內。
+  note_en: "Acquired from the Volvo Group (enterprise value of 243 billion yen); on May 13, 2026 it announced a study of an absorption merger, with the brand retained and a target within fiscal 2027."
+  note_ja: "ボルボ・グループから買収（企業価値2,430億円）。2026年5月13日に吸収合併の検討を発表し、ブランドは維持、目標は2027年度内。"
   sources:
   - https://www.volvogroup.com/en/news-and-media/news/2021/apr/news-3935150.html
   - https://www.cnnindonesia.com/otomotif/20260520140631-649-1360392/isuzu-kaji-merger-dengan-ud-trucks
@@ -787,6 +957,8 @@ relations:
   since: '2021-04-01'
   until: null
   note_zh: UD Trucks 交易同時成立 Isuzu 與 Volvo 集團的長期策略聯盟（卡車技術共同開發），報導稱至少 20 年。
+  note_en: "The UD Trucks deal created a long-term strategic alliance between Isuzu and the Volvo Group (joint development of truck technology), reported to last at least 20 years."
+  note_ja: "UDトラックスの取引と同時に、いすゞとボルボ・グループの長期的な戦略提携（トラック技術の共同開発）が成立。報道では少なくとも20年とされる。"
   sources:
   - https://www.volvogroup.com/en/news-and-media/news/2021/apr/news-3935150.html
   - https://www.fleetowner.com/operations/press-release/21159883/volvo-isuzu-complete-transaction-for-ud-trucks
@@ -796,5 +968,7 @@ relations:
   since: '1942'
   until: null
   note_zh: Hino 於 1942 年自東京自動車工業（Isuzu 前身）分出，為英文維基百科單一來源。
+  note_en: "Hino was split off in 1942 from Tokyo Automobile Industries (Isuzu's predecessor); a single source, English Wikipedia."
+  note_ja: "日野は1942年に東京自動車工業（いすゞの前身）から分離。英語版Wikipediaのみの単一の出典。"
   sources:
   - https://en.wikipedia.org/wiki/Isuzu

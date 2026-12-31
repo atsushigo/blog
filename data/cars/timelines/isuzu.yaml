@@ -2,7 +2,11 @@ events:
 - date: '1916'
   type: founding
   title_zh: 東京石川島造船所與東京瓦斯電氣工業計畫製造汽車（創業）
+  title_en: "Tokyo Ishikawajima Shipbuilding and Tokyo Gas and Electric Industry plan to build cars (founding)"
+  title_ja: "東京石川島造船所と東京瓦斯電気工業が自動車の製造を計画（創業）"
   detail_zh: Isuzu 官方 IR 以 1916 年為「創業」，其時尚屬企劃階段；法人成立要到 1937 年。
+  detail_en: "Isuzu's official IR treats 1916 as its \"founding\", when it was still at the planning stage; the legal entity was not formed until 1937."
+  detail_ja: "いすゞの公式IRは1916年を「創業」としているが、当時はまだ計画段階で、法人の設立は1937年。"
   sources:
   - https://www.isuzu.co.jp/investor/fact/history_1.html
   - https://en.wikipedia.org/wiki/Isuzu
@@ -10,7 +14,11 @@ events:
 - date: 1937-04
   type: merger
   title_zh: 東京自動車工業（Tokyo Automobile Industries）成立
+  title_en: "Tokyo Automobile Industries founded"
+  title_ja: "東京自動車工業を設立"
   detail_zh: 石川島系汽車部門與東京瓦斯電氣工業合併而成（資本額 100 萬日圓），日文維基百科記 4 月 9 日為現行創立紀念日；1941 年曾改名ヂーゼル自動車工業。
+  detail_en: "Formed by the merger of the Ishikawajima-group automobile division and Tokyo Gas and Electric Industry (capital of 1 million yen); Japanese Wikipedia gives April 9 as the current founding anniversary; it was renamed Diesel Jidosha Kogyo in 1941."
+  detail_ja: "石川島系の自動車部門と東京瓦斯電気工業が合併して発足（資本金100万円）。日本語版Wikipediaは4月9日を現在の創立記念日とする。1941年にヂーゼル自動車工業に改称。"
   sources:
   - https://www.isuzu.co.jp/investor/fact/history_1.html
   - https://ja.wikipedia.org/wiki/いすゞ自動車
@@ -18,14 +26,22 @@ events:
 - date: '1942'
   type: split
   title_zh: Hino 自東京自動車工業分出
+  title_en: "Hino is split off from Tokyo Automobile Industries"
+  title_ja: "日野が東京自動車工業から分離"
   detail_zh: 日野（Hino）在戰時體制下獨立成公司，日後成為 Isuzu 在日本商用車市場的競爭對手。
+  detail_en: "Hino became a separate company under the wartime system and later became Isuzu's rival in Japan's commercial vehicle market."
+  detail_ja: "日野は戦時体制下で独立した会社となり、のちにいすゞの日本の商用車市場での競合相手になった。"
   sources:
   - https://en.wikipedia.org/wiki/Isuzu
   confidence: medium
 - date: 1949-07
   type: milestone
   title_zh: 改名いすゞ自動車株式会社（Isuzu Motors）
+  title_en: "Renamed Isuzu Motors"
+  title_ja: "いすゞ自動車株式会社に改称"
   detail_zh: 「いすゞ」取自五十鈴川；1949 年 5 月已在證券交易所上市。
+  detail_en: "\"Isuzu\" comes from the Isuzu River; it had listed on the stock exchange by May 1949."
+  detail_ja: "「いすゞ」は五十鈴川にちなむ。1949年5月にはすでに証券取引所に上場。"
   sources:
   - https://www.isuzu.co.jp/investor/fact/history_1.html
   - https://ja.wikipedia.org/wiki/いすゞ自動車
@@ -33,7 +49,11 @@ events:
 - date: '1953'
   type: alliance
   title_zh: 與英國 Rootes Group 簽約，授權生產 Hillman Minx
+  title_en: "Signs a contract with Britain's Rootes Group to build the Hillman Minx under license"
+  title_ja: "英国ルーツ・グループと契約し、ヒルマン・ミンクスをライセンス生産"
   detail_zh: 透過技術合作學會乘用車製造，至 1962 年止。
+  detail_en: "It learned passenger-car manufacturing through technical cooperation, which lasted until 1962."
+  detail_ja: "技術提携を通じて乗用車の製造を学び、1962年まで続いた。"
   sources:
   - https://en.wikipedia.org/wiki/Isuzu
   - https://ja.wikipedia.org/wiki/いすゞ自動車
@@ -41,7 +61,11 @@ events:
 - date: 1959-08
   type: model_launch
   title_zh: 小型貨車 Elf 上市
+  title_en: "Elf small truck launched"
+  title_ja: "小型トラックのエルフ発売"
   detail_zh: Elf 成為 Isuzu 商用車的主力，在日本 2 至 3 噸級平頭（cab-over）卡車市場連續多年居銷量第一。
+  detail_en: "The Elf became the mainstay of Isuzu's commercial vehicles and was No. 1 in sales for many years in Japan's 2–3 ton cab-over truck market."
+  detail_ja: "エルフはいすゞの商用車の主力となり、日本の2〜3トン級キャブオーバートラック市場で長年販売1位。"
   models:
   - isuzu-elf
   sources:
@@ -51,7 +75,11 @@ events:
 - date: '1961'
   type: model_launch
   title_zh: 首款自家乘用車 Bellel 發表
+  title_en: "First in-house passenger car, the Bellel, unveiled"
+  title_ja: "初の自社開発乗用車ベレルを発表"
   detail_zh: 後續 1963 年推出 Bellett，1964 年推出 Bellett 1600GT。
+  detail_en: "The Bellett followed in 1963, and the Bellett 1600GT in 1964."
+  detail_ja: "1963年にベレット、1964年にベレット1600GTが続いた。"
   sources:
   - https://www.isuzu-global.com/ja/company/history.html
   - https://en.wikipedia.org/wiki/Isuzu
@@ -59,7 +87,11 @@ events:
 - date: 1968-12
   type: model_launch
   title_zh: 117 Coupé 上市（Giugiaro 設計）
+  title_en: "117 Coupé launched (designed by Giugiaro)"
+  title_ja: "117クーペ発売（ジウジアーロのデザイン）"
   detail_zh: 1966 年日內瓦車展以原型亮相，1968 年底開始少量手工生產，1981 年由 Piazza 接班。
+  detail_en: "Shown as a prototype at the 1966 Geneva Motor Show, small-scale handbuilt production began at the end of 1968, and the Piazza succeeded it in 1981."
+  detail_ja: "1966年のジュネーブモーターショーでプロトタイプを公開し、1968年末から少量の手作り生産を開始。1981年にピアッツァが後継。"
   models:
   - isuzu-117-coupe
   sources:
@@ -69,7 +101,11 @@ events:
 - date: '1970'
   type: model_launch
   title_zh: 4 噸級貨車 Forward 發表
+  title_en: "4-ton truck Forward unveiled"
+  title_ja: "4トン級トラックのフォワードを発表"
   detail_zh: Forward 系列至今為 Isuzu 中型卡車的主力；2023 年全面改款。
+  detail_en: "The Forward series is still Isuzu's medium-duty mainstay; it was fully redesigned in 2023."
+  detail_ja: "フォワードシリーズは今もいすゞの中型トラックの主力で、2023年に全面刷新。"
   models:
   - isuzu-forward
   sources:
@@ -79,7 +115,11 @@ events:
 - date: 1971-09
   type: investment
   title_zh: 與 GM 簽署資本合作基本協議
+  title_en: "Signs a basic capital cooperation agreement with GM"
+  title_ja: "GMと資本提携の基本契約を締結"
   detail_zh: GM 於 1972 年取得約 34% 股份；後續共同開發 Gemini（1974 年）。1999 年 GM 持股升至 49%，2002 年重整後降為 12%。
+  detail_en: "GM took about 34% in 1972, and they later co-developed the Gemini (1974). In 1999 GM's share rose to 49% and fell to 12% after the 2002 restructuring."
+  detail_ja: "GMは1972年に約34％の株式を取得し、その後ジェミニ（1974年）を共同開発。1999年にGMの持株比率は49％に上がり、2002年の再編後に12％に下がった。"
   sources:
   - https://www.isuzu-global.com/ja/company/history.html
   - https://en.wikipedia.org/wiki/Isuzu
@@ -87,7 +127,11 @@ events:
 - date: 1994-11
   type: model_launch
   title_zh: 大型貨車 Giga 系列上市
+  title_en: "Giga heavy truck series launched"
+  title_ja: "大型トラックのギガシリーズ発売"
   detail_zh: 取代 810 系列；2015 年全面改款，2023 年推出與 UD Trucks 共同開發的 Giga 牽引車。
+  detail_en: "It replaced the 810 series; fully redesigned in 2015, and in 2023 a Giga tractor developed jointly with UD Trucks arrived."
+  detail_ja: "810系に代わって登場。2015年に全面刷新し、2023年にUDトラックスと共同開発したギガのトラクタを発売。"
   models:
   - isuzu-giga
   sources:
@@ -97,7 +141,11 @@ events:
 - date: 2002-09
   type: exit
   title_zh: 日本國內結束乘用車自家生產
+  title_en: "Ends in-house passenger-car production in Japan"
+  title_ja: "日本国内での乗用車の自社生産を終了"
   detail_zh: 1993 年已停止小型乘用車自行開發，2002 年 9 月 30 日退出國內乘用車生產；2009 年 1 月退出美國乘用車市場。
+  detail_en: "It had stopped developing small passenger cars itself by 1993, left domestic passenger-car production on September 30, 2002, and left the US passenger-car market in January 2009."
+  detail_ja: "1993年までに小型乗用車の自社開発を終了し、2002年9月30日に国内乗用車の生産から撤退。2009年1月に米国の乗用車市場から撤退。"
   sources:
   - https://ja.wikipedia.org/wiki/いすゞ自動車
   - https://en.wikipedia.org/wiki/Isuzu
@@ -105,7 +153,11 @@ events:
 - date: 2006-04
   type: exit
   title_zh: GM 出售 Isuzu 持股（約 7.9%）
+  title_en: "GM sells its Isuzu stake (about 7.9%)"
+  title_ja: "GMがいすゞの持株（約7.9％）を売却"
   detail_zh: GM 將股份賣給三菱商事、伊藤忠商事與瑞穗企業銀行，約 3 億美元；商用車與柴油引擎合資仍維持。
+  detail_en: "GM sold the shares to Mitsubishi Corporation, Itochu and Mizuho Corporate Bank for about 300 million dollars; the commercial-vehicle and diesel-engine joint ventures continued."
+  detail_ja: "GMは株式を三菱商事、伊藤忠商事、みずほコーポレート銀行に約3億ドルで売却。商用車とディーゼルエンジンの合弁は継続。"
   sources:
   - https://www.just-auto.com/news/us-japan-gm-sells-isuzu-stake-but-partnerships-continue/
   - https://www.ttnews.com/articles/gm-sells-its-300-million-stake-isuzu-japanese-firms
@@ -114,7 +166,11 @@ events:
 - date: 2006-11
   type: investment
   title_zh: Toyota 取得約 5.9% 股份，雙方合作小型柴油引擎
+  title_en: "Toyota takes about 5.9%, and the two cooperate on small diesel engines"
+  title_ja: "トヨタが約5.9％を取得し、小型ディーゼルエンジンで協業"
   detail_zh: 2006 年簽訂小型柴油引擎開發的基本協議，Toyota 入股；2018 年 8 月合作解除。
+  detail_en: "A basic agreement on small diesel engine development was signed in 2006 and Toyota took a stake; the cooperation ended in August 2018."
+  detail_ja: "2006年に小型ディーゼルエンジン開発の基本契約を結び、トヨタが出資。2018年8月に提携を解消。"
   sources:
   - https://en.wikipedia.org/wiki/Isuzu
   - https://ja.wikipedia.org/wiki/いすゞ自動車
@@ -123,7 +179,11 @@ events:
 - date: '2016-07-11'
   type: alliance
   title_zh: 與 Mazda 簽訂皮卡合作協議
+  title_en: "Signs a pickup cooperation agreement with Mazda"
+  title_ja: "マツダとピックアップの協業契約を締結"
   detail_zh: Isuzu 負責在泰國生產，Mazda 以第三代 BT-50（2020 年 6 月上市）為名販售，車身基礎來自第三代 D-Max。
+  detail_en: "Isuzu builds it in Thailand and Mazda sells it as the third-generation BT-50 (on sale in June 2020), whose body is based on the third-generation D-Max."
+  detail_ja: "いすゞがタイで生産し、マツダが3代目BT-50（2020年6月発売）として販売。車体は3代目D-MAXがベース。"
   models:
   - isuzu-d-max
   sources:
@@ -132,7 +192,11 @@ events:
 - date: 2018-08
   type: exit
   title_zh: Toyota 解除與 Isuzu 的資本提攜（Toyota 賣出約 5.9%）
+  title_en: "Toyota ends its capital tie-up with Isuzu (Toyota sells about 5.9%)"
+  title_ja: "トヨタがいすゞとの資本提携を解消（トヨタが約5.9％を売却）"
   detail_zh: 2006 年起的資本合作結束。
+  detail_en: "The capital cooperation that began in 2006 ended."
+  detail_ja: "2006年から続いた資本提携が終了。"
   sources:
   - https://www.isuzu-global.com/ja/company/history.html
   - https://ja.wikipedia.org/wiki/いすゞ自動車
@@ -140,14 +204,22 @@ events:
 - date: '2021-03-24'
   type: alliance
   title_zh: 與 Toyota 重啟資本業務提攜，並成立 CJPT
+  title_en: "Restarts the capital and business tie-up with Toyota, and CJPT is founded"
+  title_ja: "トヨタと資本業務提携を再開し、CJPTを設立"
   detail_zh: Toyota 認購 Isuzu 新股 3,900 萬股（約 4.6%、428 億日圓），Isuzu 以同額買進 Toyota 股份；Toyota（80%）、Isuzu 與 Hino（各 10%）合資成立 Commercial Japan Partnership Technologies（CJPT）。
+  detail_en: "Toyota subscribed to 39 million new Isuzu shares (about 4.6%, 42.8 billion yen) and Isuzu bought the same amount of Toyota shares; Toyota (80%), Isuzu and Hino (10% each) formed Commercial Japan Partnership Technologies (CJPT)."
+  detail_ja: "トヨタがいすゞの新株3,900万株（約4.6％、428億円）を引き受け、いすゞも同額のトヨタ株を取得。トヨタ（80％）、いすゞと日野（各10％）がCommercial Japan Partnership Technologies（CJPT）を設立。"
   sources:
   - https://global.toyota/en/newsroom/corporate/34957217.html
   confidence: high
 - date: '2021-04-01'
   type: acquisition
   title_zh: 完成收購 UD Trucks
+  title_en: "Completes the acquisition of UD Trucks"
+  title_ja: "UDトラックスの買収を完了"
   detail_zh: 向 Volvo 集團取得 UD Trucks，企業價值 2,430 億日圓（約 190 億瑞典克朗），同時與 Volvo 展開長期策略聯盟。
+  detail_en: "It acquired UD Trucks from the Volvo Group at an enterprise value of 243 billion yen (about 19 billion Swedish kronor), and began a long-term strategic alliance with Volvo at the same time."
+  detail_ja: "ボルボ・グループからUDトラックスを企業価値2,430億円（約190億スウェーデンクローナ）で取得し、同時にボルボと長期的な戦略提携を開始。"
   sources:
   - https://www.volvogroup.com/en/news-and-media/news/2021/apr/news-3935150.html
   - https://ja.wikipedia.org/wiki/いすゞ自動車
@@ -155,7 +227,11 @@ events:
 - date: '2026-05-13'
   type: milestone
   title_zh: 宣布檢討吸收合併 UD Trucks（品牌保留）
+  title_en: "Announces it will study an absorption merger of UD Trucks (brand retained)"
+  title_ja: "UDトラックスの吸収合併の検討を発表（ブランドは維持）"
   detail_zh: 隨 FY2025 決算一併公布，合併目標為 2027 年度內（部分報導為 2028 年 3 月前）；非官方新聞稿，需再確認。同年 4 月 1 日 Hino 與 Mitsubishi Fuso 合併成 ARCHION。
+  detail_en: "Announced with the FY2025 results, with the merger targeted within fiscal 2027 (some reports say before March 2028); not an official press release and to be confirmed. On April 1 the same year Hino and Mitsubishi Fuso merged into ARCHION."
+  detail_ja: "FY2025決算とあわせて公表し、合併は2027年度内を目標（一部報道は2028年3月まで）。公式のプレスリリースではなく、要確認。同年4月1日に日野と三菱ふそうが合併してARCHIONとなった。"
   sources:
   - https://www.cnnindonesia.com/otomotif/20260520140631-649-1360392/isuzu-kaji-merger-dengan-ud-trucks
   - https://toyokeizai.net/articles/-/948767

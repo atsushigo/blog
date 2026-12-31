@@ -2,35 +2,55 @@ events:
 - date: '1926-11-18'
   type: founding
   title_zh: 豐田自動織機製作所創立
+  title_en: "Toyoda Automatic Loom Works founded"
+  title_ja: "豊田自動織機製作所を創立"
   detail_zh: 豐田佐吉創立 Toyoda Automatic Loom Works（今 Toyota Industries），為豐田集團與汽車事業的源流。
+  detail_en: "Sakichi Toyoda founded Toyoda Automatic Loom Works (now Toyota Industries), the source of the Toyota Group and its automobile business."
+  detail_ja: "豊田佐吉が豊田自動織機製作所（現Toyota Industries）を創立。トヨタグループと自動車事業の源流。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1921.html
   confidence: high
 - date: '1933-09-01'
   type: milestone
   title_zh: 織機公司設立汽車部
+  title_en: "Loom company sets up an automobile division"
+  title_ja: "織機会社に自動車部を設立"
   detail_zh: 豐田喜一郎在豐田自動織機製作所內設立 Automobile Division，正式踏入汽車製造。
+  detail_en: "Kiichiro Toyoda set up an Automobile Division within Toyoda Automatic Loom Works, formally stepping into car manufacturing."
+  detail_ja: "豊田喜一郎が豊田自動織機製作所内に自動車部を設立し、本格的に自動車製造に踏み出した。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1931.html
   confidence: high
 - date: 1935-05
   type: model_launch
   title_zh: A1 型試作乘用車完成
+  title_en: "A1 prototype passenger car completed"
+  title_ja: "A1型試作乗用車が完成"
   detail_zh: 同年 8 月 25 日 G1 型卡車試作完成；1936 年 4 月起 AA 型乘用車開始生產。
+  detail_en: "The G1 truck prototype was completed on August 25 that year; production of the AA passenger car began in April 1936."
+  detail_ja: "同年8月25日にG1型トラックの試作が完成。1936年4月からAA型乗用車の生産を開始。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1931.html
   confidence: high
 - date: '1937-08-28'
   type: split
   title_zh: Toyota Motor Co., Ltd. 自織機公司獨立
+  title_en: "Toyota Motor Co., Ltd. becomes independent of the loom company"
+  title_ja: "トヨタ自動車工業が織機会社から独立"
   detail_zh: 汽車事業自 Toyoda Automatic Loom Works 分出，成立トヨタ自動車工業，社長豐田利三郎、副社長豐田喜一郎；同年 9 月 29 日汽車製造業務正式移交。
+  detail_en: "The automobile business was split off from Toyoda Automatic Loom Works to form Toyota Motor Co., Ltd., with Risaburo Toyoda as president and Kiichiro Toyoda as vice president; car manufacturing was formally transferred on September 29 that year."
+  detail_ja: "自動車事業が豊田自動織機製作所から分離し、トヨタ自動車工業が設立された。社長は豊田利三郎、副社長は豊田喜一郎。同年9月29日に自動車製造業務が正式に移管された。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1931.html
   confidence: high
 - date: '1955-01-07'
   type: model_launch
   title_zh: Toyopet Crown 發售
+  title_en: "Toyopet Crown goes on sale"
+  title_ja: "トヨペット・クラウン発売"
   detail_zh: 首款完全由國內技術開發的乘用車 Crown（與 Master）上市。
+  detail_en: "The Crown (and Master), the first passenger car developed entirely with domestic technology, was launched."
+  detail_ja: "初めて完全に国内の技術で開発された乗用車のクラウン（とマスター）を発売。"
   models:
   - toyota-crown
   sources:
@@ -39,21 +59,33 @@ events:
 - date: '1959-01-01'
   type: milestone
   title_zh: 總部遷至豐田市
+  title_en: "Headquarters moves to Toyota City"
+  title_ja: "本社を豊田市に移転"
   detail_zh: 總部所在地址變更為「豐田市」（Toyota City）。
+  detail_en: "The headquarters address changed to \"Toyota City\"."
+  detail_ja: "本社の所在地が「豊田市」に変更。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1951.html
   confidence: high
 - date: '1966-10-15'
   type: alliance
   title_zh: 與 Hino 業務提攜
+  title_en: "Business partnership with Hino"
+  title_ja: "日野と業務提携"
   detail_zh: Toyota 與 Hino Motors 宣布業務提攜（Hino 後於 2001 年成為 Toyota 子公司）。
+  detail_en: "Toyota and Hino Motors announced a business partnership (Hino became a Toyota subsidiary in 2001)."
+  detail_ja: "トヨタと日野自動車が業務提携を発表（日野は2001年にトヨタの子会社となった）。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1961.html
   confidence: high
 - date: '1966-11-05'
   type: model_launch
   title_zh: Corolla 初代發售
+  title_en: "First-generation Corolla goes on sale"
+  title_ja: "初代カローラ発売"
   detail_zh: 初代 Corolla（KE10 系）上市，後成為全球累計銷量最大的車系之一。
+  detail_en: "The first-generation Corolla (KE10 series) launched and later became one of the world's best-selling car lines."
+  detail_ja: "初代カローラ（KE10系）を発売。のちに世界で累計販売台数が最も多い車系の一つとなった。"
   models:
   - toyota-corolla
   sources:
@@ -62,28 +94,44 @@ events:
 - date: '1967-11-09'
   type: alliance
   title_zh: 與 Daihatsu 簽署業務提攜備忘錄
+  title_en: "Signs a business partnership memorandum with Daihatsu"
+  title_ja: "ダイハツと業務提携の覚書を締結"
   detail_zh: Toyota、Toyota 銷售公司與 Daihatsu 簽署業務合作備忘錄，為日後 Daihatsu 子公司化的起點。
+  detail_en: "Toyota, Toyota Motor Sales and Daihatsu signed a memorandum on business cooperation, the starting point of Daihatsu's later becoming a subsidiary."
+  detail_ja: "トヨタ、トヨタ自動車販売、ダイハツが業務提携の覚書を締結。のちのダイハツの子会社化の出発点。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1961.html
   confidence: high
 - date: '1982-07-01'
   type: merger
   title_zh: Toyota 製造與銷售公司合併
+  title_en: "Toyota's manufacturing and sales companies merge"
+  title_ja: "トヨタの製造会社と販売会社が合併"
   detail_zh: Toyota Motor Co. 與 Toyota Motor Sales 合併為 Toyota Motor Corporation；社長豐田章一郎。
+  detail_en: "Toyota Motor Co. and Toyota Motor Sales merged into Toyota Motor Corporation; the president was Shoichiro Toyoda."
+  detail_ja: "トヨタ自動車工業とトヨタ自動車販売が合併してトヨタ自動車に。社長は豊田章一郎。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1981.html
   confidence: high
 - date: 1989-09
   type: brand_launch
   title_zh: Lexus 於美國開賣
+  title_en: "Lexus goes on sale in the US"
+  title_ja: "レクサスが米国で発売"
   detail_zh: Lexus 經銷網開始銷售 LS 400 與 ES 250（1987-08-24 宣布成立此高級通路，1989-01 底特律車展首演）。
+  detail_en: "The Lexus dealer network began selling the LS 400 and ES 250 (the premium channel was announced on August 24, 1987 and debuted at the Detroit Auto Show in January 1989)."
+  detail_ja: "レクサスの販売網でLS 400とES 250の販売を開始（この高級チャネルは1987年8月24日に設立を発表し、1989年1月のデトロイトモーターショーで初公開）。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1981.html
   confidence: high
 - date: 1997-12
   type: model_launch
   title_zh: 初代 Prius 上市
+  title_en: "First-generation Prius launched"
+  title_ja: "初代プリウス発売"
   detail_zh: 世界首款量產油電混合車 Prius（NHW10）；官方年表記 1997-10-14 發表，12 月開始銷售。
+  detail_en: "The Prius (NHW10), the world's first mass-produced hybrid; the official chronology records its unveiling on October 14, 1997, with sales from December."
+  detail_ja: "世界初の量産ハイブリッド車プリウス（NHW10）。公式年表には1997年10月14日の発表、12月に販売開始と記載。"
   models:
   - toyota-prius
   sources:
@@ -93,7 +141,11 @@ events:
 - date: '1998-08-28'
   type: investment
   title_zh: 強化與 Daihatsu 的提攜（持股過半）
+  title_en: "Strengthens the partnership with Daihatsu (majority stake)"
+  title_ja: "ダイハツとの提携を強化（過半数の株式を取得）"
   detail_zh: 官方年表記載此日宣布強化提攜；日文維基稱 1998 年以公開收購取得過半持股，使 Daihatsu 成為子公司（2016 年時持股 51.2%）。
+  detail_en: "The official chronology records this date as the announcement of a stronger partnership; Japanese Wikipedia says it took a majority through a tender offer in 1998, making Daihatsu a subsidiary (51.2% in 2016)."
+  detail_ja: "公式年表はこの日に提携強化を発表と記載。日本語版Wikipediaは1998年に公開買付けで過半数の株式を取得し、ダイハツが子会社になったとしている（2016年時点の持株比率は51.2％）。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1991.html
   - https://ja.wikipedia.org/wiki/ダイハツ工業
@@ -101,21 +153,33 @@ events:
 - date: '2001-08-30'
   type: acquisition
   title_zh: 取得 Hino 過半股權
+  title_en: "Takes a majority of Hino"
+  title_ja: "日野の過半数の株式を取得"
   detail_zh: Toyota 透過第三方配股取得 Hino 過半股份，Hino 成為子公司。
+  detail_en: "Toyota took a majority of Hino through a third-party share allotment, and Hino became a subsidiary."
+  detail_ja: "トヨタが第三者割当増資で日野の過半数の株式を取得し、日野が子会社に。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/2001.html
   confidence: high
 - date: 2003-06
   type: brand_launch
   title_zh: Scion 品牌在美國登場
+  title_en: "Scion brand debuts in the US"
+  title_ja: "サイオンのブランドが米国で登場"
   detail_zh: 針對年輕客群的 Scion 於美國推出，2016 年結束。
+  detail_en: "Scion, aimed at young customers, launched in the US and ended in 2016."
+  detail_ja: "若者向けのサイオンが米国で登場し、2016年に終了。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/2001.html
   confidence: high
 - date: '2005-08-30'
   type: brand_launch
   title_zh: Lexus 在日本開業
+  title_en: "Lexus opens in Japan"
+  title_ja: "レクサスが日本で開業"
   detail_zh: Lexus 日本經銷網開始營運，初期車型為 GS、IS、SC。
+  detail_en: "The Lexus dealer network in Japan began operating, initially with the GS, IS and SC."
+  detail_ja: "レクサスの日本販売網が営業を開始し、最初の車種はGS、IS、SC。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/2001.html
   - https://ja.wikipedia.org/wiki/レクサス
@@ -123,7 +187,11 @@ events:
 - date: '2005-10-05'
   type: investment
   title_zh: 與富士重工（Subaru）業務提攜、取得 GM 釋出股份
+  title_en: "Business partnership with Fuji Heavy Industries (Subaru), taking shares released by GM"
+  title_ja: "富士重工業（スバル）と業務提携し、GMが手放した株式を取得"
   detail_zh: GM 出清富士重工持股，Toyota 取得約 8.7% 成為最大股東；官方年表同日記載基本合意。
+  detail_en: "GM sold out of Fuji Heavy Industries and Toyota took about 8.7%, becoming the largest shareholder; the official chronology records the basic agreement on the same day."
+  detail_ja: "GMが富士重工業の持株を売却し、トヨタが約8.7％を取得して筆頭株主に。公式年表は同日に基本合意を記載。"
   sources:
   - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/2001.html
   - https://ja.wikipedia.org/wiki/SUBARU_(企業)
@@ -131,7 +199,11 @@ events:
 - date: '2016-08-01'
   type: acquisition
   title_zh: Daihatsu 成為完全子公司
+  title_en: "Daihatsu becomes a wholly owned subsidiary"
+  title_ja: "ダイハツが完全子会社に"
   detail_zh: 2016-01-29 簽訂換股契約，Toyota 持股由 51.2% 升至 100%，Daihatsu 同年 7 月下市。
+  detail_en: "A share-exchange agreement was signed on January 29, 2016, taking Toyota's stake from 51.2% to 100%, and Daihatsu was delisted that July."
+  detail_ja: "2016年1月29日に株式交換契約を締結し、トヨタの持株比率は51.2％から100％に。ダイハツは同年7月に上場廃止。"
   sources:
   - https://global.toyota/en/detail/11038357
   - https://ja.wikipedia.org/wiki/ダイハツ工業
@@ -139,21 +211,33 @@ events:
 - date: '2017-08-04'
   type: alliance
   title_zh: Toyota 與 Mazda 締結業務與資本提攜
+  title_en: "Toyota and Mazda form a business and capital tie-up"
+  title_ja: "トヨタとマツダが業務・資本提携を締結"
   detail_zh: Toyota 以 500 億日圓取得 Mazda 約 5.05%，Mazda 以同額取得 Toyota 約 0.25%（交割日 2017-10-02）。
+  detail_en: "Toyota took about 5.05% of Mazda for 50 billion yen, and Mazda took about 0.25% of Toyota for the same amount (settlement date October 2, 2017)."
+  detail_ja: "トヨタが500億円でマツダの約5.05％を取得し、マツダが同額でトヨタの約0.25％を取得（決済日は2017年10月2日）。"
   sources:
   - https://global.toyota/en/detail/18012215
   confidence: high
 - date: '2019-08-28'
   type: alliance
   title_zh: Toyota 與 Suzuki 資本提攜
+  title_en: "Toyota and Suzuki form a capital tie-up"
+  title_ja: "トヨタとスズキが資本提携"
   detail_zh: Toyota 以 960 億日圓取得 Suzuki 約 4.94%；Suzuki 以 480 億日圓規模買入 Toyota 股份。
+  detail_en: "Toyota took about 4.94% of Suzuki for 96 billion yen; Suzuki bought about 48 billion yen of Toyota shares."
+  detail_ja: "トヨタが960億円でスズキの約4.94％を取得し、スズキは約480億円規模のトヨタ株を購入。"
   sources:
   - https://global.toyota/en/newsroom/corporate/29375884.html
   confidence: high
 - date: '2019-09-27'
   type: alliance
   title_zh: Toyota 與 Subaru 深化業務與資本提攜
+  title_en: "Toyota and Subaru deepen their business and capital tie-up"
+  title_ja: "トヨタとスバルが業務・資本提携を深化"
   detail_zh: Toyota 持股由約 16.8% 提高至 20%；Subaru 回頭取得 Toyota 股份（2021-01 完成約 0.3%）；2020-02-06 Subaru 成為 Toyota 持分法適用關聯公司。
+  detail_en: "Toyota's stake rose from about 16.8% to 20%; Subaru in turn acquired Toyota shares (about 0.3%, completed in January 2021); on February 6, 2020 Subaru became an equity-method affiliate of Toyota."
+  detail_ja: "トヨタの持株比率は約16.8％から20％に上昇。スバルもトヨタ株を取得（2021年1月に約0.3％で完了）。2020年2月6日にスバルはトヨタの持分法適用関連会社となった。"
   sources:
   - https://global.toyota/en/newsroom/corporate/29916271.html
   - https://www.subaru.co.jp/press/news-en/2019_09_27_7760/
@@ -161,28 +245,44 @@ events:
 - date: '2021-03-24'
   type: alliance
   title_zh: Toyota、Isuzu、Hino 商用車合作與 CJPT
+  title_en: "Toyota, Isuzu and Hino cooperate on commercial vehicles and CJPT"
+  title_ja: "トヨタ、いすゞ、日野が商用車で協業し、CJPTを設立"
   detail_zh: Toyota 取得 Isuzu 約 4.6% 股份（表決權 5.02%），Isuzu 以同額買入 Toyota 股份；CJPT 於同年 4 月 1 日開始營運。
+  detail_en: "Toyota took about 4.6% of Isuzu (5.02% of voting rights) and Isuzu bought the same amount of Toyota shares; CJPT began operating on April 1 that year."
+  detail_ja: "トヨタがいすゞの約4.6％（議決権5.02％）を取得し、いすゞも同額のトヨタ株を購入。CJPTは同年4月1日に営業を開始。"
   sources:
   - https://global.toyota/en/newsroom/corporate/34957217.html
   confidence: high
 - date: '2023-04-01'
   type: milestone
   title_zh: 社長交棒：佐藤恒治接任
+  title_en: "Presidency handed over to Koji Sato"
+  title_ja: "社長を佐藤恒治氏に交代"
   detail_zh: 豐田章男轉任會長，佐藤恒治出任社長。
+  detail_en: "Akio Toyoda became chairman, and Koji Sato became president."
+  detail_ja: "豊田章男氏が会長に、佐藤恒治氏が社長に就任。"
   sources:
   - https://ja.wikipedia.org/wiki/トヨタ自動車
   confidence: medium
 - date: '2025-06-03'
   type: milestone
   title_zh: 宣布 Toyota Industries 私有化計畫
+  title_en: "Announces the plan to take Toyota Industries private"
+  title_ja: "Toyota Industriesの非公開化計画を発表"
   detail_zh: 由豐田不動產（Toyota Fudosan）等設立的收購主體對 Toyota Industries 發動公開收購；Toyota 本體出售所持股並以約 7,000 億日圓投資無表決權特別股，同步化解與 Aisin、Denso、Toyota Tsusho 的交叉持股。
+  detail_en: "A tender offer was launched for Toyota Industries by an acquisition vehicle set up by Toyota Fudosan and others; Toyota itself sold its shares and invested about 700 billion yen in non-voting preferred shares, and at the same time unwound cross-holdings with Aisin, Denso and Toyota Tsusho."
+  detail_ja: "トヨタ不動産などが設立した買収主体がToyota Industriesに対する公開買付けを実施。トヨタ本体は保有株を売却し、約7,000億円を無議決権の優先株に投資し、同時にアイシン、デンソー、豊田通商との持ち合いも解消。"
   sources:
   - https://global.toyota/en/newsroom/corporate/42882940.html
   confidence: high
 - date: 2025-10
   type: brand_launch
   title_zh: Century 升格為獨立品牌
+  title_en: "Century is promoted to an independent brand"
+  title_ja: "センチュリーが独立ブランドに昇格"
   detail_zh: 日本移動展 2025 前夕，Toyota 宣布 Century 自 Toyota 品牌獨立，定位高於 Lexus；同時重新定義集團品牌（日文維基記 2025-10-13）。
+  detail_en: "Ahead of the Japan Mobility Show 2025, Toyota announced that Century would become independent from the Toyota brand and be positioned above Lexus, redefining the group brands at the same time (Japanese Wikipedia says October 13, 2025)."
+  detail_ja: "ジャパンモビリティショー2025の前に、トヨタはセンチュリーがトヨタブランドから独立してレクサスの上に位置づけられると発表し、同時にグループのブランドを再定義（日本語版Wikipediaは2025年10月13日と記載）。"
   sources:
   - https://ja.wikipedia.org/wiki/レクサス
   - https://paultan.org/2025/10/29/century-one-of-one-concept-toyotas-flagship-now-a-standalone-brand-to-rival-rolls-royce-and-bentley/
@@ -190,7 +290,11 @@ events:
 - date: '2026-01-07'
   type: brand_launch
   title_zh: GR 以獨立品牌之姿改名 Gazoo Racing
+  title_en: "GR is renamed Gazoo Racing as an independent brand"
+  title_ja: "GRが独立ブランドとしてGazoo Racingに改名"
   detail_zh: Toyota Gazoo Racing 去掉 Toyota 字樣更名為 Gazoo Racing，被定位為 Toyota 集團第五個品牌。
+  detail_en: "Toyota Gazoo Racing dropped the Toyota name to become Gazoo Racing and was positioned as the Toyota group's fifth brand."
+  detail_ja: "Toyota Gazoo RacingがToyotaの文字を外してGazoo Racingに改称し、トヨタグループ5番目のブランドに位置づけられた。"
   sources:
   - https://media.toyota.co.uk/?p=65123
   - https://www.motor1.com/news/783601/toyota-turns-gazoo-racing-sub-brand/
@@ -198,7 +302,11 @@ events:
 - date: '2026-03-24'
   type: milestone
   title_zh: Toyota Industries 公開收購成功
+  title_en: "Toyota Industries tender offer succeeds"
+  title_ja: "Toyota Industriesの公開買付けが成立"
   detail_zh: 收購價最終調高至每股 20,600 日圓，取得約 63.6% 表決權；隨後經股份合併下市（預定 2026-06-01）。
+  detail_en: "The offer price was finally raised to 20,600 yen per share, securing about 63.6% of the voting rights; the company was then delisted through a share consolidation (scheduled for June 1, 2026)."
+  detail_ja: "買付価格は最終的に1株20,600円に引き上げられ、議決権の約63.6％を取得。その後、株式併合を経て上場廃止（2026年6月1日の予定）。"
   sources:
   - https://www.nationthailand.com/news/world/40064211
   - https://en.wikipedia.org/wiki/Toyota_Industries
@@ -206,7 +314,11 @@ events:
 - date: '2026-04-01'
   type: milestone
   title_zh: 近健太接任社長；Hino 併入 ARCHION
+  title_en: "Kenta Kon becomes president; Hino joins ARCHION"
+  title_ja: "近健太氏が社長に就任、日野がARCHIONに統合"
   detail_zh: Kenta Kon（近健太，前 CFO）出任社長兼 CEO，佐藤恒治轉任副會長與 Chief Industry Officer；同日 Hino 與三菱扶桑經營統合，ARCHION 於東證 Prime 掛牌。
+  detail_en: "Kenta Kon (formerly CFO) became president and CEO, and Koji Sato became vice chairman and Chief Industry Officer; the same day Hino and Mitsubishi Fuso completed their integration and ARCHION listed on the Tokyo Stock Exchange Prime market."
+  detail_ja: "近健太氏（前CFO）が社長兼CEOに就任し、佐藤恒治氏は副会長兼Chief Industry Officerに転じた。同日、日野と三菱ふそうの経営統合が完了し、ARCHIONが東証プライムに上場。"
   sources:
   - https://global.toyota/en/newsroom/corporate/43951723.html
   - https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-completes-integration-of-its-subsidiary-mitsubishi-fuso-into-new-archion-corporation-53420564

@@ -16,18 +16,28 @@ generations:
 - code: DK/DS
   years: 1957-08～1959
   note: 249cc 二行程單座三輪車
+  note_en: 249cc two-stroke single-seat three-wheeler
+  note_ja: 249cc 2ストローク単座の三輪車
 - code: MP
   years: 1959～1972
   note: 圓方向盤、雙座
+  note_en: Round steering wheel, two seats
+  note_ja: 丸ハンドル、2人乗り
 - code: Midget II
   years: 1996～2001
   note: 四輪重啟版
+  note_en: Four-wheel revival version
+  note_ja: 四輪で復活したモデル
 why_known_zh: 高度成長期象徵的三輪輕型貨車，常出現在昭和電影與懷舊文化。
+why_known_en: A three-wheeled kei truck that symbolizes the high-growth era, often seen in Showa-era films and nostalgia culture.
+why_known_ja: 高度経済成長期を象徴する三輪の軽トラックで、昭和の映画やノスタルジー文化によく登場する。
 description: 高度成長期象徵的三輪輕型貨車，常出現在昭和電影與懷舊文化。
 sources:
 - https://ja.wikipedia.org/wiki/ダイハツ・ミゼット
 image: /img/cars/models/daihatsu-midget.jpg
 image_caption: 1959年起的 Daihatsu Midget MP5（三輪貨車）
+image_caption_en: Daihatsu Midget MP5 (three-wheel truck), from 1959
+image_caption_ja: 1959年〜 ダイハツ・ミゼット MP5（三輪トラック）
 image_credit: SuFlyer
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en

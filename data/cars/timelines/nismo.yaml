@@ -2,28 +2,44 @@ events:
 - date: '1964-05-03'
   type: milestone
   title_zh: Prince Skyline 2000GT 在日本大獎賽以 2～6 名亮相
+  title_en: "Prince Skyline 2000GT takes 2nd–6th at the Japan Grand Prix"
+  title_ja: "プリンス・スカイライン2000GTが日本グランプリで2〜6位"
   detail_zh: 英文維基將此視為 Nismo 賽事歷史起點，Skyline 2000GT（S54）輸給 Porsche 904 但包辦 2～6 名；時間早於 Nismo 設立，僅作文化背景。
+  detail_en: "English Wikipedia treats this as the start of Nismo's racing history: the Skyline 2000GT (S54) lost to a Porsche 904 but took 2nd to 6th place; it predates Nismo's founding and is cultural background only."
+  detail_ja: "英語版Wikipediaはこれをニスモのレース史の起点とする。スカイライン2000GT（S54）はポルシェ904に敗れたが2〜6位を独占。ニスモの設立より前の出来事で、文化的背景としてのみ記載。"
   sources:
   - https://en.wikipedia.org/wiki/Nismo
   confidence: low
 - date: '1984-09-17'
   type: founding
   title_zh: Nissan Motorsports International 成立
+  title_en: "Nissan Motorsports International founded"
+  title_ja: "ニッサン・モータースポーツ・インターナショナルを設立"
   detail_zh: 由追浜工場與大森工場（Omori Factory）的特殊車輛部門合併成立，是 Nismo 的前身。
+  detail_en: "Formed by merging the special-vehicle divisions of the Oppama and Omori plants, it is the predecessor of Nismo."
+  detail_ja: "追浜工場と大森工場の特殊車両部門が統合して設立された、ニスモの前身。"
   sources:
   - https://en.wikipedia.org/wiki/Nismo
   confidence: medium
 - date: '1987'
   type: model_launch
   title_zh: 首款 Nismo 名義的量產車 Skyline R31 GTS-R
+  title_en: "First Nismo-named production car, the Skyline R31 GTS-R"
+  title_ja: "ニスモの名を冠した最初の量産車、スカイラインR31 GTS-R"
   detail_zh: 為 Group A 賽事認證而生的限量 823 輛 R31 GTS-R。
+  detail_en: "A limited run of 823 R31 GTS-Rs built for Group A racing homologation."
+  detail_ja: "グループAレースの公認取得のために作られた、限定823台のR31 GTS-R。"
   sources:
   - https://en.wikipedia.org/wiki/Nismo
   confidence: medium
 - date: '1990'
   type: model_launch
   title_zh: Skyline GT-R Nismo（R32）限量 560 輛
+  title_en: "Skyline GT-R Nismo (R32) limited to 560 cars"
+  title_ja: "スカイラインGT-R NISMO（R32）を560台限定で発売"
   detail_zh: 第一代 Nismo 版 GT-R 的量產車，奠定 Nismo 與 GT-R 的連結。
+  detail_en: "The production car of the first Nismo version of the GT-R, which established the link between Nismo and the GT-R."
+  detail_ja: "GT-Rの最初のNISMO仕様の量産車で、ニスモとGT-Rの結びつきを確立。"
   models:
   - nissan-skyline-gt-r
   sources:
@@ -32,7 +48,11 @@ events:
 - date: '2005'
   type: model_launch
   title_zh: R34 GT-R「Z-tune」限量 20 輛
+  title_en: "R34 GT-R \"Z-tune\" limited to 20 cars"
+  title_ja: "R34 GT-R「Z-tune」を20台限定で製作"
   detail_zh: 為 Nismo 創立 20 週年製作，以 R34 中古車改裝，是 Nismo 工藝代表作。
+  detail_en: "Made for Nismo's 20th anniversary by modifying used R34s, it is a showpiece of Nismo craftsmanship."
+  detail_ja: "ニスモ創立20周年のために中古のR34を改造して作られた、ニスモの技術を象徴する作品。"
   models:
   - nissan-skyline-gt-r
   sources:
@@ -41,7 +61,11 @@ events:
 - date: '2014'
   type: model_launch
   title_zh: R35 GT-R Nismo 在日本開賣
+  title_en: "R35 GT-R Nismo goes on sale in Japan"
+  title_ja: "R35 GT-R NISMOが日本で発売"
   detail_zh: 英文維基記載 GT-R Nismo 於日本販售期間為 2014～2025 年。
+  detail_en: "English Wikipedia says the GT-R Nismo was sold in Japan from 2014 to 2025."
+  detail_ja: "英語版Wikipediaは、GT-R NISMOの日本での販売期間を2014〜2025年と記載。"
   models:
   - nismo-gt-r-nismo
   sources:
@@ -50,21 +74,33 @@ events:
 - date: 2021-12
   type: merger
   title_zh: 宣布與 Autech 合併
+  title_en: "Announces a merger with Autech"
+  title_ja: "オーテックとの合併を発表"
   detail_zh: 日產宣布 Nismo 與特裝車廠 Autech 合併，以整合性能與客製化事業。
+  detail_en: "Nissan announced that Nismo would merge with the custom-vehicle maker Autech to combine its performance and customization businesses."
+  detail_ja: "日産は、ニスモと特装車メーカーのオーテックを合併し、高性能事業とカスタム事業を統合すると発表。"
   sources:
   - https://en.wikipedia.org/wiki/Nismo
   confidence: medium
 - date: '2022-04-01'
   type: merger
   title_zh: Nismo 與 Autech 合併完成，成立 Nissan Motorsports & Customizing
+  title_en: "Nismo–Autech merger completed, forming Nissan Motorsports & Customizing"
+  title_ja: "ニスモとオーテックの合併が完了し、Nissan Motorsports & Customizingが発足"
   detail_zh: 新公司名為 Nissan Motorsports & Customizing Co., Ltd.，Nismo 從獨立公司變為品牌／部門。
+  detail_en: "The new company is called Nissan Motorsports & Customizing Co., Ltd., and Nismo went from a separate company to a brand/division."
+  detail_ja: "新会社の名称はNissan Motorsports & Customizing Co., Ltd.で、ニスモは独立した会社からブランド／部門になった。"
   sources:
   - https://en.wikipedia.org/wiki/Nismo
   confidence: high
 - date: '2023'
   type: model_launch
   title_zh: Skyline Nismo 在日本開賣
+  title_en: "Skyline Nismo goes on sale in Japan"
+  title_ja: "スカイライン NISMOが日本で発売"
   detail_zh: 搭載 3.0L V6 雙渦輪的 V37 Skyline Nismo。
+  detail_en: "The V37 Skyline Nismo with a 3.0L twin-turbo V6."
+  detail_ja: "3.0L V6ツインターボ搭載のV37スカイライン NISMO。"
   models:
   - nismo-skyline-nismo
   sources:
@@ -73,7 +109,11 @@ events:
 - date: '2025'
   type: milestone
   title_zh: Nissan Formula E Team 奪得 2024–25 車手總冠軍
+  title_en: "Nissan Formula E Team wins the 2024–25 drivers' championship"
+  title_ja: "Nissan Formula E Teamが2024–25シーズンのドライバーズ王座を獲得"
   detail_zh: 車手 Oliver Rowland 奪冠；Formula E 是日產／Nismo 目前唯一參戰的國際賽事。
+  detail_en: "Driver Oliver Rowland took the title; Formula E is currently the only international series Nissan/Nismo competes in."
+  detail_ja: "ドライバーのオリバー・ローランドが優勝。フォーミュラEは、日産／ニスモが現在参戦する唯一の国際レース。"
   sources:
   - https://en.wikipedia.org/wiki/Nismo
   confidence: medium

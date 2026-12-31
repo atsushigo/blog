@@ -1,3 +1,5 @@
-{{- /* 系列的顯示名（非繁中語言）：由系列 slug 轉成 Title Case。參數：該系列的任一車款頁 */ -}}
+{{- /* 系列的顯示名（依語言）：讀系列頁的 title_en／title_ja；找不到時由 slug 轉成 Title Case。參數：該系列的任一車款頁 */ -}}
 {{- $s := "" -}}{{- with .Params.series -}}{{- $s = index . 0 -}}{{- end -}}
-{{- return (title (replace $s "-" " ")) -}}
+{{- $n := title (replace (string $s) "-" " ") -}}
+{{- with site.GetPage (printf "/series/%v" $s) -}}{{- $n = partial "cars/t.html" (dict "o" .Params "k" "title") | default $n -}}{{- end -}}
+{{- return $n -}}

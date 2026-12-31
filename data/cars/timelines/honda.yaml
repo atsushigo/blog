@@ -2,7 +2,11 @@ events:
 - date: 1946-10
   type: founding
   title_zh: 設立本田技術研究所
+  title_en: "Honda Research Institute founded"
+  title_ja: "本田技術研究所を設立"
   detail_zh: 本田宗一郎設立本田技術研究所（日文維基記載 1946 年 9 月 1 日開設、10 月推出首款產品），是 Honda 前身。
+  detail_en: "Soichiro Honda established the Honda Research Institute (Japanese Wikipedia says it opened on September 1, 1946 and launched its first product in October), the predecessor of Honda."
+  detail_ja: "本田宗一郎が本田技術研究所を設立（日本語版Wikipediaは1946年9月1日開設、10月に最初の製品を発売と記載）。ホンダの前身。"
   sources:
   - https://ja.wikipedia.org/wiki/本田技研工業
   - https://en.wikipedia.org/wiki/Honda
@@ -10,7 +14,11 @@ events:
 - date: '1948-09-24'
   type: founding
   title_zh: 本田技研工業株式會社設立
+  title_en: "Honda Motor Co., Ltd. incorporated"
+  title_ja: "本田技研工業株式会社を設立"
   detail_zh: Honda 的法人設立日。英文維基內文提到 1949 年研究所清算後以資金設立公司，與 1948 年說法有出入，以日文維基與公司沿革為準。
+  detail_en: "Honda's date of incorporation. English Wikipedia's body mentions a company set up with funds after the institute was liquidated in 1949, which conflicts with the 1948 account; Japanese Wikipedia and the company history are followed."
+  detail_ja: "ホンダの法人設立日。英語版Wikipediaの本文は1949年に研究所を清算した資金で会社を設立と述べており、1948年の説と食い違うが、日本語版Wikipediaと会社沿革に従う。"
   sources:
   - https://ja.wikipedia.org/wiki/本田技研工業
   - https://en.wikipedia.org/wiki/Honda
@@ -18,7 +26,11 @@ events:
 - date: '1958'
   type: model_launch
   title_zh: Super Cub（C100）上市
+  title_en: "Super Cub (C100) launched"
+  title_ja: "スーパーカブ（C100）発売"
   detail_zh: 後來累計生產超過一億輛的機車，奠定 Honda 全球機車王者地位。
+  detail_en: "A motorcycle that later passed 100 million units produced, establishing Honda as the world's motorcycle leader."
+  detail_ja: "のちに累計生産が1億台を超えたオートバイで、ホンダを世界のオートバイのトップに押し上げた。"
   sources:
   - https://ja.wikipedia.org/wiki/本田技研工業
   - https://en.wikipedia.org/wiki/Honda_Super_Cub
@@ -26,7 +38,11 @@ events:
 - date: 1963-08
   type: model_launch
   title_zh: T360 輕型卡車上市，Honda 首款四輪量產車
+  title_en: "T360 kei truck launched, Honda's first mass-produced four-wheeler"
+  title_ja: "T360軽トラック発売、ホンダ初の四輪量産車"
   detail_zh: 同年稍後推出 S500 跑車（英文維基 10 月、日文維基 9 月，月份有出入）。
+  detail_en: "The S500 sports car followed later that year (English Wikipedia says October and Japanese Wikipedia September; the months differ)."
+  detail_ja: "同年のうちにS500スポーツカーが続いた（英語版Wikipediaは10月、日本語版Wikipediaは9月で、月が食い違う）。"
   sources:
   - https://en.wikipedia.org/wiki/Honda
   - https://ja.wikipedia.org/wiki/本田技研工業
@@ -34,14 +50,22 @@ events:
 - date: 1967-03
   type: model_launch
   title_zh: N360 上市
+  title_en: "N360 launched"
+  title_ja: "N360発売"
   detail_zh: 前驅 354cc 輕自動車，上市約兩個月後成為日本最暢銷輕型乘用車，後繼為 Life，並影響 2012 年 N-One。
+  detail_en: "A front-wheel-drive 354cc kei car that became Japan's best-selling light passenger car about two months after launch; its successor was the Life and it influenced the 2012 N-One."
+  detail_ja: "前輪駆動の354cc軽自動車で、発売の約2か月後に日本で最も売れる軽乗用車となった。後継はライフで、2012年のN-ONEにも影響を与えた。"
   sources:
   - https://en.wikipedia.org/wiki/Honda_N360
   confidence: high
 - date: 1972-07
   type: model_launch
   title_zh: 初代 Civic 登場
+  title_en: "First-generation Civic debuts"
+  title_ja: "初代シビック登場"
   detail_zh: 取代 N 系列的世界級小型車，同期 CVCC 低公害引擎研發成功，奠定 Honda 全球四輪事業。
+  detail_en: "A world-class small car that replaced the N series; the CVCC low-emission engine was developed in the same period, establishing Honda's global four-wheel business."
+  detail_ja: "Nシリーズに代わる世界的な小型車で、同時期にCVCC低公害エンジンの開発にも成功し、ホンダの世界的な四輪事業の基礎を築いた。"
   models:
   - honda-civic
   sources:
@@ -51,7 +75,11 @@ events:
 - date: '1986-03-27'
   type: brand_launch
   title_zh: 北美高級品牌 Acura 創立
+  title_en: "North American premium brand Acura founded"
+  title_ja: "北米の高級ブランド、アキュラを創立"
   detail_zh: 首批車款為 Legend 與 Integra。
+  detail_en: "The first models were the Legend and Integra."
+  detail_ja: "最初の車種はレジェンドとインテグラ。"
   models:
   - acura-legend
   - acura-integra
@@ -61,7 +89,11 @@ events:
 - date: '1990'
   type: model_launch
   title_zh: NSX 上市
+  title_en: "NSX launched"
+  title_ja: "NSX発売"
   detail_zh: 中置引擎的超級跑車，北美以 Acura NSX 銷售；1989 年芝加哥車展首度公開（NS-X）。
+  detail_en: "A mid-engine supercar, sold in North America as the Acura NSX; first shown as the NS-X at the 1989 Chicago Auto Show."
+  detail_ja: "ミッドシップのスーパーカーで、北米ではアキュラNSXとして販売。1989年のシカゴモーターショーでNS-Xとして初公開。"
   models:
   - honda-nsx
   sources:
@@ -71,7 +103,11 @@ events:
 - date: 1997-08
   type: model_launch
   title_zh: 首代 Civic Type R（EK9）上市
+  title_en: "First-generation Civic Type R (EK9) launched"
+  title_ja: "初代シビック タイプR（EK9）発売"
   detail_zh: 日本限定發售的高性能 Civic，開創 Type R 品牌。
+  detail_en: "A high-performance Civic sold only in Japan, which started the Type R brand."
+  detail_ja: "日本限定で発売された高性能シビックで、タイプRブランドの幕開け。"
   models:
   - honda-civic-type-r
   sources:
@@ -80,7 +116,11 @@ events:
 - date: 2001-06
   type: model_launch
   title_zh: 初代 Fit（GD）上市
+  title_en: "First-generation Fit (GD) launched"
+  title_ja: "初代フィット（GD）発売"
   detail_zh: 小型掀背車 Fit（GD），日後成為 Honda 日本小型車主力之一，2020 年第四代起主打 e:HEV。
+  detail_en: "The compact hatchback Fit (GD) later became one of Honda's main small cars in Japan, and from the fourth generation in 2020 it features the e:HEV."
+  detail_ja: "コンパクトなハッチバックのフィット（GD）は、のちにホンダの日本での小型車の主力の一つとなり、2020年の4代目からe:HEVを前面に打ち出した。"
   models:
   - honda-fit
   sources:
@@ -89,7 +129,11 @@ events:
 - date: '2011-11-30'
   type: model_launch
   title_zh: 初代 N-BOX 上市
+  title_en: "First-generation N-BOX launched"
+  title_ja: "初代N-BOX発売"
   detail_zh: N 系列起點之一；後長年位居日本新車銷量榜前列，2025 年以 201,354 輛居日本全車種冠軍。
+  detail_en: "One of the starting points of the N series; it long ranked near the top of Japan's new-car sales, and in 2025 it was No. 1 among all models in Japan with 201,354 units."
+  detail_ja: "Nシリーズの出発点の一つで、その後長く日本の新車販売ランキングの上位にあり、2025年は201,354台で日本の全車種1位。"
   models:
   - honda-n-box
   sources:
@@ -99,7 +143,11 @@ events:
 - date: 2022-03
   type: model_launch
   title_zh: S660 生產結束
+  title_en: "S660 production ends"
+  title_ja: "S660の生産終了"
   detail_zh: 2021 年 3 月 12 日宣布停產，2022 年 3 月生產結束。
+  detail_en: "End of production was announced on March 12, 2021, and production ended in March 2022."
+  detail_ja: "2021年3月12日に生産終了を発表し、2022年3月に生産を終了。"
   models:
   - honda-s660
   sources:
@@ -108,7 +156,11 @@ events:
 - date: '2022-10-13'
   type: investment
   title_zh: Sony Honda Mobility 正式成立
+  title_en: "Sony Honda Mobility officially founded"
+  title_ja: "ソニー・ホンダモビリティを正式に設立"
   detail_zh: 與 Sony 各出資 50%（2022 年 3 月先宣布合作），品牌為 Afeela；2026 年 3 月宣布取消 Afeela 1 與 SUV 量產。
+  detail_en: "Jointly funded 50% each with Sony (the partnership was first announced in March 2022), with the brand Afeela; in March 2026 it announced the cancellation of the Afeela 1 and SUV production."
+  detail_ja: "ソニーと各50％を出資（2022年3月に先に提携を発表）。ブランドはAfeela。2026年3月にAfeela 1とSUVの量産中止を発表。"
   sources:
   - https://en.wikipedia.org/wiki/Sony_Honda_Mobility
   - https://ja.wikipedia.org/wiki/本田技研工業
@@ -116,14 +168,22 @@ events:
 - date: '2024-03-15'
   type: alliance
   title_zh: 與日產簽署策略夥伴關係研討備忘錄
+  title_en: "Signs a memorandum on studying a strategic partnership with Nissan"
+  title_ja: "日産と戦略的パートナーシップ検討の覚書を締結"
   detail_zh: 針對智能化與電動化時代的策略夥伴關係開始討論；2024 年 8 月 1 日再簽 SDV 基礎技術共同研究協議，三菱汽車隨後加入。
+  detail_en: "Discussions began on a strategic partnership for the age of intelligence and electrification; on August 1, 2024 they signed a joint research agreement on basic SDV technology, and Mitsubishi Motors joined afterwards."
+  detail_ja: "知能化・電動化の時代に向けた戦略的パートナーシップの検討を開始。2024年8月1日にはSDVの基礎技術の共同研究契約を結び、その後三菱自動車が加わった。"
   sources:
   - https://global.honda/en/newsroom/news/2024/c240801aeng.html
   confidence: high
 - date: '2024-12-23'
   type: alliance
   title_zh: 與日產簽署經營統合 MOU
+  title_en: "Signs an MOU on business integration with Nissan"
+  title_ja: "日産と経営統合のMOUを締結"
   detail_zh: 計畫成立共同控股公司，三菱汽車同意加入討論。
+  detail_en: "A plan to form a joint holding company; Mitsubishi Motors agreed to join the discussions."
+  detail_ja: "共同持株会社を設立する計画で、三菱自動車も協議への参加に同意。"
   sources:
   - https://global.honda/en/newsroom/news/2024/c241223ceng.html
   - https://global.nissannews.com/en/releases/241223-02-e
@@ -132,7 +192,11 @@ events:
 - date: '2025-02-13'
   type: split
   title_zh: Honda 與日產終止統合談判
+  title_en: "Honda and Nissan end integration talks"
+  title_ja: "ホンダと日産が統合協議を終了"
   detail_zh: Honda 提議改以股份交換使日產成為子公司，日產拒絕；Honda 執行長排除敵意併購，雙方維持策略夥伴關係。
+  detail_en: "Honda proposed a share exchange to make Nissan a subsidiary, which Nissan refused; Honda's CEO ruled out a hostile takeover, and the two kept their strategic partnership."
+  detail_ja: "ホンダは株式交換で日産を子会社にする案を提示したが、日産は拒否。ホンダのCEOは敵対的買収を否定し、両社は戦略的パートナーシップを維持。"
   sources:
   - https://global.honda/en/newsroom/news/2025/c250213beng.html
   - https://www.irishtimes.com/business/2025/02/13/honda-rules-out-hostile-bid-for-nissan-after-merger-talks-collapse
@@ -140,7 +204,11 @@ events:
 - date: 2026-03
   type: milestone
   title_zh: 取消 0 Series 轎車／SUV 與 Acura RSX 電動車
+  title_en: "Cancels the 0 Series sedan/SUV and the Acura RSX EV"
+  title_ja: "0シリーズのセダン／SUVとアキュラRSX電気自動車を中止"
   detail_zh: 因美國電動車需求與政策環境變化，Honda 取消原訂美國生產的三款電動車，並認列大額減損（報導稱最高約 2.5 兆日圓）。
+  detail_en: "Because of changes in US EV demand and the policy environment, Honda cancelled three EVs that had been planned for US production and booked a large impairment (reports say up to about 2.5 trillion yen)."
+  detail_ja: "米国の電気自動車の需要と政策環境の変化により、ホンダは米国で生産予定だった電気自動車3車種を中止し、多額の減損を計上（最大で約2.5兆円と報じられた）。"
   sources:
   - https://www.carscoops.com/2026/03/honda-acura-ev-strategy-reset/
   - https://paultan.org/2026/03/13/honda-0-saloon-and-0-suv-evs-cancelled-acura-rsx-also-canned-as-automaker-tackles-financial-challenges/
@@ -148,7 +216,11 @@ events:
 - date: '2026-08-31'
   type: alliance
   title_zh: 與日產簽署 SDV 共通 ECU／軟體共同開發協議
+  title_en: "Signs a joint-development agreement with Nissan on common SDV ECU/software"
+  title_ja: "日産とSDV共通ECU／ソフトウェアの共同開発契約を締結"
   detail_zh: 核心 ECU、車載 OS 與中介軟體標準化，2029 會計年度起導入；公告未提及資本關係。
+  detail_en: "Standardizing the core ECU, in-vehicle OS and middleware, to be introduced from fiscal 2029; the announcement does not mention any capital relationship."
+  detail_ja: "コアECU、車載OS、ミドルウェアを標準化し、2029年度から導入。発表では資本関係には触れていない。"
   sources:
   - https://global.honda/en/newsroom/news/2026/c260831beng.html
   confidence: high
