@@ -385,3 +385,38 @@ html[data-skin="retro"][data-theme="dark"] :is(.mc-img, .car-photo img) {
   filter: hue-rotate(180deg) invert(100%) sepia(.22) saturate(.92) contrast(.98);
   -webkit-filter: hue-rotate(180deg) invert(100%) sepia(.22) saturate(.92) contrast(.98);
 }
+
+/* ===== 家族表（誰跟誰有關）===== */
+.family { margin: 1rem 0 1.5rem; }
+.fam-key { border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); padding: .8rem 1rem; margin-bottom: 1rem; }
+.fam-key-h { margin: 0 0 .6rem; font-weight: 700; color: var(--ink); font-size: .95rem; }
+.fam-key dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: .5rem 1.2rem; margin: 0; }
+.fam-key dl > div { display: flex; gap: .55rem; align-items: baseline; }
+.fam-key dt { margin: 0; flex: none; } .fam-key dd { margin: 0; font-size: .84rem; color: #5b6872; line-height: 1.45; }
+.fam-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.fam-panel { --g: #7c7cc7; border: 1px solid var(--line); border-top: 6px solid var(--g); border-radius: var(--radius); background: var(--card); padding: .9rem 1.1rem 1rem; }
+.fam-panel.grp-toyota { --g: #e94b4b; } .fam-panel.grp-nissan { --g: #3b82f6; } .fam-panel.grp-honda { --g: #f2a33a; } .fam-panel.grp-independent { --g: #7c7cc7; }
+.fam-panel h3 { margin: 0; font-size: 1.15rem; color: var(--ink); }
+.fam-tag { margin: .15rem 0 .8rem; font-size: .84rem; color: #5b6872; line-height: 1.5; }
+.fam-parent { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; padding: .55rem .8rem; border: 2px solid var(--g); border-radius: calc(var(--radius) * .7); margin-bottom: .2rem; }
+.fam-name { font-weight: 800; color: var(--ink); font-size: 1.02rem; }
+.fam-name small { margin-left: .45rem; font-weight: 400; font-size: .8rem; color: #6b7883; }
+.fam-name a { color: inherit; border-bottom: 1px dotted currentColor; }
+.fam-tree { list-style: none; margin: 0 0 0 .9rem; padding: 0 0 0 1rem; border-left: 2px solid var(--line); }
+.fam-tree.flat { margin-left: 0; padding-left: 0; border-left: 0; }
+.fam-tree .fam-tree { margin-top: .4rem; margin-left: .3rem; }
+.fam-member { position: relative; padding: .5rem 0 .5rem .1rem; }
+.fam-tree:not(.flat) > .fam-member::before { content: ""; position: absolute; left: -1rem; top: 1.15rem; width: .8rem; border-top: 2px solid var(--line); }
+.fam-line { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .55rem; }
+.fam-note { margin: .15rem 0 0; font-size: .82rem; color: #5b6872; line-height: 1.5; }
+.fam-member.role-retired .fam-name { color: #7a8794; font-weight: 700; }
+.fam-badge { display: inline-block; padding: .08rem .6rem; border-radius: 999px; font-size: .78rem; font-weight: 700; line-height: 1.5; color: #fff; white-space: nowrap; }
+.b-parent { background: #25323d; } .b-brand { background: #2b7bd9; } .b-sub { background: #7a4bd0; } .b-holding { background: #5f6f7c; }
+.b-stake { background: #d9822b; } .b-ally { background: #1e9e6a; } .b-retired { background: #fff; color: #6b7883; border: 1px dashed #9aa6b1; }
+.fam-pct { font-size: .8rem; font-weight: 700; color: #25323d; padding: .06rem .5rem; border: 1px solid #c9d2da; border-radius: 999px; background: #f4f7f9; }
+.fam-pct em { font-style: normal; margin-left: .35rem; color: #b45309; font-weight: 600; }
+@media (max-width: 767px) { .fam-grid { grid-template-columns: 1fr; } .fam-key dl { grid-template-columns: 1fr; } }
+html[data-skin="retro"] :is(.fam-panel, .fam-key) { border: 1px solid var(--ink); border-top-width: 6px; border-top-color: var(--g, var(--ink)); outline: 1px solid var(--line); outline-offset: -5px; background: var(--card); }
+html[data-skin="retro"] .fam-key { border-top-width: 1px; }
+html[data-skin="retro"] :is(.fam-badge, .fam-pct) { border-radius: 2px; }
+html[data-skin="retro"] .fam-pct { background: transparent; border-color: var(--ink); }

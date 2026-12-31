@@ -1,48 +1,30 @@
-{{ $g := site.Data.cars.graph }}
-<figure class="cars-graph">
-<svg viewBox="0 0 {{ $g.width }} {{ $g.height }}" role="img" aria-label="車廠資本與品牌關係圖" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8794"/></marker>
-  </defs>
-  {{ range $g.edges }}
-  <g class="g-edge k-{{ .kind }}">
-    <line x1="{{ .x1 }}" y1="{{ .y1 }}" x2="{{ .x2 }}" y2="{{ .y2 }}" marker-end="url(#arr)"/>
-    <text x="{{ .lx }}" y="{{ .ly }}" class="g-elabel" text-anchor="middle" dominant-baseline="central">{{ .label }}</text>
-  </g>
-  {{ end }}
-  {{ range $g.nodes }}
-  {{ if .url }}<a href="{{ .url }}">{{ end }}
-  <g class="g-node grp-{{ .group }}{{ if .url }} link{{ end }}">
-    <rect x="{{ sub .cx (div .w 2) }}" y="{{ sub .cy (div .h 2) }}" width="{{ .w }}" height="{{ .h }}" rx="10"/>
-    <text x="{{ .cx }}" y="{{ .cy }}" text-anchor="middle" dominant-baseline="central">{{ .label }}</text>
-  </g>
-  {{ if .url }}</a>{{ end }}
-  {{ end }}
-</svg>
-{{ $nodes := dict }}{{ range $g.nodes }}{{ $nodes = merge $nodes (dict .slug .) }}{{ end }}
-{{ $gl := dict "toyota" "豐田集團" "nissan" "日產・三菱聯盟" "honda" "Honda 體系" "independent" "獨立車廠" "external" "其他公司／組織" }}
-<div class="graph-list" aria-label="關係速覽（文字版）">
-  {{ range slice "toyota" "nissan" "honda" "independent" "external" }}
-    {{ $grp := . }}
-    {{ $items := slice }}
-    {{ range $g.edges }}{{ $n := index $nodes .src }}{{ if and $n (eq $n.group $grp) }}{{ $items = $items | append . }}{{ end }}{{ end }}
-    {{ if $items }}
-    <h3 class="gl-h grp-{{ $grp }}">{{ index $gl $grp }}</h3>
-    <ul>
-      {{ range $items }}{{ $a := index $nodes .src }}{{ $b := index $nodes .dst }}
-      <li>{{ with $a.url }}<a href="{{ . }}">{{ $a.label }}</a>{{ else }}{{ $a.label }}{{ end }} → {{ with $b.url }}<a href="{{ . }}">{{ $b.label }}</a>{{ else }}{{ $b.label }}{{ end }}<span class="gl-tag k-{{ .kind }}">{{ .label }}</span></li>
+{{- /* 家族表：直接在每家公司旁標示身分（母公司／自創品牌／子公司／持股提攜…） */ -}}
+{{ $f := site.Data.cars.family }}
+{{ $edges := site.Data.cars.graph.edges }}
+{{ $rels := site.Data.cars.relationships.relations }}
+<div class="family">
+  <div class="fam-key" aria-label="身分說明">
+    <p class="fam-key-h">先看身分標籤：每家公司旁邊的色塊，就是它跟核心公司的關係</p>
+    <dl>
+      {{ range slice "parent" "brand" "sub" "holding" "stake" "ally" "retired" }}
+        {{ if eq . "parent" }}<div><dt><span class="fam-badge b-parent">母公司</span></dt><dd>這個體系的核心公司</dd></div>
+        {{ else }}{{ $r := index $f.roles . }}<div><dt><span class="fam-badge b-{{ . }}">{{ $r.label }}</span></dt><dd>{{ $r.desc }}</dd></div>{{ end }}
       {{ end }}
-    </ul>
-    {{ end }}
+    </dl>
+  </div>
+  <div class="fam-grid">
+  {{ range $f.groups }}
+    <section class="fam-panel grp-{{ .id }}">
+      <h3>{{ .title }}</h3>
+      <p class="fam-tag">{{ .tagline }}</p>
+      {{ with .parent }}
+      <div class="fam-parent"><span class="fam-name"><a href="{{ .url }}">{{ .name }}</a><small>{{ .zh }}</small></span><span class="fam-badge b-parent">母公司</span></div>
+      {{ end }}
+      <ul class="fam-tree{{ if not .parent }} flat{{ end }}">
+        {{ $pslug := "" }}{{ with .parent }}{{ $pslug = .slug }}{{ end }}
+        {{ range .members }}{{ partial "cars/family-member.html" (dict "m" . "parent" $pslug "roles" $f.roles "edges" $edges "rels" $rels) }}{{ end }}
+      </ul>
+    </section>
   {{ end }}
+  </div>
 </div>
-<figcaption class="graph-legend">
-  <span><i class="lg grp-toyota"></i>豐田集團</span>
-  <span><i class="lg grp-nissan"></i>日產・三菱聯盟</span>
-  <span><i class="lg grp-honda"></i>Honda 體系</span>
-  <span><i class="lg grp-independent"></i>獨立車廠（與 Toyota 有持股提攜）</span>
-  <span><i class="lg grp-external"></i>其他公司／組織</span>
-  <span class="lg-line"><svg width="46" height="10"><line x1="0" y1="5" x2="46" y2="5" stroke="#7a8794" stroke-width="2"/></svg>子公司／品牌</span>
-  <span class="lg-line"><svg width="46" height="10"><line x1="0" y1="5" x2="46" y2="5" stroke="#7a8794" stroke-width="2" stroke-dasharray="6 4"/></svg>持股（箭頭指向被持股者，數字＝持股比例）</span>
-</figcaption>
-</figure>

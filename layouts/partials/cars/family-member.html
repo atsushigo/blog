@@ -1,0 +1,18 @@
+{{- /* context: dict "m" 成員, "parent" 預設的持股方, "roles", "edges", "rels" */ -}}
+{{ $m := .m }}{{ $r := index .roles $m.role }}
+{{ $src := $m.from | default .parent }}{{ $dst := $m.to | default $m.slug }}
+{{ $pct := "" }}{{ range .edges }}{{ if and (eq .src $src) (eq .dst $dst) (eq .kind "equity_stake" "owns") }}{{ $pct = .label }}{{ end }}{{ end }}
+{{ $rev := false }}{{ range .rels }}{{ if and (eq .from $src) (eq .to $dst) .review }}{{ $rev = true }}{{ end }}{{ end }}
+<li class="fam-member role-{{ $m.role }}">
+  <div class="fam-line">
+    <span class="fam-name">{{ with $m.url }}<a href="{{ . }}">{{ $m.name }}</a>{{ else }}{{ $m.name }}{{ end }}{{ with $m.zh }}<small>{{ . }}</small>{{ end }}</span>
+    <span class="fam-badge b-{{ $m.role }}" title="{{ $r.desc }}">{{ $r.label }}</span>
+    {{ if $pct }}<span class="fam-pct" title="股份持有比例">{{ $m.pct_label | default "持股" }} {{ $pct }}{{ if $rev }}<em>待核</em>{{ end }}</span>{{ end }}
+  </div>
+  {{ with $m.note }}<p class="fam-note">{{ . }}</p>{{ end }}
+  {{ with $m.children }}
+  <ul class="fam-tree">
+    {{ range . }}{{ partial "cars/family-member.html" (dict "m" . "parent" $m.slug "roles" $.roles "edges" $.edges "rels" $.rels) }}{{ end }}
+  </ul>
+  {{ end }}
+</li>

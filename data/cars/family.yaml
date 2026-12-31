@@ -1,0 +1,55 @@
+# 「誰跟誰有關」家族表的結構（首頁與 /relationships/ 共用）。
+# 比例（%）與「待核」標記會自動從 graph.yaml／relationships.yaml 讀取，這裡只寫身分與一句說明。
+# role：parent 母公司／brand 自創品牌／sub 子公司／holding 控股公司／stake 持股提攜／ally 聯盟夥伴／retired 已停用品牌
+roles:
+  parent:  {label: 母公司,     desc: 這個體系的核心公司}
+  brand:   {label: 自創品牌,   desc: 母公司自己創的品牌，不是另一家公司，也不是分家出去的}
+  sub:     {label: 子公司,     desc: 母公司持有過半或全部股份，是另一家法人，由母公司主導}
+  holding: {label: 控股公司,   desc: 專門用來持有其他公司股份的公司}
+  stake:   {label: 持股提攜,   desc: 只持有少數股份、互相支援，各自獨立經營、有自己的品牌與決策}
+  ally:    {label: 聯盟夥伴,   desc: 互相持股的合作夥伴，各自保有品牌}
+  retired: {label: 已停用品牌, desc: 品牌已經不再販售新車}
+groups:
+- id: toyota
+  title: 豐田集團
+  tagline: 以 Toyota 為核心：自己的品牌、子公司，以及商用車控股公司 ARCHION
+  parent: {slug: toyota, name: Toyota, zh: 豐田汽車, url: /makers/toyota/}
+  members:
+  - {slug: lexus,   name: Lexus,   zh: 雷克薩斯, url: /makers/lexus/,   role: brand, note: 高級品牌，1989 年先在美國推出}
+  - {slug: gr,      name: GR,      zh: GAZOO Racing, url: /makers/gr/,  role: brand, note: 運動與賽車品牌，2017 年成立}
+  - {slug: daihatsu, name: Daihatsu, zh: 大發工業, url: /makers/daihatsu/, role: sub, pct_label: Toyota 持股, note: 專長輕自動車；2016 年起為 Toyota 完全子公司}
+  - slug: archion
+    name: ARCHION
+    zh: 商用車控股公司
+    role: holding
+    from: toyota
+    pct_label: Toyota 持股
+    note: Hino 與三菱 Fuso 的控股公司；Toyota 與 Daimler Truck 各持約 25%
+    children:
+    - {slug: hino,  pct_label: ARCHION 持股, name: Hino,  zh: 日野自動車, url: /makers/hino/, role: sub, from: archion, note: 大型與中型卡車、巴士；2026-04 起歸 ARCHION}
+    - {slug: mitsubishi-fuso, name: 三菱 Fuso, zh: 卡車與巴士, role: sub, from: archion, pct_label: ARCHION 持股}
+  - {slug: scion, name: Scion, zh: 北美年輕客群品牌, url: /makers/scion/, role: retired, note: 2016 年停用}
+- id: nissan
+  title: 日產・三菱聯盟
+  tagline: 以 Nissan 為核心：自己的品牌，加上與 Renault、三菱汽車的聯盟關係
+  parent: {slug: nissan, name: Nissan, zh: 日產汽車, url: /makers/nissan/}
+  members:
+  - {slug: infiniti, name: Infiniti, zh: 無限, url: /makers/infiniti/, role: brand, note: 高級品牌，1989 年在美國創立}
+  - {slug: nismo,    name: Nismo,    zh: 尼斯摩, url: /makers/nismo/,    role: brand, note: 賽車與高性能品牌}
+  - {slug: datsun,   name: Datsun,   zh: 達特桑, url: /makers/datsun/,   role: retired, note: 歷史悠久的小型車品牌}
+  - {slug: mitsubishi-motors, name: Mitsubishi Motors, zh: 三菱汽車, url: /makers/mitsubishi-motors/, role: ally, from: nissan, pct_label: Nissan 持股, note: Nissan 持有其股份；仍保有自己的品牌與車款}
+  - {slug: renault, name: Renault, zh: 法國車廠（外國公司）, role: ally, from: renault, to: nissan, note: 與 Nissan 互相持股，是聯盟的另一端, pct_label: Renault 持有日產}
+- id: honda
+  title: Honda 體系
+  tagline: Honda 自成一個體系，旗下只有 Acura 一個海外高級品牌
+  parent: {slug: honda, name: Honda, zh: 本田技研工業, url: /makers/honda/}
+  members:
+  - {slug: acura, name: Acura, zh: 謳歌, url: /makers/acura/, role: brand, note: 北美高級與性能品牌，1986 年創立}
+- id: independent
+  title: 獨立車廠
+  tagline: Toyota 持有少數股份，但這四家各自獨立經營、有自己的品牌，不是 Toyota 的子公司
+  members:
+  - {slug: subaru, name: Subaru, zh: 速霸陸, url: /makers/subaru/, role: stake, from: toyota, note: 互相持股, pct_label: Toyota 持股}
+  - {slug: mazda,  name: Mazda,  zh: 馬自達, url: /makers/mazda/,  role: stake, from: toyota, note: 互相持股, pct_label: Toyota 持股}
+  - {slug: suzuki, name: Suzuki, zh: 鈴木,   url: /makers/suzuki/, role: stake, from: toyota, note: 互相持股, pct_label: Toyota 持股}
+  - {slug: isuzu,  name: Isuzu,  zh: 五十鈴, url: /makers/isuzu/,  role: stake, from: toyota, note: 以卡車與商用車為主, pct_label: Toyota 持股}

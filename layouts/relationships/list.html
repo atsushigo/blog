@@ -2,16 +2,16 @@
 {{ define "main" }}
 <div class="container cars-page nav-pad" role="main">
   <h1 class="page-title">{{ .Title }}</h1>
-  <p class="lead-text">{{ .Params.description }}。點車廠名稱可進入詳細頁；虛線是持股，實線是子公司或品牌。</p>
+  <p class="lead-text">{{ .Params.description }}。每家公司旁邊的色塊標出它的身分；點車廠名稱可進入詳細頁。</p>
   {{ partial "cars/graph.html" . }}
 
   <section class="cars-section">
-    <h2>怎麼看這張圖</h2>
+    <h2>最容易搞混的幾件事</h2>
     <ul class="howto">
-      <li><b>子公司</b>：Toyota 持有 Daihatsu 100%，完全子公司。</li>
-      <li><b>品牌</b>：Lexus、GR 是 Toyota 自創的品牌，不是分家出去的公司。</li>
-      <li><b>持股提攜</b>：Subaru、Mazda、Suzuki、Isuzu 與 Toyota 只是互相持股，各自獨立經營。</li>
-      <li><b>聯盟</b>：日產與 Renault 互相持股，日產另持有三菱汽車的股份。</li>
+      <li><b>品牌 ≠ 子公司</b>：Lexus、GR 是 Toyota 自己創的品牌，並不是另一家公司；Daihatsu 才是子公司（Toyota 持股 100%），是獨立的法人。</li>
+      <li><b>Hino 現在不直接隸屬 Toyota</b>：Hino 屬於商用車控股公司 ARCHION，Toyota 只透過持有 ARCHION 約 25% 與它有關。</li>
+      <li><b>有持股 ≠ 是子公司</b>：Subaru、Mazda、Suzuki、Isuzu 與 Toyota 只是少數持股、互相提攜，各自獨立經營。</li>
+      <li><b>聯盟</b>：Nissan 與 Renault 互相持股；Nissan 另持有 Mitsubishi Motors 的股份，三家各自保有品牌。</li>
     </ul>
   </section>
 
