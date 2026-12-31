@@ -386,3 +386,11 @@
   translation: 'Starts with 5 (or 7): small passenger car (5-number)'
 - id: pl_k58
   translation: 'Starts with 58: kei passenger car (yellow plate)'
+- id: f_view
+  translation: View
+- id: v_grid
+  translation: Cards
+- id: v_compact
+  translation: Compact
+- id: v_list
+  translation: List

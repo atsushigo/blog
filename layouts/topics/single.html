@@ -12,7 +12,14 @@
   {{ range site.RegularPages }}{{ if and (eq .Section "models") (in $segs .Params.segment) }}{{ $models = $models | append . }}{{ end }}{{ end }}
   <section class="cars-section">
     <h2>{{ i18n "tp_models" }} <small class="muted">（{{ i18n "n_models" (dict "n" (len $models)) }}）</small></h2>
+    {{ if gt (len $segs) 1 }}
+      {{ range $segs }}{{ $sg := . }}{{ $sub := where $models "Params.segment" $sg }}{{ if $sub }}
+      <h3 class="tp-sub">{{ i18n (printf "seg_%s" $sg) }} <small class="muted">（{{ i18n "n_models" (dict "n" (len $sub)) }}）</small></h3>
+      <div class="model-grid">{{ range $sub.ByParam "debut" }}{{ partial "cars/model-card.html" . }}{{ end }}</div>
+      {{ end }}{{ end }}
+    {{ else }}
     <div class="model-grid">{{ range $models.ByParam "debut" }}{{ partial "cars/model-card.html" . }}{{ end }}</div>
+    {{ end }}
   </section>
   {{ end }}
 

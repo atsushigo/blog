@@ -386,3 +386,11 @@
   translation: '5（または7）で始まる：小型乗用車（5ナンバー）'
 - id: pl_k58
   translation: '58で始まる：軽乗用車（黄色いナンバー）'
+- id: f_view
+  translation: 表示
+- id: v_grid
+  translation: カード
+- id: v_compact
+  translation: コンパクト
+- id: v_list
+  translation: リスト

@@ -596,3 +596,58 @@ html[data-skin="retro"][data-theme="dark"] :is(.tfig img, .tstrip img, .tc-img) 
 .topic-card .tc-plates .plate + .plate { display: none; }
 .topic-page .topic-card .tc-thumb { aspect-ratio: 3 / 1; }
 @media (max-width: 640px) { .topic-card .tc-thumb { margin: -.7rem -.85rem .5rem; aspect-ratio: 16 / 7; } .topic-page .topic-card .tc-thumb { aspect-ratio: 16 / 7; } }
+
+/* ===== 車款列表：顯示方式（卡片／緊湊／清單）與專題頁分組小標 ===== */
+.fb-meta { display: flex; align-items: center; justify-content: space-between; gap: .6rem; flex-wrap: wrap; margin: .2rem 0 .1rem; }
+.fb-meta #model-count { margin: 0; }
+.view-switch { display: inline-flex; align-items: center; gap: .25rem; }
+.view-switch .vs-label { font-size: .78rem; font-weight: 700; color: #6b7883; letter-spacing: .08em; margin-right: .2rem; }
+.view-switch button { display: inline-flex; align-items: center; gap: .3rem; border: 1px solid #d5dce2; background: var(--card); color: #44525e; border-radius: 999px; padding: .12rem .7rem .12rem .55rem; font-size: .82rem; cursor: pointer; }
+.view-switch button svg { width: .95rem; height: .95rem; fill: currentColor; flex: none; }
+.view-switch button:hover { border-color: var(--accent); }
+.view-switch button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+html[data-skin="retro"] .view-switch button { border-radius: 0; border-color: var(--ink); background: transparent; color: var(--ink); }
+html[data-skin="retro"] .view-switch button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.tp-sub { font-size: 1.05rem; margin: 1.1rem 0 .5rem; }
+
+/* 緊湊：縮小卡片，只留照片、名稱、年份 */
+#model-groups.v-compact .model-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .55rem; }
+#model-groups.v-compact .model-card { padding: .45rem .55rem .55rem; }
+#model-groups.v-compact .model-card .mc-ph { width: calc(100% + 1.1rem); margin: -.45rem -.55rem .4rem; }
+#model-groups.v-compact .model-card .mc-ja, #model-groups.v-compact .model-card .mc-why { display: none; }
+#model-groups.v-compact .model-card .mc-name { font-size: .88rem; line-height: 1.25; }
+#model-groups.v-compact .model-card .mc-meta { font-size: .72rem; }
+#model-groups.v-compact .model-card .mc-top { gap: .2rem; }
+#model-groups.v-compact .model-card .mc-top .seg, #model-groups.v-compact .model-card .mc-top .era-tag { font-size: .68rem; padding: 0 .35rem; }
+#model-groups.v-compact .model-card .mc-top::after { display: none; }
+
+/* 清單：一款一列，左邊小縮圖，方便快速掃過 */
+#model-groups.v-list .model-grid { display: block; }
+#model-groups.v-list .model-card { display: grid; grid-template-columns: 84px 13rem 9.5rem minmax(0, 1fr); grid-template-areas: "ph name top why" "ph ja meta why"; column-gap: .9rem; row-gap: .05rem; align-items: center; padding: .4rem .7rem .4rem .4rem; margin-bottom: .4rem; }
+#model-groups.v-list .model-card:hover { transform: none; }
+#model-groups.v-list .model-card .mc-ph { grid-area: ph; width: 84px; margin: 0; aspect-ratio: 5 / 3; border-radius: 4px; }
+#model-groups.v-list .model-card .mc-top { grid-area: top; }
+#model-groups.v-list .model-card .mc-top::after { display: none; }
+#model-groups.v-list .model-card .mc-name { grid-area: name; align-self: end; }
+#model-groups.v-list .model-card .mc-ja { grid-area: ja; align-self: start; }
+#model-groups.v-list .model-card .mc-meta { grid-area: meta; }
+#model-groups.v-list .model-card .mc-why { grid-area: why; margin: 0; font-size: .84rem; }
+@media (max-width: 900px) {
+  #model-groups.v-list .model-card { grid-template-columns: 76px minmax(0, 1fr) minmax(0, 8rem); grid-template-areas: "ph name top" "ph ja meta" "ph why why"; }
+}
+@media (max-width: 640px) {
+  .view-switch .vs-label { display: none; }
+  .view-switch button { padding: .12rem .55rem; }
+  .view-switch button span { display: none; }
+  .view-switch button svg { width: 1.05rem; height: 1.05rem; }
+  #model-groups.v-compact .model-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; }
+  #model-groups.v-compact .model-card { padding: .35rem .4rem .45rem; }
+  #model-groups.v-compact .model-card .mc-ph { width: calc(100% + .8rem); margin: -.35rem -.4rem .3rem; }
+  #model-groups.v-compact .model-card .mc-name { font-size: .78rem; }
+  #model-groups.v-compact .model-card .mc-top { display: none; }
+  #model-groups.v-list .model-card { grid-template-columns: 70px minmax(0, 1fr); grid-template-areas: "ph name" "ph meta"; column-gap: .65rem; padding: .35rem .5rem .35rem .35rem; margin-bottom: .3rem; }
+  #model-groups.v-list .model-card .mc-ph { width: 70px; }
+  #model-groups.v-list .model-card .mc-top, #model-groups.v-list .model-card .mc-ja, #model-groups.v-list .model-card .mc-why { display: none; }
+  #model-groups.v-list .model-card .mc-name { align-self: end; font-size: .92rem; }
+  #model-groups.v-list .model-card .mc-meta { align-self: start; }
+}

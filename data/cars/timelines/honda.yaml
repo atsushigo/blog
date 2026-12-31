@@ -224,3 +224,58 @@ events:
   sources:
   - https://global.honda/en/newsroom/news/2026/c260831beng.html
   confidence: high
+- date: 1977-07
+  type: model_launch
+  title_zh: "Acty 輕型卡車上市，Honda 的中置引擎輕卡"
+  title_en: "Acty kei truck launched, Honda's mid-engine kei truck"
+  title_ja: "アクティ発売、ホンダのミッドシップ軽トラック"
+  detail_zh: "接替 T360、TN360 等 Honda 輕型卡車；採中置引擎後輪驅動，1979-11 加入廂型車。"
+  detail_en: "It succeeded the T360 and TN360 as Honda's kei truck, with a mid-engine, rear-drive layout; the van joined in November 1979."
+  detail_ja: "T360、TN360などに続くホンダの軽トラックで、ミッドシップ後輪駆動。1979年11月にバンが加わった。"
+  models:
+  - honda-acty
+  sources:
+  - https://ja.wikipedia.org/wiki/ホンダ・アクティ
+  confidence: high
+- date: 1999-06
+  type: model_launch
+  title_zh: "以 Acty 廂型車為底的 Vamos 登場"
+  title_en: "Vamos launched on the Acty van"
+  title_ja: "アクティバンをベースにしたバモス登場"
+  detail_zh: "「Vamos」之名在 1999-06 復活，成為 Acty 廂型車的乘用版，之後 18 年沒有全面改款。"
+  detail_en: "The Vamos name was revived in June 1999 for the passenger version of the Acty van, and the car went 18 years without a full redesign."
+  detail_ja: "1999年6月に「バモス」の名が復活し、アクティバンの乗用版として18年以上フルモデルチェンジなしで販売された。"
+  models:
+  - honda-vamos
+  sources:
+  - https://ja.wikipedia.org/wiki/ホンダ・バモス
+  confidence: high
+- date: 2018-07
+  type: model_launch
+  title_zh: "N-VAN 上市，接替 Acty 廂型車與 Vamos"
+  title_en: "N-VAN launched, replacing the Acty van and Vamos"
+  title_ja: "N-VAN発売、アクティバン／バモスの後継"
+  detail_zh: "N 系列第 5 款、第一款商用車；前驅平台、側門無中柱。Acty 廂型車（38 年 8 個月）與 Vamos 隨之退場。"
+  detail_en: "The fifth N-series model and the first commercial one, with a front-drive platform and no centre pillar on the side door. The Acty van (38 years 8 months) and the Vamos ended with it."
+  detail_ja: "Nシリーズ第5弾で初の商用車。FFプラットフォームでセンターピラーを内蔵した側面ドアを持つ。約38年8か月続いたアクティバンとバモスは姿を消した。"
+  models:
+  - honda-n-van
+  - honda-acty
+  - honda-vamos
+  sources:
+  - https://ja.wikipedia.org/wiki/ホンダ・N-VAN
+  - https://ja.wikipedia.org/wiki/ホンダ・アクティ
+  confidence: high
+- date: 2021-04
+  type: exit
+  title_zh: "Acty 卡車停產，Honda 退出輕型卡車市場"
+  title_en: "Acty truck production ends, Honda leaves the kei truck market"
+  title_ja: "アクティトラック生産終了、ホンダは軽トラック市場から撤退"
+  detail_zh: "以約 43 年 9 個月的歷史結束。據記載，原因包括無法負擔次世代的開發費用，而競爭對手 Suzuki、Daihatsu 的車款持續更新。"
+  detail_en: "After about 43 years and 9 months the truck ended; reasons recorded include being unable to fund a next-generation development, while rivals Suzuki and Daihatsu kept updating theirs."
+  detail_ja: "約43年9か月の歴史に幕。次期型の開発予算を賄えないことなどから、スズキやダイハツのモデルが更新を続ける中で終了した。"
+  models:
+  - honda-acty
+  sources:
+  - https://ja.wikipedia.org/wiki/ホンダ・アクティ
+  confidence: high

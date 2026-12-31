@@ -27,7 +27,15 @@
         {{ range (site.GetPage "/makers").RegularPages.ByWeight }}{{ $ms := where $models "Params.maker" .Params.slug }}{{ if $ms }}<button type="button" data-value="{{ .Params.slug }}" data-label="{{ replaceRE "（.*）" "" (partial "cars/mname.html" .Params.slug) }}">{{ replaceRE "（.*）" "" (partial "cars/mname.html" .Params.slug) }} <i>{{ len $ms }}</i></button>{{ end }}{{ end }}
       </div>
     </div>
-    <p id="model-count" class="muted" data-tpl="{{ i18n "f_show" (dict "a" "{a}" "b" "{b}") }}"></p>
+    <div class="fb-meta">
+      <p id="model-count" class="muted" data-tpl="{{ i18n "f_show" (dict "a" "{a}" "b" "{b}") }}"></p>
+      <div class="view-switch" id="view-switch" role="group" aria-label="{{ i18n "f_view" }}">
+        <span class="vs-label">{{ i18n "f_view" }}</span>
+        <button type="button" data-view="grid" aria-pressed="true" title="{{ i18n "v_grid" }}"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="1.5" width="5.5" height="5.5" rx="1"/><rect x="9" y="1.5" width="5.5" height="5.5" rx="1"/><rect x="1.5" y="9" width="5.5" height="5.5" rx="1"/><rect x="9" y="9" width="5.5" height="5.5" rx="1"/></svg><span>{{ i18n "v_grid" }}</span></button>
+        <button type="button" data-view="compact" aria-pressed="false" title="{{ i18n "v_compact" }}"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1" y="1" width="3.4" height="3.4" rx=".7"/><rect x="6.3" y="1" width="3.4" height="3.4" rx=".7"/><rect x="11.6" y="1" width="3.4" height="3.4" rx=".7"/><rect x="1" y="6.3" width="3.4" height="3.4" rx=".7"/><rect x="6.3" y="6.3" width="3.4" height="3.4" rx=".7"/><rect x="11.6" y="6.3" width="3.4" height="3.4" rx=".7"/><rect x="1" y="11.6" width="3.4" height="3.4" rx=".7"/><rect x="6.3" y="11.6" width="3.4" height="3.4" rx=".7"/><rect x="11.6" y="11.6" width="3.4" height="3.4" rx=".7"/></svg><span>{{ i18n "v_compact" }}</span></button>
+        <button type="button" data-view="list" aria-pressed="false" title="{{ i18n "v_list" }}"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1" y="2" width="3" height="3" rx=".7"/><rect x="5.8" y="2.6" width="9.2" height="1.8" rx=".9"/><rect x="1" y="6.5" width="3" height="3" rx=".7"/><rect x="5.8" y="7.1" width="9.2" height="1.8" rx=".9"/><rect x="1" y="11" width="3" height="3" rx=".7"/><rect x="5.8" y="11.6" width="9.2" height="1.8" rx=".9"/></svg><span>{{ i18n "v_list" }}</span></button>
+      </div>
+    </div>
   </div>
 
   <div id="model-groups">
@@ -90,6 +98,17 @@
       setBar(k, b.dataset.value); apply();
     });
   });
+  // 顯示方式：卡片／緊湊／清單（記在瀏覽器，下次進來沿用）
+  var grp = document.getElementById('model-groups'), vsw = document.getElementById('view-switch'), VIEWS = ['grid', 'compact', 'list'];
+  function setView(v, save) {
+    if (VIEWS.indexOf(v) < 0) v = 'grid';
+    VIEWS.forEach(function (x) { grp.classList.toggle('v-' + x, x === v); });
+    vsw.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.view === v); });
+    if (save) { try { localStorage.setItem('modelView', v); } catch (e) {} }
+  }
+  vsw.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setView(b.dataset.view, true); });
+  var sv = null; try { sv = localStorage.getItem('modelView'); } catch (e) {}
+  setView(new URLSearchParams(location.search).get('v') || sv || 'grid', false);
   var qEl = document.getElementById('mq');
   qEl.addEventListener('input', function (e) { st.q = e.target.value.trim().toLowerCase(); apply(); });
   // 網址帶條件進來（例如 /models/?maker=toyota）就直接套用，也方便分享

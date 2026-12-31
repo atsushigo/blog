@@ -255,3 +255,30 @@ events:
   - https://en.wikipedia.org/wiki/Mazda_MX-30
   - https://en.wikipedia.org/wiki/Mazda
   confidence: medium
+- date: 1966-05
+  type: model_launch
+  title_zh: "Bongo 上市"
+  title_en: "Bongo launched"
+  title_ja: "ボンゴ発売"
+  detail_zh: "後置引擎、後輪驅動的小型廂型車，當時暢銷，使「Bongo 車」一度成為一廂車的通稱。"
+  detail_en: "A rear-engine, rear-drive small van that sold well and made \"Bongo car\" a common term for one-box vans."
+  detail_ja: "リアエンジン後輪駆動の小型ワンボックスで、当時のベストセラー。「ボンゴ車」がワンボックスカーの通称になるほど浸透した。"
+  models:
+  - mazda-bongo
+  sources:
+  - https://ja.wikipedia.org/wiki/マツダ・ボンゴ
+  confidence: high
+- date: 2020-09
+  type: milestone
+  title_zh: "第五代 Bongo 改為 Daihatsu 的 OEM，Mazda 退出商用車自行開發"
+  title_en: "Fifth-generation Bongo becomes a Daihatsu OEM, ending Mazda's own commercial vehicle development"
+  title_ja: "5代目ボンゴはダイハツのOEMに、マツダは商用車の自社開発から撤退"
+  detail_zh: "2020-07 發表、09-11 發售，基礎是印尼製 Daihatsu Gran Max，與 Toyota Town Ace 為兄弟車；這是 Mazda 在日本第一次從 Daihatsu 取得 OEM。"
+  detail_en: "Announced in July 2020 and on sale on 11 September, it is based on the Indonesian-built Daihatsu Gran Max and is a sibling of the Toyota Town Ace; it was the first time Mazda took OEM supply from Daihatsu in Japan."
+  detail_ja: "2020年7月発表、9月11日発売。インドネシア製ダイハツ・グランマックスがベースで、トヨタ・タウンエースと兄弟車。マツダが国内向けにダイハツからOEM供給を受けるのは初めて。"
+  models:
+  - mazda-bongo
+  - toyota-town-ace
+  sources:
+  - https://ja.wikipedia.org/wiki/マツダ・ボンゴ
+  confidence: high

@@ -386,3 +386,11 @@
   translation: '開頭 5（或 7）：小型乘用車（5ナンバー）'
 - id: pl_k58
   translation: '58 開頭：軽乘用車（黃牌）'
+- id: f_view
+  translation: 顯示方式
+- id: v_grid
+  translation: 卡片
+- id: v_compact
+  translation: 緊湊
+- id: v_list
+  translation: 清單

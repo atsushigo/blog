@@ -323,3 +323,59 @@ events:
   - https://global.toyota/en/newsroom/corporate/43951723.html
   - https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-completes-integration-of-its-subsidiary-mitsubishi-fuso-into-new-archion-corporation-53420564
   confidence: high
+- date: 1976-10
+  type: model_launch
+  title_zh: "Town Ace 上市"
+  title_en: "Town Ace launched"
+  title_ja: "タウンエース発売"
+  detail_zh: "以 Corolla 零件做成的小型商用／乘用廂型車，定位在 Light Ace 與 HiAce 之間；之後也有卡車版。"
+  detail_en: "A small commercial and passenger van built with Corolla components, positioned between the Light Ace and the HiAce; a truck version followed."
+  detail_ja: "カローラのコンポーネントを使った小型商用・乗用バンで、ライトエースとハイエースの間に位置づけられた。のちにトラックも追加。"
+  models:
+  - toyota-town-ace
+  sources:
+  - https://ja.wikipedia.org/wiki/トヨタ・タウンエース
+  confidence: high
+- date: 2002-07
+  type: model_launch
+  title_zh: "Probox／Succeed 上市"
+  title_en: "Probox and Succeed launched"
+  title_ja: "プロボックス／サクシード発売"
+  detail_zh: "2002-07-02 發表，接替 Corolla Van／Sprinter Van 與 Caldina Van，以商用廂型車為專用設計。"
+  detail_en: "Announced on 2 July 2002 to replace the Corolla Van, Sprinter Van and Caldina Van, as a purpose-designed commercial van."
+  detail_ja: "2002年7月2日発表。カローラバン／スプリンターバンとカルディナバンの後継として、商用バン専用設計で開発された。"
+  models:
+  - toyota-probox
+  sources:
+  - https://ja.wikipedia.org/wiki/トヨタ・プロボックス
+  confidence: high
+- date: 2018-06
+  type: alliance
+  title_zh: "Probox／Succeed 開始以 Familia Van 之名 OEM 給 Mazda"
+  title_en: "Probox and Succeed start going to Mazda as the Familia Van"
+  title_ja: "プロボックス／サクシードがファミリアバンとしてマツダにOEM供給開始"
+  detail_zh: "2018-06-21 起，Mazda 的 Familia Van 改由 Toyota 供應，取代原本 Nissan AD 的 OEM。"
+  detail_en: "From 21 June 2018 Mazda's Familia Van was supplied by Toyota, replacing the earlier OEM supply from the Nissan AD."
+  detail_ja: "2018年6月21日から、マツダ・ファミリアバンは日産ADに代わりトヨタのプロボックス／サクシードのOEMとなった。"
+  models:
+  - toyota-probox
+  - nissan-ad
+  sources:
+  - https://ja.wikipedia.org/wiki/トヨタ・プロボックス
+  - https://ja.wikipedia.org/wiki/日産・AD
+  confidence: high
+- date: 2020-06
+  type: milestone
+  title_zh: "Town Ace 小改款，Light Ace 併入，Daihatsu Gran Max 與 Mazda Bongo 成為兄弟車"
+  title_en: "Town Ace updated, Light Ace folded in, and the Daihatsu Gran Max and Mazda Bongo become siblings"
+  title_ja: "タウンエース改良、ライトエース統合、グランマックス／ボンゴと兄弟車に"
+  detail_zh: "2020-06-22 發表（9 月發售）；兄弟車 Light Ace 停售，同日 Daihatsu 發表 Gran Max 日本版，Mazda Bongo 也在 9 月改為同一款車的 OEM。"
+  detail_en: "Announced on 22 June 2020 (on sale September), the sister model Light Ace was dropped and Daihatsu announced a Japanese Gran Max the same day; the Mazda Bongo became an OEM of the same vehicle in September."
+  detail_ja: "2020年6月22日発表（9月発売）。ライトエースの販売を終了してタウンエースに一本化し、同日ダイハツがグランマックスの日本向けを発表。9月にはマツダ・ボンゴも同じ車のOEMとなった。"
+  models:
+  - toyota-town-ace
+  - mazda-bongo
+  sources:
+  - https://ja.wikipedia.org/wiki/トヨタ・タウンエース
+  - https://ja.wikipedia.org/wiki/マツダ・ボンゴ
+  confidence: high

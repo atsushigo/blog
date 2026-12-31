@@ -279,3 +279,70 @@ events:
   sources:
   - https://global.honda/en/newsroom/news/2026/c260831beng.html
   confidence: high
+- date: 1973-02
+  type: model_launch
+  title_zh: "Caravan 上市"
+  title_en: "Caravan launched"
+  title_ja: "キャラバン発売"
+  detail_zh: "初代 E20 發表，有廂型車、9 人座 Coach 與 15 人座小巴；1976 年起有姊妹車 Homy，長年與 HiAce 對打。"
+  detail_en: "The first-generation E20 came as a van, a nine-seat coach and a 15-seat microbus; the sister Homy followed in 1976, and the Caravan has long competed with the HiAce."
+  detail_ja: "初代E20を発表。バン、9人乗りコーチ、15人乗りマイクロバスを設定。1976年から姉妹車ホーミーも加わり、長年ハイエースと競合してきた。"
+  models:
+  - nissan-caravan
+  sources:
+  - https://ja.wikipedia.org/wiki/日産・キャラバン
+  confidence: high
+- date: 1982-02
+  type: model_launch
+  title_zh: "Atlas 上市"
+  title_en: "Atlas launched"
+  title_ja: "アトラス発売"
+  detail_zh: "F22 型 Atlas 100／150 接替 Cabstar 與 Homer。"
+  detail_en: "The F22-series Atlas 100/150 replaced the Cabstar and Homer."
+  detail_ja: "F22系アトラス100／150がキャブスターとホーマーの後継として登場。"
+  models:
+  - nissan-atlas
+  sources:
+  - https://ja.wikipedia.org/wiki/日産・アトラス
+  confidence: high
+- date: 2009-05
+  type: model_launch
+  title_zh: "NV200 Vanette 上市"
+  title_en: "NV200 Vanette launched"
+  title_ja: "NV200バネット発売"
+  detail_zh: "2009-05-21 在日本發售；以 2007 年東京車展概念車 NV200 為基礎的全球車款，Vanette 系列第 5 代。"
+  detail_en: "On sale in Japan from 21 May 2009, a global model based on the NV200 concept shown at the 2007 Tokyo Motor Show and the fifth Vanette."
+  detail_ja: "2009年5月21日に国内発売。2007年の東京モーターショーのコンセプトカー「NV200」をベースにした世界戦略車で、バネットシリーズ5代目。"
+  models:
+  - nissan-nv200
+  sources:
+  - https://ja.wikipedia.org/wiki/日産・NV200バネット
+  confidence: high
+- date: 2021-06
+  type: exit
+  title_zh: "Atlas 汽油版停產，Nissan 結束國內自製卡車"
+  title_en: "Petrol Atlas ends, and Nissan stops building trucks in Japan"
+  title_ja: "アトラス ガソリン生産終了、日産は国内でのトラック自社生産から撤退"
+  detail_zh: "委託日產車體生產的 Atlas 汽油版 2021-06 停產，結束 1935 年起 86 年的自製卡車；之後 Atlas 全部改為 Isuzu Elf 的 OEM。"
+  detail_en: "The petrol Atlas, built by Nissan Shatai, ended in June 2021, closing 86 years of in-house truck production since 1935; the Atlas is now entirely an OEM of the Isuzu Elf."
+  detail_ja: "日産車体が製造していた「アトラス ガソリン」が2021年6月に生産終了し、1935年から86年続いた自社製トラックに幕。以後のアトラスはいすゞ・エルフのOEMとなった。"
+  models:
+  - nissan-atlas
+  - isuzu-elf
+  sources:
+  - https://ja.wikipedia.org/wiki/日産・アトラス
+  confidence: high
+- date: 2025-12
+  type: exit
+  title_zh: "AD 停產"
+  title_en: "AD production ends"
+  title_ja: "AD生産終了"
+  detail_zh: "2025-12-26 停產，2026-07 終售；Nissan 結束國內 92 年的 bonnet van 生產，之後由 NV200 Vanette 與 Clipper Van 接手。"
+  detail_en: "Production ended on 26 December 2025 and sales in July 2026, closing Nissan's 92 years of bonnet-van production in Japan; the NV200 Vanette and Clipper Van take over."
+  detail_ja: "2025年12月26日に生産終了、2026年7月に販売終了。日産は国内で92年続いたボンネットバンの製造から撤退し、NV200バネットとクリッパーバンがその役割を担う。"
+  models:
+  - nissan-ad
+  - nissan-nv200
+  sources:
+  - https://ja.wikipedia.org/wiki/日産・AD
+  confidence: high

@@ -307,3 +307,31 @@ events:
   - https://www.webcg.net/articles/-/54717
   - https://ja.wikipedia.org/wiki/ダイハツ工業
   confidence: medium
+- date: 1981-04
+  type: model_launch
+  title_zh: "Atrai 上市（Hijet Atrai）"
+  title_en: "Atrai launched as the Hijet Atrai"
+  title_ja: "アトレー発売（ハイゼット・アトレー）"
+  detail_zh: "與第 5 代 Hijet 同時登場的乘用版輕型一廂車，1983 年起去掉 Hijet 的冠名。"
+  detail_en: "A passenger-oriented kei one-box car launched with the fifth-generation Hijet; the Hijet prefix was dropped from 1983."
+  detail_ja: "5代目ハイゼットと同時に登場した乗用向けの軽ワンボックス。1983年からハイゼットの冠名が外れた。"
+  models:
+  - daihatsu-atrai
+  - daihatsu-hijet
+  sources:
+  - https://ja.wikipedia.org/wiki/ダイハツ・アトレー
+  confidence: high
+- date: 2021-12
+  type: model_launch
+  title_zh: "第六代 Atrai 上市，改以輕貨車登錄"
+  title_en: "Sixth-generation Atrai launched, registered as a commercial vehicle"
+  title_ja: "6代目アトレー発売、貨物車扱いに"
+  detail_zh: "與 Hijet Cargo 共用車體與型式；原本的乘用旅行車路線改為貨車（4 號牌）登錄。"
+  detail_en: "It shares its body and model codes with the Hijet Cargo, and moved from passenger-car registration to commercial (4-plate) registration."
+  detail_ja: "ハイゼットカーゴと車体・型式を共用。乗用登録から貨物車（4ナンバー）扱いに変わった。"
+  models:
+  - daihatsu-atrai
+  - daihatsu-hijet
+  sources:
+  - https://ja.wikipedia.org/wiki/ダイハツ・アトレー
+  confidence: high
