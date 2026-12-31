@@ -1,0 +1,8 @@
+{
+  "name": "tokyo-techo",
+  "private": true,
+  "description": "Hugo site. This file only pins the Node.js version used by the Vercel build image.",
+  "engines": {
+    "node": "26.x"
+  }
+}
