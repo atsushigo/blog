@@ -7,17 +7,32 @@
   "buildCommand": "if [ \"$VERCEL_ENV\" = \"production\" ]; then hugo --gc --minify; else hugo --gc --minify -b \"https://$VERCEL_URL/\"; fi",
   "redirects": [
     {
-      "source": "/post/:path*",
+      "source": "/post",
       "destination": "/makers/",
       "permanent": false
     },
     {
-      "source": "/notes/:path*",
+      "source": "/post/(.*)",
       "destination": "/makers/",
       "permanent": false
     },
     {
-      "source": "/collections/:path*",
+      "source": "/notes",
+      "destination": "/makers/",
+      "permanent": false
+    },
+    {
+      "source": "/notes/(.*)",
+      "destination": "/makers/",
+      "permanent": false
+    },
+    {
+      "source": "/collections",
+      "destination": "/makers/",
+      "permanent": false
+    },
+    {
+      "source": "/collections/(.*)",
       "destination": "/makers/",
       "permanent": false
     }
