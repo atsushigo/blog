@@ -1,6 +1,7 @@
 ---
 title: 'HV, PHEV, EV and e-POWER: what''s the difference'
 slug: powertrains
+cover: nissan-leaf
 weight: 4
 group: 制度與名詞
 description: 'Japanese cars use many powertrain terms; this page sums them up in one table.'
@@ -28,6 +29,8 @@ Japanese car ads often use terms like HV, mild hybrid (マイルドハイブリ�
 | Series (e-POWER) | **The engine only generates electricity**; the wheels are driven entirely by the motor, so it drives like an EV | Nissan Note e-POWER |
 | Plug-in hybrid (PHEV) | Can be **plugged in to charge**; runs mostly on electricity while the battery lasts, using less fuel | Mitsubishi Outlander |
 | Battery electric (EV/BEV) | No engine, only a battery and motor | Nissan Leaf, Subaru Solterra |
+
+{{< tstrip models="toyota-prius,nissan-note,nissan-leaf" labels="Strong hybrid (HV)|Series hybrid (e-POWER)|Battery electric (EV)" >}}
 
 ## Two quick reminders
 

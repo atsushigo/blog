@@ -1,0 +1,10 @@
+{{- /* 專題頁側邊照片（圖文左右排）。用法：{{< tfig model="toyota-alphard" side="right" cap="說明文字（可省略，省略則用該車款照片的說明）" >}} */ -}}
+{{- $slug := .Get "model" -}}
+{{- with site.GetPage (printf "/models/%s" $slug) -}}
+{{- $side := "right" -}}{{- with $.Get "side" -}}{{- $side = . -}}{{- end -}}
+{{- $cap := $.Get "cap" | default (partial "cars/t.html" (dict "o" .Params "k" "image_caption")) -}}
+<figure class="tfig {{ $side }}">
+  <img src="/img/cars/thumbs/{{ $slug }}.webp" srcset="/img/cars/thumbs/{{ $slug }}.webp 480w, {{ .Params.image }} 800w" sizes="(min-width: 700px) 300px, 100vw" width="480" height="288" alt="{{ $cap }}" loading="lazy" decoding="async">
+  <figcaption><span class="cp-cap">{{ $cap }}</span>{{ partial "cars/photo-credit.html" . }}</figcaption>
+</figure>
+{{- end -}}

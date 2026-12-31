@@ -352,3 +352,37 @@
   translation: 不祥事
 - id: ev_exit
   translation: 撤退
+- id: pl_a
+  translation: '普通・小型車｜自家用（白地・緑文字）'
+- id: pl_b
+  translation: '普通・小型車｜事業用（緑地・白文字）'
+- id: pl_c
+  translation: '軽自動車｜自家用（黄地・黒文字）'
+- id: pl_d
+  translation: '軽自動車｜事業用（黒地・黄文字）'
+- id: pl_orig
+  translation: 'イメージ図（本サイトで作図。番号は架空）。実際の書体や細部は運輸支局が交付するナンバーによります。'
+- id: pl_anat_aria
+  translation: 'ナンバープレートの4つの要素：地名、分類番号、ひらがな、一連指定番号'
+- id: pl_l1_t
+  translation: '地名：'
+- id: pl_l1_d
+  translation: '車を登録した運輸支局の名前（品川、名古屋、大阪など）。'
+- id: pl_l2_t
+  translation: '分類番号：'
+- id: pl_l2_d
+  translation: '3桁の数字で、先頭の数字が車の区分を表します。「5ナンバー」「3ナンバー」の由来です。'
+- id: pl_l3_t
+  translation: 'ひらがな：'
+- id: pl_l3_d
+  translation: '用途を表します（自家用、事業用、レンタカーの「わ」など）。'
+- id: pl_l4_t
+  translation: '一連指定番号：'
+- id: pl_l4_d
+  translation: '同じ地域内で車を区別する通し番号。'
+- id: pl_k3
+  translation: '3で始まる：普通乗用車（3ナンバー）'
+- id: pl_k5
+  translation: '5（または7）で始まる：小型乗用車（5ナンバー）'
+- id: pl_k58
+  translation: '58で始まる：軽乗用車（黄色いナンバー）'

@@ -352,3 +352,37 @@
   translation: 事件
 - id: ev_exit
   translation: 退場
+- id: pl_a
+  translation: '普通・小型車｜自家用（白底綠字）'
+- id: pl_b
+  translation: '普通・小型車｜事業用（綠底白字）'
+- id: pl_c
+  translation: '軽自動車｜自家用（黃底黑字）'
+- id: pl_d
+  translation: '軽自動車｜事業用（黑底黃字）'
+- id: pl_orig
+  translation: '示意圖（本站自繪，號碼為虛構）。實際字體與細節以各地運輸支局發的車牌為準。'
+- id: pl_anat_aria
+  translation: '車牌的四個部分：地名、分類番號、平假名、一連指定番號'
+- id: pl_l1_t
+  translation: '地名：'
+- id: pl_l1_d
+  translation: '車輛登記所在的運輸支局（品川、名古屋、大阪…），不一定是車主住的城市名。'
+- id: pl_l2_t
+  translation: '分類番號：'
+- id: pl_l2_d
+  translation: '車牌上的三位數字，開頭第一位決定車種級別，就是俗稱「5ナンバー、3ナンバー」的由來。'
+- id: pl_l3_t
+  translation: '平假名：'
+- id: pl_l3_d
+  translation: '看得出用途，例如自家用、事業用、租賃車（わ）。'
+- id: pl_l4_t
+  translation: '一連指定番號：'
+- id: pl_l4_d
+  translation: '同一地區內區分各車的流水號。'
+- id: pl_k3
+  translation: '開頭 3：普通乘用車（3ナンバー）'
+- id: pl_k5
+  translation: '開頭 5（或 7）：小型乘用車（5ナンバー）'
+- id: pl_k58
+  translation: '58 開頭：軽乘用車（黃牌）'

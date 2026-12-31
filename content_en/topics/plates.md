@@ -1,6 +1,7 @@
 ---
 title: 'License plate colors: what white, yellow, green and black mean'
 slug: plates
+cover: plates
 weight: 3
 group: 制度與名詞
 description: 'Japanese plates use background and text color to show "regular car or kei" and "private or commercial use".'
@@ -22,9 +23,13 @@ A Japanese plate's color is set by two conditions: **whether the car is a regula
 | Regular / small car | White background, green text | Green background, white text |
 | Kei car (軽自動車) | Yellow background, black text | Black background, yellow text |
 
+{{< plates kind="grid" >}}
+
 There are also special colors, such as the blue-background, white-text plates on Ministry of Foreign Affairs vehicles.
 
 ## Why kei plates are yellow
+
+{{< tfig model="suzuki-alto" side="left" >}}
 
 Yellow plates for kei cars have been used since **January 1975**, so that kei cars can be told apart from regular cars at a glance. That is why a yellow plate tells you the car is a kei car with an engine of 660cc or less.
 

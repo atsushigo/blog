@@ -1,6 +1,7 @@
 ---
 title: 'Luxury cars: why Japan''s premium brands were born abroad'
 slug: luxury
+cover: lexus-ls
 weight: 11
 group: 車型
 description: 'Acura, Lexus and Infiniti all launched in North America first; Japan got them later.'
@@ -14,9 +15,13 @@ sources:
 - https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B0%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%AB%E3%83%BC
 ---
 
+{{< tfig model="lexus-ls" side="right" >}}
+
 All three of Japan's biggest makers have a premium brand, but the brands share an unusual origin: **each launched overseas (in North America) first**.
 
 ## Overseas first, Japan later
+
+{{< tfig model="infiniti-q45" side="left" >}}
 
 - **Acura (Honda's premium brand)**: founded in North America on 1986-03-27, with the Integra and Legend as its first models.
 - **Infiniti (Nissan's premium brand)**: founded in the US on 1989-11-08, launching the Q45 and M30.

@@ -1,6 +1,7 @@
 ---
 title: 豪華車：日本高級品牌為什麼先在海外出生
 slug: luxury
+cover: lexus-ls
 weight: 11
 group: 車型
 description: Acura、Lexus 與 Infiniti 都是先在北美推出，日本本土才有。
@@ -14,9 +15,13 @@ sources:
 - https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B0%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%AB%E3%83%BC
 ---
 
+{{< tfig model="lexus-ls" side="right" >}}
+
 日本三大車廠都有自己的高級品牌，但這些品牌的出身很特別：**都是先在海外（北美）推出**。
 
 ## 先海外、後日本
+
+{{< tfig model="infiniti-q45" side="left" >}}
 
 - **Acura（Honda 的高級品牌）**：1986-03-27 在北美創立，首批車款為 Integra 與 Legend。
 - **Infiniti（日產的高級品牌）**：1989-11-08 在美國創立，推出 Q45 與 M30。

@@ -10,7 +10,7 @@
     <h2>{{ i18n .i }}</h2>
     <div class="topic-list">
     {{ range where $all "Params.group" $gk }}
-      <a class="topic-card" href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><span>{{ with .Params.description }}{{ . }}{{ else }}{{ .Plain | truncate 90 }}{{ end }}</span></a>
+      {{ partial "cars/topic-card.html" . }}
     {{ end }}
     </div>
   </section>

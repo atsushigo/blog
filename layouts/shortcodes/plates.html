@@ -1,0 +1,31 @@
+{{- /* 車牌圖解（純 CSS，原創繪製，不涉及照片授權）。用法：{{< plates kind="grid" >}} 四種底色；{{< plates kind="anatomy" >}} 車牌各部位與分類番號 */ -}}
+{{- $kind := .Get "kind" | default "grid" -}}
+{{- if eq $kind "grid" -}}
+<figure class="plates-fig">
+  <div class="pl-grid">
+    <div class="pl-item"><div class="plate pl-a" role="img" aria-label="{{ i18n "pl_a" }}"><span class="pl-top"><i>品川</i><i>530</i></span><span class="pl-bot"><i>さ</i><b>12-34</b></span></div><span class="pl-cap">{{ i18n "pl_a" }}</span></div>
+    <div class="pl-item"><div class="plate pl-b" role="img" aria-label="{{ i18n "pl_b" }}"><span class="pl-top"><i>品川</i><i>100</i></span><span class="pl-bot"><i>あ</i><b>12-34</b></span></div><span class="pl-cap">{{ i18n "pl_b" }}</span></div>
+    <div class="pl-item"><div class="plate pl-c" role="img" aria-label="{{ i18n "pl_c" }}"><span class="pl-top"><i>品川</i><i>580</i></span><span class="pl-bot"><i>あ</i><b>12-34</b></span></div><span class="pl-cap">{{ i18n "pl_c" }}</span></div>
+    <div class="pl-item"><div class="plate pl-d" role="img" aria-label="{{ i18n "pl_d" }}"><span class="pl-top"><i>品川</i><i>480</i></span><span class="pl-bot"><i>あ</i><b>12-34</b></span></div><span class="pl-cap">{{ i18n "pl_d" }}</span></div>
+  </div>
+  <figcaption class="pl-note">{{ i18n "pl_orig" }}</figcaption>
+</figure>
+{{- else -}}
+<figure class="plates-fig anatomy">
+  <div class="pl-anat">
+    <div class="plate pl-a big" role="img" aria-label="{{ i18n "pl_anat_aria" }}"><span class="pl-top"><i>品川<em>1</em></i><i>530<em>2</em></i></span><span class="pl-bot"><i>さ<em>3</em></i><b>12-34<em>4</em></b></span></div>
+    <ol class="pl-legend">
+      <li><b>{{ i18n "pl_l1_t" }}</b>{{ i18n "pl_l1_d" }}</li>
+      <li><b>{{ i18n "pl_l2_t" }}</b>{{ i18n "pl_l2_d" }}</li>
+      <li><b>{{ i18n "pl_l3_t" }}</b>{{ i18n "pl_l3_d" }}</li>
+      <li><b>{{ i18n "pl_l4_t" }}</b>{{ i18n "pl_l4_d" }}</li>
+    </ol>
+  </div>
+  <div class="pl-classes">
+    <span class="pl-chip"><b>3<small>xx</small></b>{{ i18n "pl_k3" }}</span>
+    <span class="pl-chip"><b>5<small>xx</small></b>{{ i18n "pl_k5" }}</span>
+    <span class="pl-chip"><b>58<small>x</small></b>{{ i18n "pl_k58" }}</span>
+  </div>
+  <figcaption class="pl-note">{{ i18n "pl_orig" }}</figcaption>
+</figure>
+{{- end -}}

@@ -1,6 +1,7 @@
 ---
 title: 跑車：日本車最有名的一面
 slug: sports
+cover: gr-86
 weight: 8
 group: 車型
 description: 從 1960 年代到現在，日本跑車有「平價實用」與「頂級性能」兩條路線。
@@ -23,7 +24,11 @@ sources:
 
 **輕自動車跑車**：Suzuki Cappuccino（1991-10 登場）、Daihatsu Copen（2002-06 登場）、Honda S660（2015-04 登場）都是符合 660cc 軽規格的跑車，是日本才有的類型（制度請看〈[日本輕自動車](/topics/kei-car/)〉）。
 
+{{< tstrip models="gr-86,honda-nsx,honda-s660" labels="平價實用|性能旗艦|軽規格跑車" >}}
+
 ## 值得一看的幾個名字
+
+{{< tfig model="mazda-cosmo-sport" side="right" >}}
 
 - **Mazda Cosmo Sport（1967-05 登場）** 與後來的 **RX-7（1978-03）**，代表轉子引擎的路線。
 - **Nissan Fairlady Z（1969 登場）** 與現行的 Nissan Z，是同一血脈。

@@ -1,0 +1,9 @@
+{{- /* 專題卡片：頂部縮圖（cover = 車款 slug；cover: plates 則畫車牌）。參數：專題頁 */ -}}
+<a class="topic-card" href="{{ .RelPermalink }}">
+  {{- with .Params.cover -}}
+  <span class="tc-thumb{{ if eq . "plates" }} tc-plates{{ end }}">
+  {{- if eq . "plates" -}}<span class="plate pl-c" aria-hidden="true"><span class="pl-top"><i>品川</i><i>580</i></span><span class="pl-bot"><i>あ</i><b>12-34</b></span></span>
+  {{- else -}}<img class="tc-img" src="/img/cars/thumbs/{{ . }}.webp" width="480" height="288" alt="" loading="lazy" decoding="async">{{- end -}}
+  </span>
+  {{- end -}}
+  <strong>{{ .Title }}</strong><span>{{ with .Params.description }}{{ . }}{{ else }}{{ .Plain | truncate 90 }}{{ end }}</span></a>

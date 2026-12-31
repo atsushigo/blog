@@ -1,6 +1,7 @@
 ---
 title: 'How Japan classifies cars: kei, small, regular, and 5/3 numbers'
 slug: body-types
+cover: toyota-yaris
 weight: 1
 group: 制度與名詞
 description: 'Japan sorts four-wheeled vehicles into three classes by size and engine displacement. This affects plates, taxes and the cars you see on the road.'
@@ -25,11 +26,15 @@ Japan's Road Transport Vehicle Act sorts four-wheeled vehicles into three classe
 | Small car (小型自動車) | 4.70 m or less | 1.70 m or less | 2.00 m or less | 2,000cc or less |
 | Regular car (普通自動車) | Exceeds any small-car limit | | | Over 2,000cc |
 
+{{< tstrip models="suzuki-alto,toyota-yaris,toyota-alphard" labels="Kei car (yellow plate)|Small car (5-number)|Regular car (3-number)" >}}
+
 Diesel and natural-gas vehicles are not subject to the displacement limit. If length, width, height or displacement exceeds the limit on even one item, the car moves up a class. For the details of the kei system, see [Japan's kei cars](/topics/kei-car/).
 
 ## What are "5 numbers" and "3 numbers"?
 
 Plates carry a "classification number". Japanese people call small cars "5 numbers" (5ナンバー) and regular cars "3 numbers" (3ナンバー). These are **colloquial terms**, not legal ones, but they are common in everyday talk, for example, "This one is a 5 number, so it's easy to drive down narrow alleys."
+
+{{< plates kind="anatomy" >}}
 
 ## The site's "type" is a different thing
 

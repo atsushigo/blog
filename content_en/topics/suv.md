@@ -1,6 +1,7 @@
 ---
 title: 'SUVs: from off-road to city commuting'
 slug: suv
+cover: toyota-land-cruiser
 weight: 5
 group: 車型
 description: 'Japan''s SUVs have two bloodlines: traditional off-road 4x4s and the recent boom in urban SUVs.'
@@ -22,7 +23,11 @@ SUV stands for Sport Utility Vehicle. In Japan, the word covers two very differe
 
 **Urban SUVs (クロスオーバー)**: based on passenger-car platforms, they look like SUVs but are meant for everyday commuting and family use. The Toyota Harrier (debuted 1997-12), Honda Vezel, Mazda CX-5 and Nissan X-Trail on this site mostly fall here.
 
+{{< tstrip models="toyota-land-cruiser,toyota-harrier" labels="Off-road 4x4|Urban crossover" >}}
+
 ## A few things to notice
+
+{{< tfig model="daihatsu-rocky" side="left" >}}
 
 - **Moving upmarket**: the Lexus RX, NX, UX, GX and LBX, along with the Infiniti QX80 and Acura MDX, show that SUVs are also a mainstay of premium brands.
 - **Getting smaller**: smaller models such as the Daihatsu Rocky, Suzuki Fronx and Lexus LBX are more practical on Japan's narrow roads.

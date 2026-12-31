@@ -1,6 +1,7 @@
 ---
 title: HV、PHEV、EV、e-POWER 差在哪
 slug: powertrains
+cover: nissan-leaf
 weight: 4
 group: 制度與名詞
 description: 日本車的動力名詞很多，這裡用一張表整理。
@@ -28,6 +29,8 @@ sources:
 | 串聯式（e-POWER） | **引擎只負責發電**，車輪完全由馬達驅動，開起來像電動車 | Nissan Note e-POWER |
 | 插電混合動力（PHEV） | 可從外部**插電充電**，電量夠時以電為主，減少用油 | Mitsubishi Outlander |
 | 純電動車（EV／BEV） | 沒有引擎，只靠電池與馬達 | Nissan Leaf、Subaru Solterra |
+
+{{< tstrip models="toyota-prius,nissan-note,nissan-leaf" labels="強混合動力（HV）|串聯式（e-POWER）|純電動（EV）" >}}
 
 ## 兩個小提醒
 

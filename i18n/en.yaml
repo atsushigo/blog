@@ -352,3 +352,37 @@
   translation: Incident
 - id: ev_exit
   translation: Exit
+- id: pl_a
+  translation: 'Regular / small car · private (white, green text)'
+- id: pl_b
+  translation: 'Regular / small car · commercial (green, white text)'
+- id: pl_c
+  translation: 'Kei car · private (yellow, black text)'
+- id: pl_d
+  translation: 'Kei car · commercial (black, yellow text)'
+- id: pl_orig
+  translation: 'Illustration drawn for this site; the numbers are made up. Real plates differ in typeface and detail.'
+- id: pl_anat_aria
+  translation: 'The four parts of a plate: region, class number, hiragana, serial number'
+- id: pl_l1_t
+  translation: 'Region: '
+- id: pl_l1_d
+  translation: 'the Transport Bureau office where the car is registered (Shinagawa, Nagoya, Osaka…).'
+- id: pl_l2_t
+  translation: 'Class number: '
+- id: pl_l2_d
+  translation: 'three digits whose first digit shows the vehicle class — the origin of "5 number" and "3 number".'
+- id: pl_l3_t
+  translation: 'Hiragana: '
+- id: pl_l3_d
+  translation: 'shows the use, such as private, commercial or rental (わ).'
+- id: pl_l4_t
+  translation: 'Serial number: '
+- id: pl_l4_d
+  translation: 'the running number that tells cars apart within one region.'
+- id: pl_k3
+  translation: 'Starts with 3: regular passenger car (3-number)'
+- id: pl_k5
+  translation: 'Starts with 5 (or 7): small passenger car (5-number)'
+- id: pl_k58
+  translation: 'Starts with 58: kei passenger car (yellow plate)'

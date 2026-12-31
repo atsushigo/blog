@@ -1,6 +1,7 @@
 ---
 title: 'Trucks and commercial vehicles: the backbone of Japan''s logistics'
 slug: trucks-vans
+cover: isuzu-elf
 weight: 10
 group: 車型
 description: 'From kei trucks to heavy trucks, Japan''s commercial vehicles have clear classes and a clear division of labor among brands.'
@@ -19,6 +20,8 @@ Commercial vehicles (trucks and vans) are the foundation of Japanese logistics a
 
 ## Kei trucks and vans
 
+{{< tfig model="suzuki-carry" side="left" >}}
+
 - **Kei trucks (軽トラ)**: Suzuki Carry (debuted 1961-10), Daihatsu Hijet (debuted 1960-11). Compact and cheap, they are very common in farming villages and small shops.
 - **Kei commercial wagons (軽ワゴン商用)**: Suzuki Every (debuted 1982-12).
 
@@ -32,9 +35,13 @@ By payload they fall roughly into small, medium and heavy classes:
 | Medium | Forward | Ranger |
 | Heavy | Giga | Profia |
 
+{{< tstrip models="isuzu-elf,isuzu-forward,isuzu-giga" labels="Light-duty|Medium-duty|Heavy-duty" >}}
+
 This site covers the two truck brands Isuzu and Hino (Japan has others, such as Mitsubishi Fuso, which this site does not cover) and compiles each one's history. Hino belongs to the Toyota group; see the [Toyota Group](/makers/toyota/) page for details.
 
 ## Vans and pickups
+
+{{< tfig model="toyota-hiace" side="right" >}}
 
 The Toyota HiAce (debuted 1967-02) is the long-lived standard for commercial and business vehicles. For pickups, there is the Isuzu D-Max.
 

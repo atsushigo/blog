@@ -1,0 +1,16 @@
+{{- /* 專題頁並排照片（2～3 張，各有標籤）。用法：{{< tstrip models="a,b,c" labels="標籤一|標籤二|標籤三" >}} */ -}}
+{{- $models := split (.Get "models") "," -}}
+{{- $labels := split (.Get "labels") "|" -}}
+<figure class="tstrip n{{ len $models }}">
+  <div class="ts-grid">
+  {{- range $i, $s := $models -}}{{- $slug := trim $s " " -}}
+  {{- with site.GetPage (printf "/models/%s" $slug) -}}
+    <div class="ts-item"><img src="/img/cars/thumbs/{{ $slug }}.webp" srcset="/img/cars/thumbs/{{ $slug }}.webp 480w, {{ .Params.image }} 800w" sizes="(min-width: 700px) 240px, 33vw" width="480" height="288" alt="{{ index $labels $i }}｜{{ .Params.name_en }}" loading="lazy" decoding="async"><b class="ts-label">{{ index $labels $i }}</b><span class="ts-name">{{ .Params.name_en }}</span></div>
+  {{- end -}}{{- end -}}
+  </div>
+  <figcaption class="ts-credits">{{ i18n "photo_credit" }}
+  {{- range $i, $s := $models -}}{{- $slug := trim $s " " -}}{{- with site.GetPage (printf "/models/%s" $slug) -}}
+    {{- if $i }} · {{ end -}}
+    <a href="{{ .Params.image_source }}" target="_blank" rel="noopener noreferrer">{{ .Params.name_en }}</a> {{ .Params.image_credit }}／{{ if .Params.image_license_url }}<a href="{{ .Params.image_license_url }}" target="_blank" rel="noopener noreferrer license">{{ .Params.image_license }}</a>{{ else }}{{ .Params.image_license }}{{ end }}
+  {{- end -}}{{- end -}}{{ i18n "photo_resized" }}</figcaption>
+</figure>

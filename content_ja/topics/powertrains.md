@@ -1,6 +1,7 @@
 ---
 title: 'HV、PHEV、EV、e-POWERの違い'
 slug: powertrains
+cover: nissan-leaf
 weight: 4
 group: 制度與名詞
 description: '日本車には動力に関する用語が多いため、1つの表にまとめました。'
@@ -28,6 +29,8 @@ sources:
 | シリーズ式（e-POWER） | **エンジンは発電だけ**を担当し、車輪はモーターだけで駆動。走りは電気自動車に近い | 日産ノートe-POWER |
 | プラグインハイブリッド（PHEV） | 外部から**プラグで充電**できる。電気が残っている間は電気中心で走り、燃料を減らせる | 三菱アウトランダー |
 | 電気自動車（EV／BEV） | エンジンがなく、バッテリーとモーターだけで走る | 日産リーフ、スバル・ソルテラ |
+
+{{< tstrip models="toyota-prius,nissan-note,nissan-leaf" labels="ストロングハイブリッド（HV）|e-POWER|電気自動車（EV）" >}}
 
 ## 2つの補足
 

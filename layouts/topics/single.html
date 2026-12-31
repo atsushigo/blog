@@ -20,7 +20,7 @@
   <section class="cars-section">
     <h2>{{ i18n "tp_related" }}</h2>
     <div class="topic-list">
-      {{ range . }}{{ with site.GetPage (printf "/topics/%s" .) }}<a class="topic-card" href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><span>{{ .Params.description }}</span></a>{{ end }}{{ end }}
+      {{ range . }}{{ with site.GetPage (printf "/topics/%s" .) }}{{ partial "cars/topic-card.html" . }}{{ end }}{{ end }}
     </div>
   </section>
   {{ end }}

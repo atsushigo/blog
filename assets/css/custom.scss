@@ -514,3 +514,85 @@ html[data-skin="retro"] .lang-menu a { border-radius: 0; }
 /* 提示：此頁說明文字仍是中文 */
 .lang-notice { margin: .2rem 0 1rem; padding: .55rem .8rem; font-size: .85rem; line-height: 1.5; color: #5b4a1f; background: #fff7df; border: 1px solid #ecd9a2; border-radius: calc(var(--radius) * .6); }
 html[data-skin="retro"] .lang-notice { border-radius: 0; border-color: var(--ink); }
+
+/* ===== 專題頁插圖：左右排照片、並排照片、車牌圖解 ===== */
+.topic-body::after { content: ""; display: block; clear: both; }
+.topic-body h2, .topic-body table, .topic-body .tstrip, .topic-body .plates-fig { clear: both; }
+.topic-body ul, .topic-body ol { overflow: hidden; }
+.tfig { width: 40%; max-width: 300px; margin: .25rem 0 1rem; }
+.tfig.right { float: right; margin-left: 1.4rem; }
+.tfig.left { float: left; margin-right: 1.4rem; }
+.tfig img, .tstrip img { width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--line); background: #f1f4f6; display: block; }
+.tfig figcaption, .tstrip figcaption { font-size: .78rem; color: #5b6975; margin-top: .35rem; line-height: 1.5; }
+.tfig .cp-cap { display: block; color: var(--ink); }
+.tfig .cp-credit a, .tstrip .ts-credits a { color: inherit; text-decoration: underline; }
+.tstrip { margin: 1.1rem 0 1.3rem; }
+.tstrip .ts-grid { display: grid; gap: .7rem; align-items: start; }
+.tstrip.n3 .ts-grid { grid-template-columns: repeat(3, 1fr); }
+.tstrip.n2 .ts-grid { grid-template-columns: repeat(2, 1fr); }
+.tstrip .ts-item { display: flex; flex-direction: column; justify-content: flex-start; gap: .15rem; min-width: 0; }
+.tstrip .ts-item img { flex: none; }
+.tstrip .ts-label { margin-top: .35rem; font-size: .95rem; line-height: 1.35; color: var(--ink); }
+.tstrip .ts-name { font-size: .78rem; color: #5b6975; line-height: 1.35; }
+.tstrip .ts-credits { font-size: .74rem; }
+@media (max-width: 640px) {
+  .tfig, .tfig.right, .tfig.left { float: none !important; width: 100%; max-width: none; margin: 1rem 0 !important; }
+  .tstrip .ts-grid { gap: .4rem; }
+  .tstrip .ts-label { font-size: .82rem; }
+  .tstrip .ts-name { font-size: .7rem; }
+}
+/* 暗色模式：頁面整體會反相，照片與車牌要再反相一次才會恢復原色 */
+:root[data-theme="dark"] .plate { filter: hue-rotate(180deg) contrast(100%) invert(100%); -webkit-filter: hue-rotate(180deg) contrast(100%) invert(100%); }
+html[data-skin="retro"][data-theme="dark"] :is(.tfig img, .tstrip img, .tc-img) {
+  filter: hue-rotate(180deg) invert(100%) sepia(.22) saturate(.92) contrast(.98);
+  -webkit-filter: hue-rotate(180deg) invert(100%) sepia(.22) saturate(.92) contrast(.98);
+}
+/* 車牌（純 CSS 繪製） */
+.plate { --pf: #1f7a45; --pb: #fff; position: relative; width: 210px; aspect-ratio: 2 / 1; box-sizing: border-box; padding: .35rem .7rem .3rem; border-radius: 9px; background: var(--pb); color: var(--pf); box-shadow: inset 0 0 0 3px var(--pf), 0 1px 3px rgba(0,0,0,.25); display: flex; flex-direction: column; justify-content: space-between; font-weight: 700; font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Noto Sans TC", sans-serif; font-style: normal; line-height: 1; }
+.plate i, .plate b { font-style: normal; font-weight: 700; position: relative; }
+.plate .pl-top { display: flex; justify-content: center; gap: .55rem; font-size: 1.05rem; padding-top: .25rem; letter-spacing: .03em; }
+.plate .pl-bot { display: flex; align-items: baseline; gap: .55rem; padding: 0 .2rem .25rem; }
+.plate .pl-bot i { font-size: 1.3rem; }
+.plate .pl-bot b { flex: 1; text-align: right; font-size: 2.1rem; letter-spacing: .02em; }
+.plate.pl-b { --pb: #1f7a45; --pf: #fff; box-shadow: inset 0 0 0 3px #fff, 0 0 0 1px #1f7a45, 0 1px 3px rgba(0,0,0,.25); }
+.plate.pl-c { --pb: #f6d51f; --pf: #111; box-shadow: inset 0 0 0 3px #111, 0 1px 3px rgba(0,0,0,.25); }
+.plate.pl-d { --pb: #111; --pf: #f6d51f; box-shadow: inset 0 0 0 3px #f6d51f, 0 0 0 1px #111, 0 1px 3px rgba(0,0,0,.25); }
+.plates-fig { margin: 1.2rem 0 1.4rem; }
+.pl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 1rem; justify-items: center; }
+.pl-item { display: flex; flex-direction: column; align-items: center; gap: .45rem; text-align: center; }
+.pl-cap { font-size: .85rem; color: var(--ink); line-height: 1.4; }
+.pl-note { font-size: .76rem; color: #5b6975; margin-top: .7rem; line-height: 1.5; }
+.plate.big { width: 280px; }
+.plate.big .pl-top { font-size: 1.35rem; }
+.plate.big .pl-bot i { font-size: 1.7rem; }
+.plate.big .pl-bot b { font-size: 2.8rem; }
+.plate em { position: absolute; top: -1.05rem; right: -.7rem; width: 1.15rem; height: 1.15rem; border-radius: 50%; background: var(--accent); color: #fff; font: 700 .7rem/1.15rem sans-serif; text-align: center; box-shadow: 0 0 0 2px #fff; }
+.pl-anat { display: flex; gap: 1.6rem; align-items: center; flex-wrap: wrap; }
+.pl-anat .plate { flex: 0 0 auto; margin: .6rem .8rem .6rem 0; }
+.pl-legend { flex: 1 1 260px; margin: 0; padding-left: 1.2rem; font-size: .9rem; line-height: 1.55; }
+.pl-legend li { margin: .25rem 0; }
+.pl-legend b { margin-right: .2rem; }
+.pl-classes { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .9rem; }
+.pl-chip { display: inline-flex; align-items: center; gap: .5rem; padding: .35rem .7rem .35rem .45rem; border: 1px solid var(--line); border-radius: 999px; font-size: .85rem; background: var(--card); }
+.pl-chip b { min-width: 2.6rem; text-align: center; padding: .1rem .4rem; border-radius: 6px; background: var(--ink); color: #fff; font-size: 1rem; }
+.pl-chip small { font-size: .7em; opacity: .75; }
+@media (max-width: 640px) {
+  .plate { width: 170px; }
+  .plate .pl-top { font-size: .9rem; }
+  .plate .pl-bot i { font-size: 1.1rem; }
+  .plate .pl-bot b { font-size: 1.7rem; }
+  .plate.big { width: 240px; }
+  .pl-grid { gap: .9rem .5rem; }
+  .pl-cap { font-size: .78rem; }
+}
+/* 專題列表卡片的縮圖 */
+.topic-card .tc-thumb { display: block; margin: -.9rem -1rem .6rem; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--radius) var(--radius) 0 0; background: #f1f4f6; border-bottom: 1px solid var(--line); }
+.topic-card .tc-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.topic-card .tc-plates { display: grid; place-items: center; background: linear-gradient(135deg, var(--card), #ece5d2); }
+.topic-card .tc-plates .plate { width: 150px; }
+.topic-card .tc-plates .plate .pl-top { font-size: .78rem; }
+.topic-card .tc-plates .plate .pl-bot i { font-size: .95rem; }
+.topic-card .tc-plates .plate .pl-bot b { font-size: 1.45rem; }
+.topic-card .tc-plates .plate + .plate { display: none; }
+.topic-page .topic-card .tc-thumb { aspect-ratio: 3 / 1; }
+@media (max-width: 640px) { .topic-card .tc-thumb { margin: -.7rem -.85rem .5rem; aspect-ratio: 16 / 7; } .topic-page .topic-card .tc-thumb { aspect-ratio: 16 / 7; } }

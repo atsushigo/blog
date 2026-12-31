@@ -1,6 +1,7 @@
 ---
 title: 'SUV：オフロードから都市の通勤まで'
 slug: suv
+cover: toyota-land-cruiser
 weight: 5
 group: 車型
 description: '日本のSUVには2つの系譜があります。伝統的なオフロード4WDと、近年急増した都市型SUVです。'
@@ -22,7 +23,11 @@ SUVはSport Utility Vehicleの略です。日本では、この言葉の下に�
 
 **都市型SUV（クロスオーバー）**：乗用車のプラットフォームをベースに、見た目はSUVですが、日常の通勤や家族での利用が目的です。本サイト収録のトヨタ・ハリアー（1997年12月登場）、ホンダ・ヴェゼル、マツダCX-5、日産エクストレイルなどは、多くがこのタイプです。
 
+{{< tstrip models="toyota-land-cruiser,toyota-harrier" labels="クロカン|クロスオーバー" >}}
+
 ## 注目したい点
+
+{{< tfig model="daihatsu-rocky" side="left" >}}
 
 - **高級化**：レクサスのRX、NX、UX、GX、LBX、そしてインフィニティQX80、アキュラMDXは、SUVが高級ブランドの主力車種でもあることを示しています。
 - **小型化**：ダイハツ・ロッキー、スズキ・フロンクス、レクサスLBXのような小さめの車種は、日本の狭い道路事情では使いやすい車です。
