@@ -1,3 +1,7 @@
+/* ===== 外觀變數（由 head_custom.html 依 data/cars/style.yaml 覆蓋；這裡是預設值） ===== */
+:root { --accent: #e94b4b; --ink: #25323d; --line: #e3e8ec; --radius: 12px; }
+.tryout-pill { position: fixed; left: .8rem; bottom: .8rem; z-index: 50; background: var(--ink); color: #fff !important; font-size: .8rem; padding: .35rem .8rem; border-radius: 999px; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+
 /* ===== 東京手札：車廠與車款圖鑑 ===== */
 [hidden] { display: none !important; }
 
@@ -8,7 +12,7 @@
 .cars-page .muted { color: #66737f; font-weight: 400; font-size: .85em; }
 .cars-page .block { display: block; }
 .cars-section { margin: 2.2rem 0; scroll-margin-top: 90px; }
-.cars-section > h2 { font-size: 1.35rem; font-weight: 700; margin-bottom: .9rem; padding-left: .7rem; border-left: 5px solid #e94b4b; }
+.cars-section > h2 { font-size: 1.35rem; font-weight: 700; margin-bottom: .9rem; padding-left: .7rem; border-left: 5px solid var(--accent); }
 .cars-intro { max-width: 52rem; margin: 1.6rem 0; font-size: 1.02rem; }
 .cars-intro p { margin-bottom: 1rem; }
 .data-asof { color: #66737f; font-size: .85rem; margin-top: 2rem; }
@@ -28,16 +32,16 @@
 .tag-past { background: #eef1f4; color: #6b7883; }
 .era-tag { background: #f5e9d6; color: #8a5a12; }
 .chip { display: inline-block; padding: .15rem .75rem; border: 1px solid #d5dce2; border-radius: 999px; font-size: .88rem; color: #2f3d49; margin: 0 .3rem .3rem 0; background: #fff; }
-.chip:hover { border-color: #e94b4b; color: #e94b4b; }
+.chip:hover { border-color: var(--accent); color: var(--accent); }
 .chip.defunct { color: #66737f; border-style: dashed; }
 .chip small { color: #66737f; }
 .chip-cloud { display: flex; flex-wrap: wrap; }
 
 /* info card */
-.info-card { border: 1px solid #e3e8ec; border-radius: 14px; padding: 1rem 1.2rem; background: #fafbfc; }
+.info-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.2rem; background: #fafbfc; }
 .info-card dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .8rem 1.2rem; margin: 0; }
 .info-card dt { font-size: .75rem; color: #66737f; font-weight: 500; letter-spacing: .04em; }
-.info-card dd { margin: 0; font-weight: 500; color: #25323d; }
+.info-card dd { margin: 0; font-weight: 500; color: var(--ink); }
 .info-card .jump { margin-top: .9rem; padding-top: .7rem; border-top: 1px dashed #dde3e8; display: flex; gap: 1.1rem; flex-wrap: wrap; font-size: .9rem; }
 
 /* tables */
@@ -47,7 +51,7 @@
 .cars-table tr.past td { color: #7d8a95; }
 .nowrap { white-space: nowrap; }
 .pctbar { display: inline-block; width: 64px; height: 8px; background: #e8ecef; border-radius: 4px; vertical-align: middle; margin-right: .4rem; overflow: hidden; }
-.pctbar i { display: block; height: 100%; background: #e94b4b; }
+.pctbar i { display: block; height: 100%; background: var(--accent); }
 .pctnum { font-variant-numeric: tabular-nums; }
 .src-link { font-size: .78rem; color: #6b7883; margin-left: .35rem; border-bottom: 1px dotted #aab4bd; }
 .ali-line { margin-top: .6rem; font-size: .95rem; }
@@ -56,8 +60,8 @@
 /* filter bar */
 .filterbar { display: flex; flex-wrap: wrap; gap: .4rem; margin: .8rem 0; }
 .filterbar button { border: 1px solid #d5dce2; background: #fff; border-radius: 999px; padding: .15rem .85rem; font-size: .88rem; color: #44525e; cursor: pointer; }
-.filterbar button:hover { border-color: #e94b4b; }
-.filterbar button.active { background: #25323d; color: #fff; border-color: #25323d; }
+.filterbar button:hover { border-color: var(--accent); }
+.filterbar button.active { background: var(--ink); color: #fff; border-color: var(--ink); }
 
 /* timeline */
 .tl-ruler { position: relative; height: 38px; margin: .6rem 8px 1.2rem; }
@@ -67,11 +71,11 @@
 .tl-ruler-min, .tl-ruler-max { position: absolute; top: 24px; font-size: .72rem; color: #66737f; }
 .tl-ruler-min { left: -8px; } .tl-ruler-max { right: -8px; }
 .tl { list-style: none; margin: 0; padding: 0 0 0 0; position: relative; }
-.tl::before { content: ""; position: absolute; left: 5.6rem; top: .4rem; bottom: .4rem; width: 3px; background: #e3e8ec; }
+.tl::before { content: ""; position: absolute; left: 5.6rem; top: .4rem; bottom: .4rem; width: 3px; background: var(--line); }
 .tl-item { display: flex; gap: 1.2rem; padding: .55rem 0; position: relative; scroll-margin-top: 90px; }
 .tl-item::before { content: ""; position: absolute; left: calc(5.6rem - 5px); top: 1.05rem; width: 13px; height: 13px; border-radius: 50%; background: #8794a0; border: 3px solid #fff; box-shadow: 0 0 0 1px #c3ccd3; }
 .tl-date { width: 4.6rem; flex: none; text-align: right; line-height: 1.2; padding-top: .45rem; }
-.tl-date b { display: block; font-size: 1.05rem; color: #25323d; }
+.tl-date b { display: block; font-size: 1.05rem; color: var(--ink); }
 .tl-date small { color: #66737f; font-size: .72rem; }
 .tl-body { flex: 1; margin-left: 1.4rem; background: #fff; border: 1px solid #e6ebef; border-radius: 10px; padding: .6rem .9rem; }
 .tl-body p { margin: .25rem 0 .3rem; font-size: .94rem; color: #3f4d59; }
@@ -79,7 +83,7 @@
 .tl-foot .chip { margin: 0; font-size: .78rem; padding: .02rem .6rem; }
 .tl-badge { display: inline-block; font-size: .72rem; padding: .02rem .55rem; border-radius: 5px; color: #fff; margin-right: .4rem; background: #8794a0; vertical-align: middle; }
 .t-founding { --c: #2f9e6e; } .t-split { --c: #d9822b; } .t-merger { --c: #7a56c9; } .t-acquisition { --c: #c2410c; }
-.t-investment { --c: #2b7bd9; } .t-alliance { --c: #0e9aa7; } .t-brand_launch { --c: #d6336c; } .t-model_launch { --c: #e94b4b; }
+.t-investment { --c: #2b7bd9; } .t-alliance { --c: #0e9aa7; } .t-brand_launch { --c: #d6336c; } .t-model_launch { --c: var(--accent); }
 .t-milestone { --c: #6b7883; } .t-scandal { --c: #a12626; } .t-exit { --c: #5a5a5a; }
 .tl-badge[class*="t-"], .tl-dot[class*="t-"] { background: var(--c, #8794a0); }
 .tl-item[class*="t-"]::before { background: var(--c, #8794a0); }
@@ -89,7 +93,7 @@
 .maker-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
 .model-grid { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
 .group-grid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
-.maker-card { display: flex; flex-direction: column; gap: .2rem; padding: .9rem 1rem; border: 1px solid #e3e8ec; border-radius: 14px; background: #fff; color: #25323d; border-top: 5px solid var(--g, #8794a0); transition: transform .12s, box-shadow .12s; }
+.maker-card { display: flex; flex-direction: column; gap: .2rem; padding: .9rem 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; color: var(--ink); border-top: 5px solid var(--g, #8794a0); transition: transform .12s, box-shadow .12s; }
 .maker-card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(30, 50, 70, .1); }
 .maker-card strong { font-size: 1.12rem; }
 .maker-card.defunct { opacity: .75; border-top-style: dashed; }
@@ -98,8 +102,8 @@
 .mk-count { font-size: .82rem; color: #44525e; margin-top: .2rem; }
 .grp-toyota-group { --g: #e94b4b; } .grp-nissan-alliance { --g: #3b82f6; } .grp-honda-group { --g: #f2a33a; } .grp-independent { --g: #7c7cc7; }
 
-.model-card { display: flex; flex-direction: column; gap: .15rem; padding: .8rem .95rem; border: 1px solid #e3e8ec; border-radius: 12px; background: #fff; color: #25323d; transition: transform .12s, box-shadow .12s; }
-.model-card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(30, 50, 70, .1); border-color: #e94b4b; }
+.model-card { display: flex; flex-direction: column; gap: .15rem; padding: .8rem .95rem; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; color: var(--ink); transition: transform .12s, box-shadow .12s; }
+.model-card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(30, 50, 70, .1); border-color: var(--accent); }
 .mc-top { display: flex; gap: .4rem; align-items: center; }
 .mc-name { font-size: 1rem; line-height: 1.3; }
 .mc-ja { font-size: .82rem; color: #6b7883; }
@@ -124,13 +128,13 @@
 .gen-row { display: grid; grid-template-columns: 8.5rem 1fr 9rem; gap: .6rem; align-items: center; font-size: .85rem; margin: .25rem 0; }
 .gen-code { color: #44525e; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .gen-track { position: relative; height: 14px; background: #f0f3f5; border-radius: 7px; }
-.gen-track i { position: absolute; top: 0; bottom: 0; background: linear-gradient(90deg, #f08a8a, #e94b4b); border-radius: 7px; }
+.gen-track i { position: absolute; top: 0; bottom: 0; background: linear-gradient(90deg, #f08a8a, var(--accent)); border-radius: 7px; }
 .gen-years { color: #6b7883; font-size: .8rem; }
 .gen-axis { display: flex; justify-content: space-between; margin-left: 9.1rem; margin-right: 9.6rem; font-size: .72rem; color: #66737f; }
 @media (max-width: 640px) { .gen-row { grid-template-columns: 5rem 1fr; } .gen-years { grid-column: 1 / -1; } .gen-axis { margin: 0; } }
 
 /* opinions */
-.opinion-card { display: flex; gap: 1rem; align-items: flex-start; background: #f6f9fc; border: 1px solid #e0e8f0; border-radius: 14px; padding: .9rem 1.1rem; }
+.opinion-card { display: flex; gap: 1rem; align-items: flex-start; background: #f6f9fc; border: 1px solid #e0e8f0; border-radius: var(--radius); padding: .9rem 1.1rem; }
 .opinion-avatar { flex: none; border-radius: 50%; background: #fff; }
 .opinion-card ul { margin: 0; padding-left: 1.1rem; }
 .opinion-card li { margin: .2rem 0; }
@@ -150,29 +154,29 @@
 .hero-mascot { flex: none; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, .12)); }
 .hero-text { flex: 1; min-width: 260px; }
 .hero h1 { font-size: 2.4rem; font-weight: 800; margin: 0; }
-.hero-sub { font-size: 1.15rem; color: #e94b4b; font-weight: 600; margin: .1rem 0 .6rem; }
+.hero-sub { font-size: 1.15rem; color: var(--accent); font-weight: 600; margin: .1rem 0 .6rem; }
 .hero-cta .btn { margin: .3rem .4rem .3rem 0; }
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .8rem; margin: 1.2rem 0; }
-.stats a { display: flex; flex-direction: column; border: 1px solid #e3e8ec; border-radius: 14px; padding: .8rem 1rem; background: #fafbfc; color: #25323d; }
-.stats a:hover { border-color: #e94b4b; }
+.stats a { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius); padding: .8rem 1rem; background: #fafbfc; color: var(--ink); }
+.stats a:hover { border-color: var(--accent); }
 .stats b { font-size: 1.9rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
 .stats span { color: #6b7883; font-size: .88rem; }
-.group-card { border: 1px solid #e3e8ec; border-radius: 14px; padding: .9rem 1rem; border-top: 5px solid var(--g); background: #fff; }
+.group-card { border: 1px solid var(--line); border-radius: var(--radius); padding: .9rem 1rem; border-top: 5px solid var(--g); background: #fff; }
 .group-card h3 { font-size: 1.05rem; margin-bottom: .6rem; }
 .more { font-size: .85rem; font-weight: 400; margin-left: .6rem; }
 .topic-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .9rem; }
-.topic-card { display: flex; flex-direction: column; gap: .3rem; padding: .9rem 1rem; border: 1px solid #e3e8ec; border-radius: 14px; color: #25323d; background: #fff; }
-.topic-card:hover { border-color: #e94b4b; transform: translateY(-2px); }
+.topic-card { display: flex; flex-direction: column; gap: .3rem; padding: .9rem 1rem; border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); background: #fff; }
+.topic-card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .topic-card span { font-size: .88rem; color: #5b6b78; }
 
 /* relationship graph */
-.cars-graph { margin: 1rem 0; border: 1px solid #e3e8ec; border-radius: 14px; background: #fcfdfe; padding: .6rem; overflow-x: auto; }
+.cars-graph { margin: 1rem 0; border: 1px solid var(--line); border-radius: var(--radius); background: #fcfdfe; padding: .6rem; overflow-x: auto; }
 .cars-graph > svg { width: 100%; min-width: 760px; height: auto; display: block; }
 .g-edge line { stroke: #7a8794; stroke-width: 2; }
 .g-edge.k-equity_stake line { stroke-dasharray: 7 5; }
 .g-elabel { font-size: 13px; fill: #44525e; paint-order: stroke; stroke: #fcfdfe; stroke-width: 5px; stroke-linejoin: round; }
 .g-node rect { fill: #fff; stroke: var(--g, #8794a0); stroke-width: 2.5; }
-.g-node text { font-size: 16px; font-weight: 600; fill: #25323d; }
+.g-node text { font-size: 16px; font-weight: 600; fill: var(--ink); }
 .g-node.link:hover rect { fill: var(--gf, #f3f5f7); }
 .g-node.grp-toyota { --g: #e94b4b; --gf: #fde4e4; } .g-node.grp-nissan { --g: #3b82f6; --gf: #e0ecff; }
 .g-node.grp-honda { --g: #f2a33a; --gf: #fff0d6; } .g-node.grp-independent { --g: #7c7cc7; --gf: #ececf5; }
@@ -205,8 +209,75 @@
 
 /* ── 車款照片（Wikimedia Commons，需署名） ── */
 .car-photo { margin: 1.1rem 0 1.2rem; max-width: 640px; }
-.car-photo img { width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover; border-radius: 12px; border: 1px solid #e3e8ec; background: #f1f4f6; display: block; }
+.car-photo img { width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--line); background: #f1f4f6; display: block; }
 .car-photo figcaption { font-size: .8rem; color: #5b6975; margin-top: .4rem; line-height: 1.5; }
-.car-photo .cp-cap { display: block; color: #25323d; }
+.car-photo .cp-cap { display: block; color: var(--ink); }
 .car-photo .cp-credit a { color: inherit; text-decoration: underline; }
-.model-card .mc-img { width: calc(100% + 1.9rem); margin: -.8rem -.95rem .55rem; max-width: none; aspect-ratio: 5 / 3; object-fit: cover; border-radius: 12px 12px 0 0; background: #f1f4f6; display: block; }
+.model-card .mc-img { height: auto; width: calc(100% + 1.9rem); margin: -.8rem -.95rem .55rem; max-width: none; aspect-ratio: 5 / 3; object-fit: cover; border-radius: var(--radius) 12px 0 0; background: #f1f4f6; display: block; }
+
+/* ===== 外觀試穿頁 ===== */
+.try-panel h2, .try-h, .try-apply h2 { font-size: 1.05rem; font-weight: 700; margin: 1.3rem 0 .5rem; }
+.try-row { display: flex; flex-wrap: wrap; gap: .5rem; }
+.try-row button { display: inline-flex; align-items: center; gap: .4rem; border: 1px solid #d5dce2; background: #fff; border-radius: 999px; padding: .3rem .95rem; font-size: .92rem; color: #44525e; cursor: pointer; }
+.try-row button i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; }
+.try-row button.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+.try-color { display: flex; align-items: center; gap: .6rem; margin-top: .8rem; font-size: .92rem; }
+.try-color input { width: 2.6rem; height: 2rem; padding: 0; border: 1px solid #d5dce2; border-radius: 6px; background: #fff; }
+.try-color button { border: 0; background: none; color: #6b7883; text-decoration: underline; font-size: .85rem; cursor: pointer; }
+.try-preview { display: grid; gap: .9rem; max-width: 26rem; padding: 1rem; border: 1px dashed var(--line); border-radius: var(--radius); }
+.try-apply { margin-top: 2rem; padding: 1rem 1.1rem; background: #f6f8fa; border-radius: var(--radius); }
+.try-apply code { word-break: break-all; }
+
+/* ===== 關係圖：文字版（手機用） ===== */
+.graph-list { display: none; }
+.gl-h { font-size: .95rem; font-weight: 700; margin: .9rem 0 .3rem; padding-left: .5rem; border-left: 4px solid var(--accent); }
+.graph-list ul { list-style: none; padding: 0; margin: 0; }
+.graph-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem; padding: .35rem 0; border-bottom: 1px solid var(--line); font-size: .93rem; }
+.gl-tag { margin-left: auto; font-size: .78rem; padding: .05rem .55rem; border-radius: 999px; background: #eef1f4; color: #44525e; }
+.gl-tag.k-owns, .gl-tag.k-equity_stake { background: #fde4e4; color: #b02a2a; }
+
+/* ===== 手機版（≤640px） ===== */
+@media (max-width: 640px) {
+  .cars-page { padding-left: .9rem; padding-right: .9rem; }
+  .cars-section { margin: 1.6rem 0; }
+  .models-heading h1 { font-size: 1.8rem; line-height: 1.2; }
+  .models-heading .models-subheading { font-size: 1rem; line-height: 1.4; }
+  .hero { gap: .8rem; }
+  .hero-mascot { width: 96px; height: 96px; }
+  /* 關係圖：改用文字版，不再左右拖曳 */
+  .cars-graph > svg { display: none; }
+  .graph-list { display: block; }
+  .cars-graph { padding: .4rem .8rem .8rem; }
+  .graph-legend .lg-line { display: none; }
+  /* 關係表：每一列變成一張卡片 */
+  .rel-table { min-width: 0; }
+  .rel-table thead { display: none; }
+  .rel-table, .rel-table tbody { display: block; width: 100%; }
+  .rel-table tr { display: grid; grid-template-columns: 1fr auto; column-gap: .6rem; row-gap: .15rem; padding: .7rem .8rem; margin-bottom: .7rem; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+  .rel-table td { display: block; border: 0 !important; padding: 0 !important; width: auto; min-width: 0; background: transparent !important; box-shadow: none !important; }
+  .rel-table td.no-pct { display: none; }
+  .rel-table td:nth-child(1) { grid-column: 1; font-weight: 700; }
+  .rel-table td:nth-child(2) { grid-column: 2; justify-self: end; font-size: .8rem; color: #44525e; background: #eef1f4; border-radius: 999px; padding: .05rem .6rem !important; }
+  .rel-table td:nth-child(3), .rel-table td:nth-child(4), .rel-table td:nth-child(5) { grid-column: 1 / -1; }
+  .rel-table td:nth-child(3):empty, .rel-table td:nth-child(3) { font-size: .9rem; }
+  .rel-table td:nth-child(4) { font-size: .82rem; color: #6b7883; }
+  .rel-table td:nth-child(5) { font-size: .9rem; line-height: 1.6; margin-top: .2rem; }
+  /* 篩選列：單排、左右滑 */
+  .filterbar { flex-wrap: nowrap; overflow-x: auto; padding: 0 0 .25rem; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .filterbar::-webkit-scrollbar { display: none; }
+  .filterbar button { flex: none; white-space: nowrap; }
+  /* 車款卡片：兩欄 */
+  .model-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+  .model-card { padding: .55rem .65rem .7rem; }
+  .model-card .mc-img { width: calc(100% + 1.3rem); margin: -.55rem -.65rem .45rem; }
+  .model-card .mc-name { font-size: .95rem; line-height: 1.25; }
+  .model-card .mc-ja, .model-card .mc-why { display: none; }
+  .model-card .mc-meta { font-size: .75rem; }
+  .car-photo { max-width: none; }
+  .intro-header .post-heading h1, .intro-header .page-heading h1 { font-size: 1.9rem; line-height: 1.2; }
+  .intro-header .post-heading .post-subheading, .intro-header .page-heading .page-subheading, .intro-header [class*="subheading"] { font-size: 1rem !important; line-height: 1.45; margin-top: .3rem; }
+  .info-card { padding: .8rem .9rem; }
+  .info-card dl { grid-template-columns: 1fr 1fr; gap: .6rem .9rem; }
+  .info-card dd { font-size: .92rem; overflow-wrap: anywhere; }
+  .info-card .jump { gap: .5rem 1rem; }
+}

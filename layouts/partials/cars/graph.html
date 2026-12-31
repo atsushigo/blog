@@ -19,6 +19,23 @@
   {{ if .url }}</a>{{ end }}
   {{ end }}
 </svg>
+{{ $nodes := dict }}{{ range $g.nodes }}{{ $nodes = merge $nodes (dict .slug .) }}{{ end }}
+{{ $gl := dict "toyota" "豐田集團" "nissan" "日產・三菱聯盟" "honda" "Honda 體系" "independent" "獨立車廠" "external" "其他公司／組織" }}
+<div class="graph-list" aria-label="關係速覽（文字版）">
+  {{ range slice "toyota" "nissan" "honda" "independent" "external" }}
+    {{ $grp := . }}
+    {{ $items := slice }}
+    {{ range $g.edges }}{{ $n := index $nodes .src }}{{ if and $n (eq $n.group $grp) }}{{ $items = $items | append . }}{{ end }}{{ end }}
+    {{ if $items }}
+    <h3 class="gl-h grp-{{ $grp }}">{{ index $gl $grp }}</h3>
+    <ul>
+      {{ range $items }}{{ $a := index $nodes .src }}{{ $b := index $nodes .dst }}
+      <li>{{ with $a.url }}<a href="{{ . }}">{{ $a.label }}</a>{{ else }}{{ $a.label }}{{ end }} → {{ with $b.url }}<a href="{{ . }}">{{ $b.label }}</a>{{ else }}{{ $b.label }}{{ end }}<span class="gl-tag k-{{ .kind }}">{{ .label }}</span></li>
+      {{ end }}
+    </ul>
+    {{ end }}
+  {{ end }}
+</div>
 <figcaption class="graph-legend">
   <span><i class="lg grp-toyota"></i>豐田集團</span>
   <span><i class="lg grp-nissan"></i>日產・三菱聯盟</span>

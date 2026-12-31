@@ -238,3 +238,37 @@ collections:
               - { name: sources, label: 來源網址, widget: list, field: { name: url, label: 網址, widget: string }, required: false }
               - { name: review, label: 數字待核（頁面顯示「待核」）, widget: boolean, required: false }
               - { name: review_note_zh, label: 待核說明, widget: text, required: false }
+
+  # ───────── 網站外觀（先到 /styles/ 試穿，滿意再填這裡）─────────
+  - name: appearance
+    label: 網站外觀
+    files:
+      - name: style
+        label: 顏色・圓角・字型
+        file: data/cars/style.yaml
+        format: yaml
+        fields:
+          - name: preset
+            label: 顏色組合
+            widget: select
+            options:
+              - { label: 車紅（目前）, value: classic }
+              - { label: 海藍, value: ocean }
+              - { label: 森綠, value: forest }
+              - { label: 夕橙, value: sunset }
+              - { label: 靛紫, value: indigo }
+              - { label: 黑白, value: mono }
+          - { name: accent, label: 自訂主色（可留空；留空＝用上面組合的顏色）, widget: color, required: false }
+          - name: radius
+            label: 圓角
+            widget: select
+            options:
+              - { label: 銳利, value: sharp }
+              - { label: 柔和, value: soft }
+              - { label: 圓潤, value: round }
+          - name: font
+            label: 字型
+            widget: select
+            options:
+              - { label: 黑體, value: sans }
+              - { label: 明體, value: serif }

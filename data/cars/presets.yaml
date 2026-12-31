@@ -1,0 +1,15 @@
+# 外觀預設組合。要新增一組，照格式加在 presets 下面即可。
+presets:
+  classic: {label: 車紅（目前）, accent: '#e94b4b', ink: '#25323d', line: '#e3e8ec'}
+  ocean:   {label: 海藍,        accent: '#2b7bd9', ink: '#1f2d3d', line: '#dde6ee'}
+  forest:  {label: 森綠,        accent: '#2f9e6f', ink: '#22332b', line: '#dfe9e3'}
+  sunset:  {label: 夕橙,        accent: '#f2803a', ink: '#3a2a24', line: '#efe3dc'}
+  indigo:  {label: 靛紫,        accent: '#6c5ce7', ink: '#26233d', line: '#e4e1f0'}
+  mono:    {label: 黑白,        accent: '#111111', ink: '#111111', line: '#e4e4e4'}
+radius:
+  sharp: 4px
+  soft: 12px
+  round: 22px
+fonts:
+  sans:  ''
+  serif: '"Noto Serif TC","Source Han Serif TC","Songti TC","PMingLiU",serif'

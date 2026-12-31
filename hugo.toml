@@ -55,11 +55,6 @@ previewCardImagePlacement = "none"
   filename = "sitemap.xml"
 
 [[menu.main]]
-    name = "首頁"
-    url = "/"
-    weight = 1
-
-[[menu.main]]
     name = "車廠"
     url = "/makers/"
     weight = 2
@@ -73,11 +68,6 @@ previewCardImagePlacement = "none"
     name = "關係圖"
     url = "/relationships/"
     weight = 4
-
-[[menu.main]]
-    name = "專題"
-    url = "/topics/"
-    weight = 5
 
 [[menu.main]]
     name = "關於"
