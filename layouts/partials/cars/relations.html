@@ -10,8 +10,8 @@
 {{ end }}
 {{ if or $mine $ali }}
 <section class="cars-section" id="relations">
-  <h2>與其他車廠的關係</h2>
-  {{ $head := `<thead><tr><th>對象</th><th>關係</th><th>比例</th><th>期間</th><th>說明</th></tr></thead>` | safeHTML }}
+  <h2>{{ i18n "re_title" }}</h2>
+  {{ $head := printf "<thead><tr><th>%s</th><th>%s</th><th>%s</th><th>%s</th><th>%s</th></tr></thead>" (i18n "re_th_who") (i18n "re_th_rel") (i18n "re_th_pct") (i18n "re_th_period") (i18n "re_th_note") | safeHTML }}
   {{ $cur := slice }}{{ $past := slice }}
   {{ range sort $mine "since" "desc" }}{{ if .until }}{{ $past = $past | append . }}{{ else }}{{ $cur = $cur | append . }}{{ end }}{{ end }}
   {{ if $cur }}
@@ -20,7 +20,7 @@
   </tbody></table></div>
   {{ end }}
   {{ if $past }}
-  <details class="past-details"><summary>過去的關係（{{ len $past }}）</summary>
+  <details class="past-details"><summary>{{ i18n "re_past" (dict "n" (len $past)) }}</summary>
     <div class="table-responsive"><table class="table cars-table rel-table">{{ $head }}<tbody>
       {{ range $past }}{{ partial "cars/relrow.html" (dict "r" . "slug" $slug) }}{{ end }}
     </tbody></table></div>
@@ -28,8 +28,8 @@
   {{ end }}
   {{ if $ali }}
   {{ $seen := slice }}
-  <p class="ali-line"><strong>現行聯盟／合作：</strong>
-    {{ range $ali }}{{ $o := cond (eq .from $slug) .to .from }}{{ if not (in $seen $o) }}{{ $seen = $seen | append $o }}{{ if gt (len $seen) 1 }}、{{ end }}{{ partial "cars/name.html" $o }}{{ end }}{{ end }}
+  <p class="ali-line"><strong>{{ i18n "re_ali" }}</strong>
+    {{ range $ali }}{{ $o := cond (eq .from $slug) .to .from }}{{ if not (in $seen $o) }}{{ $seen = $seen | append $o }}{{ if gt (len $seen) 1 }}{{ i18n "sep" }}{{ end }}{{ partial "cars/name.html" $o }}{{ end }}{{ end }}
   </p>
   {{ end }}
 </section>

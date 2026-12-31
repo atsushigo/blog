@@ -1,6 +1,6 @@
 {{ $seg := .Params.segment }}
 <a class="model-card" href="{{ .RelPermalink }}" data-seg="{{ $seg }}" data-era="{{ .Params.era }}" data-maker="{{ .Params.maker }}"
-   data-text="{{ printf "%s %s %s %s" .Params.name_en .Params.name_ja .Params.series_zh .Params.why_known_zh | lower }}">
+   data-text="{{ printf "%s %s %s %s %s" .Params.name_en .Params.name_ja .Params.series_zh .Params.why_known_zh (partial "cars/t.html" (dict "o" .Params "k" "why_known")) | lower }}">
   {{ with .Params.image }}
   {{ $b := path.Base . | strings.TrimSuffix ".jpg" }}
   {{ $thumb := printf "/img/cars/thumbs/%s.webp" $b }}
@@ -8,11 +8,11 @@
   <span class="mc-ph"{{ with index site.Data.cars.imgmeta $b }} style="{{ printf "background-image:url(%s)" . | safeCSS }}"{{ end }}><img class="mc-img" src="{{ cond $ok $thumb . }}" alt="" width="480" height="288" loading="lazy" decoding="async"></span>
   {{ end }}
   <span class="mc-top">
-    <span class="seg seg-{{ $seg }}">{{ index site.Data.cars.labels.segment $seg }}</span>
-    {{ if eq .Params.era "historic" }}<span class="era-tag">歷史名車</span>{{ end }}
+    <span class="seg seg-{{ $seg }}">{{ i18n (printf "seg_%s" $seg) }}</span>
+    {{ if eq .Params.era "historic" }}<span class="era-tag">{{ i18n "era_historic" }}</span>{{ end }}
   </span>
   <strong class="mc-name">{{ .Params.name_en }}</strong>
   <span class="mc-ja">{{ .Params.name_ja }}</span>
-  <span class="mc-meta">{{ substr .Params.debut 0 4 }} 年登場</span>
-  <span class="mc-why">{{ .Params.why_known_zh | truncate 54 }}</span>
+  <span class="mc-meta">{{ i18n "debut_y" (dict "y" (substr .Params.debut 0 4)) }}</span>
+  <span class="mc-why">{{ partial "cars/t.html" (dict "o" .Params "k" "why_known") | truncate (cond (eq (partial "cars/lang.html" .) "zh") 54 110) }}</span>
 </a>

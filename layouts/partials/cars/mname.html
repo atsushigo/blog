@@ -1,0 +1,13 @@
+{{- /* 車廠／公司的顯示名（純文字）。參數：slug */ -}}
+{{- $slug := . -}}
+{{- $l := partial "cars/lang.html" . -}}
+{{- $p := site.GetPage (printf "/makers/%s" $slug) -}}
+{{- $e := index site.Data.cars.entities $slug -}}
+{{- $out := "" -}}
+{{- if eq $l "zh" -}}
+  {{- if $p -}}{{- $out = $p.Title -}}{{- else if $e -}}{{- $out = $e.name -}}{{- else -}}{{- $out = $slug -}}{{- end -}}
+{{- else -}}
+  {{- with index site.Data.cars.names $slug -}}{{- $out = index . $l | default "" -}}{{- end -}}
+  {{- if not $out -}}{{- if $p -}}{{- $out = $p.Params.name_en -}}{{- else if $e -}}{{- $out = $e.name_en -}}{{- else -}}{{- $out = $slug -}}{{- end -}}{{- end -}}
+{{- end -}}
+{{- return $out -}}

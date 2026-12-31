@@ -1,3 +1,21 @@
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: "Wordmark"; src: url("/fonts/wordmark.woff2") format("woff2"); font-display: swap; }
+:root { --t-more: "{{ i18n "f_more" }}"; --t-less: "{{ i18n "f_less" }}"; }
+</style>
+<script>
+/* 第一次從根網址進來、而且還沒選過語言時，依瀏覽器語言帶去英文／日文版 */
+(function () {
+  try {
+    var p = location.pathname;
+    if (p !== '/' && p !== '/index.html') return;
+    if (localStorage.getItem('lang-choice')) return;
+    var l = (navigator.language || '').toLowerCase();
+    var to = l.indexOf('ja') === 0 ? '/ja/' : (l.indexOf('en') === 0 ? '/en/' : '');
+    if (to) location.replace(to);
+  } catch (e) {}
+})();
+</script>
 {{- /* 外觀設定：把 data/cars/style.yaml 轉成 CSS 變數；另外提供 /styles/ 頁的即時試穿 */ -}}
 {{- $s := site.Data.cars.style | default dict -}}
 {{- $p := site.Data.cars.presets -}}

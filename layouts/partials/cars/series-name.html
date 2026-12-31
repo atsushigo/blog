@@ -1,0 +1,3 @@
+{{- /* 系列的顯示名（非繁中語言）：由系列 slug 轉成 Title Case。參數：該系列的任一車款頁 */ -}}
+{{- $s := "" -}}{{- with .Params.series -}}{{- $s = index . 0 -}}{{- end -}}
+{{- return (title (replace $s "-" " ")) -}}

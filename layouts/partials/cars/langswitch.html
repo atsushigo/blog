@@ -1,0 +1,18 @@
+{{- /* 語言切換：地球圖示＋目前語言，點開選擇。連到「目前這一頁」的其他語言版；沒有該語言版就連到該語言首頁。 */ -}}
+{{ $page := . }}
+{{ $cur := site.Language.Lang }}
+{{ $short := dict "zh-tw" "繁中" "en" "EN" "ja" "日本語" }}
+<details class="lang-switch">
+  <summary aria-label="{{ i18n "lang_label" }}" title="{{ i18n "lang_label" }}">
+    <svg class="lang-ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 12h17M12 3c2.6 2.4 4 5.5 4 9s-1.4 6.6-4 9c-2.6-2.4-4-5.5-4-9s1.4-6.6 4-9z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+    <span class="lang-cur">{{ index $short (lower $cur) }}</span>
+  </summary>
+  <ul class="lang-menu">
+    {{ range site.Home.AllTranslations }}
+      {{ $l := .Language }}
+      {{ $target := .RelPermalink }}
+      {{ range $page.AllTranslations }}{{ if eq .Language.Lang $l.Lang }}{{ $target = .RelPermalink }}{{ end }}{{ end }}
+      <li><a href="{{ $target }}" hreflang="{{ $l.Lang }}" lang="{{ $l.Lang }}" data-lang="{{ lower $l.Lang }}"{{ if eq $l.Lang $cur }} class="is-cur" aria-current="true"{{ end }}>{{ $l.LanguageName }}</a></li>
+    {{ end }}
+  </ul>
+</details>

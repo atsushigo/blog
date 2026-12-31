@@ -1,12 +1,12 @@
 {{ with .Params.opinions }}
 {{ $img := resources.Get "/img/mascot.svg" }}
 <section class="cars-section opinions" id="opinions">
-  <h2>作者觀點
-    {{ if ne $.Params.opinions_status "confirmed" }}<span class="badge-draft" title="這些是草稿，尚未經作者確認">草稿・待確認</span>{{ end }}
+  <h2>{{ i18n "op_title" }}
+    {{ if ne $.Params.opinions_status "confirmed" }}<span class="badge-draft" title="{{ i18n "op_draft_tip" }}">{{ i18n "op_draft" }}</span>{{ end }}
   </h2>
   <div class="opinion-card">
-    <img src="{{ $img.RelPermalink }}" alt="車車小幫手" class="opinion-avatar" width="56" height="56">
-    <ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+    <img src="{{ $img.RelPermalink }}" alt="{{ i18n "mascot" }}" class="opinion-avatar" width="56" height="56">
+    <ul>{{ range (partial "cars/tlist.html" (dict "o" $.Params "k" "opinions")) }}<li>{{ . }}</li>{{ end }}</ul>
   </div>
 </section>
 {{ end }}

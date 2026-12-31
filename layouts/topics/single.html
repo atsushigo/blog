@@ -1,9 +1,10 @@
 {{ define "header" }}<!-- topic page: custom heading below -->{{ end }}
 {{ define "main" }}
 <div class="container cars-page nav-pad topic-page" role="main">
-  <p class="crumb"><a href="/topics/">專題</a></p>
+  <p class="crumb"><a href="{{ "/topics/" | relLangURL }}">{{ i18n "tp_crumb" }}</a></p>
   <h1 class="page-title">{{ .Title }}</h1>
   {{ with .Params.description }}<p class="lead-text">{{ . }}</p>{{ end }}
+  {{ partial "cars/langnotice.html" . }}
   <article class="topic-body cars-intro">{{ .Content }}</article>
 
   {{ $segs := .Params.segments_shown }}
@@ -11,14 +12,14 @@
   {{ $models := slice }}
   {{ range site.RegularPages }}{{ if and (eq .Section "models") (in $segs .Params.segment) }}{{ $models = $models | append . }}{{ end }}{{ end }}
   <section class="cars-section">
-    <h2>本站收錄的代表車款 <small class="muted">（{{ len $models }} 款）</small></h2>
+    <h2>{{ i18n "tp_models" }} <small class="muted">（{{ i18n "n_models" (dict "n" (len $models)) }}）</small></h2>
     <div class="model-grid">{{ range $models.ByParam "debut" }}{{ partial "cars/model-card.html" . }}{{ end }}</div>
   </section>
   {{ end }}
 
   {{ with .Params.related_topics }}
   <section class="cars-section">
-    <h2>延伸閱讀</h2>
+    <h2>{{ i18n "tp_related" }}</h2>
     <div class="topic-list">
       {{ range . }}{{ with site.GetPage (printf "/topics/%s" .) }}<a class="topic-card" href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><span>{{ .Params.description }}</span></a>{{ end }}{{ end }}
     </div>
@@ -26,6 +27,6 @@
   {{ end }}
 
   {{ partial "cars/sources.html" . }}
-  {{ with .Params.updated }}<p class="data-asof">最後更新：{{ . }}</p>{{ end }}
+  {{ with .Params.updated }}<p class="data-asof">{{ i18n "tp_updated" }}{{ . }}</p>{{ end }}
 </div>
 {{ end }}

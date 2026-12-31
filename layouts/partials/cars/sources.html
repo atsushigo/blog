@@ -1,7 +1,7 @@
 {{ $src := .Params.sources }}
 {{ if $src }}
 <details class="cars-sources">
-  <summary>來源（{{ len $src }}）</summary>
+  <summary>{{ i18n "sources_n" (dict "n" (len $src)) }}</summary>
   <ol>
     {{ range $src }}<li><a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ . | replaceRE "^https?://(www\\.)?" "" | truncate 70 }}</a></li>{{ end }}
   </ol>

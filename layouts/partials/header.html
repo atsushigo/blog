@@ -4,8 +4,8 @@
 {{ if .Site.Params.subtitle }}{{ $.Scratch.Set "subtitle" .Site.Params.subtitle }}{{ end }}
 {{ if .Site.Params.bigimg }}{{ $.Scratch.Set "bigimg" .Site.Params.bigimg }}{{ end }}
 {{ else }}
-{{ $.Scratch.Set "title" .Title }}
-{{ if .Params.subtitle }}{{ $.Scratch.Set "subtitle" .Params.subtitle }}{{ end }}
+{{ $.Scratch.Set "title" (partial "cars/ptitle.html" .) }}
+{{ if and .Params.subtitle (or (eq (partial "cars/lang.html" .) "zh") (ne .Section "models")) }}{{ $.Scratch.Set "subtitle" .Params.subtitle }}{{ end }}
 {{ if .Params.bigimg }}{{ $.Scratch.Set "bigimg" .Params.bigimg }}{{ end }}
 {{ end }}
 {{ $bigimg := $.Scratch.Get "bigimg" }}

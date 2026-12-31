@@ -1,0 +1,42 @@
+# 車廠／公司的英文、日文顯示名（繁中名稱沿用各頁的標題與 entities.yaml）。
+toyota: {en: Toyota, ja: トヨタ自動車}
+lexus: {en: Lexus, ja: レクサス}
+gr: {en: GR (GAZOO Racing), ja: GR（GAZOO Racing）}
+daihatsu: {en: Daihatsu, ja: ダイハツ}
+hino: {en: Hino, ja: 日野自動車}
+scion: {en: Scion, ja: サイオン}
+nissan: {en: Nissan, ja: 日産自動車}
+infiniti: {en: Infiniti, ja: インフィニティ}
+nismo: {en: Nismo, ja: ニスモ}
+datsun: {en: Datsun, ja: ダットサン}
+mitsubishi-motors: {en: Mitsubishi Motors, ja: 三菱自動車}
+honda: {en: Honda, ja: ホンダ}
+acura: {en: Acura, ja: アキュラ}
+mazda: {en: Mazda, ja: マツダ}
+subaru: {en: Subaru, ja: スバル}
+suzuki: {en: Suzuki, ja: スズキ}
+isuzu: {en: Isuzu, ja: いすゞ自動車}
+toyota-industries: {en: Toyota Industries, ja: 豊田自動織機}
+toyota-fudosan: {en: Toyota Fudosan, ja: トヨタ不動産}
+century: {en: Century, ja: センチュリー}
+archion: {en: ARCHION, ja: ARCHION}
+mitsubishi-fuso: {en: Mitsubishi Fuso, ja: 三菱ふそう}
+daimler-truck: {en: Daimler Truck, ja: ダイムラー・トラック}
+jidosha-seizo: {en: Jidosha Seizo, ja: 自動車製造}
+prince-motor: {en: Prince Motor, ja: プリンス自動車工業}
+autech: {en: Autech, ja: オーテック}
+nissan-alliance: {en: Renault–Nissan–Mitsubishi Alliance, ja: ルノー・日産・三菱アライアンス}
+renault: {en: Renault, ja: ルノー}
+nmkv: {en: NMKV, ja: NMKV}
+sony-honda-mobility: {en: Sony Honda Mobility, ja: ソニー・ホンダモビリティ}
+mitsubishi-heavy-industries: {en: Mitsubishi Heavy Industries, ja: 三菱重工業}
+mitsubishi-corporation: {en: Mitsubishi Corporation, ja: 三菱商事}
+mitsubishi-group: {en: Mitsubishi Group, ja: 三菱グループ}
+chrysler: {en: Chrysler, ja: クライスラー}
+ford: {en: Ford, ja: フォード}
+gm: {en: General Motors, ja: ゼネラルモーターズ}
+volkswagen: {en: Volkswagen, ja: フォルクスワーゲン}
+volvo: {en: Volvo, ja: ボルボ}
+nakajima-aircraft: {en: Nakajima Aircraft, ja: 中島飛行機}
+maruti-suzuki: {en: Maruti Suzuki (India), ja: マルチ・スズキ（インド）}
+ud-trucks: {en: UD Trucks, ja: UDトラックス}

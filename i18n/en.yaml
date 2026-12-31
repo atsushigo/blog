@@ -1,0 +1,354 @@
+- id: lang_notice
+  translation: The descriptive text on this page is currently available in Traditional Chinese only. The interface, names and categories are translated.
+- id: mascot
+  translation: Car Buddy
+- id: sep
+  translation: ', '
+- id: sep_period
+  translation: '. '
+- id: debut_y
+  translation: First appeared {{ .y }}
+- id: photo_credit
+  translation: 'Photo: '
+- id: photo_resized
+  translation: ' (resized)'
+- id: views_styles
+  translation: Try styles
+- id: not_found
+  translation: Page not found.
+- id: poweredBy
+  translation: Built with <a href="https://gohugo.io">Hugo</a> and the lightbi-hugo theme | Compiled for academic and research use; non-commercial
+- id: toggle_dark
+  translation: Toggle dark mode
+- id: lang_label
+  translation: Language
+- id: skip
+  translation: Compiled by (virtual character)
+- id: t_home
+  translation: Japan Car Guide
+- id: t_makers
+  translation: Makers & Brands
+- id: d_makers
+  translation: 'Makers and brands seen on Japanese roads: positioning, group ties and timelines'
+- id: t_models
+  translation: Models
+- id: d_models
+  translation: Browse common Japanese models by maker, series and body type
+- id: t_topics
+  translation: Topics
+- id: d_topics
+  translation: Japan's vehicle rules, terms and body types. Read these first and the makers and models will be easier to follow.
+- id: t_rel
+  translation: Maker Relationship Map
+- id: d_rel
+  translation: Capital and brand ties among the Toyota group, the Nissan alliance and independent makers
+- id: t_about
+  translation: About
+- id: t_segment
+  translation: 'Segment: {{ .name }}'
+- id: t_series
+  translation: 'Series: {{ .name }}'
+- id: h_browse
+  translation: Browse makers
+- id: h_rel
+  translation: See the map
+- id: h_find
+  translation: Find a model
+- id: h_sub
+  translation: Makers, models and who owns whom — all in one place
+- id: h_desc
+  translation: A guide to the makers, brand relationships, timelines and models seen on Japanese roads. Sources are cited; compiled for academic and research purposes.
+- id: stat_makers
+  translation: Makers & brands
+- id: stat_models
+  translation: Models
+- id: stat_events
+  translation: Timeline events
+- id: stat_rels
+  translation: Ownership & brand ties
+- id: h_groups
+  translation: Four groups
+- id: h_who
+  translation: Who is tied to whom?
+- id: h_full
+  translation: Full guide →
+- id: h_start
+  translation: Start here
+- id: h_alltopics
+  translation: All topics →
+- id: s1t
+  translation: Toyota and its family
+- id: s1d
+  translation: Are Lexus, Daihatsu and Hino spin-offs or subsidiaries?
+- id: s2t
+  translation: What is a kei car?
+- id: s2d
+  translation: Japan's smallest class of car, and why they are everywhere.
+- id: s3t
+  translation: Nissan and the alliance
+- id: s3d
+  translation: Cross-shareholdings among Renault, Mitsubishi and Nissan.
+- id: ma_ja
+  translation: Japanese name
+- id: ma_en
+  translation: English name
+- id: ma_founded
+  translation: Founded
+- id: ma_hq
+  translation: Headquarters
+- id: ma_type
+  translation: Type
+- id: ma_group
+  translation: Group
+- id: ma_parent
+  translation: Parent
+- id: j_rel
+  translation: Relations
+- id: j_tl
+  translation: Timeline
+- id: j_models
+  translation: Models ({{ .n }})
+- id: j_op
+  translation: Take
+- id: ma_models
+  translation: Models
+- id: segbar
+  translation: Share by body type
+- id: n_models
+  translation: '{{ .n }} models'
+- id: n_models_car
+  translation: '{{ .n }} models'
+- id: n_events
+  translation: '{{ .n }} events'
+- id: founded_y
+  translation: Est. {{ .y }}
+- id: asof
+  translation: Data compiled in December 2026. Ownership and stake percentages change over time. Every timeline entry and relation cites a source.
+- id: mk_lead
+  translation: Grouped by family. Open one to see its relations, timeline and models.
+- id: mo_maker
+  translation: Maker
+- id: mo_series
+  translation: Series
+- id: mo_segment
+  translation: Segment
+- id: mo_debut
+  translation: First appeared
+- id: mo_era
+  translation: Status
+- id: mo_gr
+  translation: GR versions
+- id: mo_gens
+  translation: Generations
+- id: mo_gens_aria
+  translation: Generation timeline chart
+- id: th_gen
+  translation: Generation
+- id: th_years
+  translation: Years
+- id: th_note
+  translation: Notes
+- id: mo_same
+  translation: Same series
+- id: q_aria
+  translation: At a glance
+- id: q_title
+  translation: At a glance
+- id: q_cur
+  translation: Current generation
+- id: q_last
+  translation: Last generation
+- id: q_gens
+  translation: '{{ .years }} · {{ .n }} generations'
+- id: q_fit
+  translation: Good for
+- id: q_point
+  translation: POINT
+- id: op_title
+  translation: Editor's take
+- id: op_draft
+  translation: Draft · to be confirmed
+- id: op_draft_tip
+  translation: These are drafts not yet confirmed by the author
+- id: re_title
+  translation: Relations with other makers
+- id: re_th_who
+  translation: Counterpart
+- id: re_th_rel
+  translation: Relation
+- id: re_th_pct
+  translation: Share
+- id: re_th_period
+  translation: Period
+- id: re_th_note
+  translation: Notes
+- id: re_past
+  translation: Past relations ({{ .n }})
+- id: re_ali
+  translation: 'Current alliances / partners:'
+- id: unverified
+  translation: Unverified
+- id: source
+  translation: Source
+- id: sources_n
+  translation: Sources ({{ .n }})
+- id: tl_title
+  translation: Timeline
+- id: tl_n
+  translation: ({{ .n }} entries)
+- id: tl_all
+  translation: All
+- id: tl_corp
+  translation: Corporate / capital
+- id: tl_brand
+  translation: Brands
+- id: tl_model
+  translation: Models
+- id: tl_other
+  translation: Other
+- id: tl_mid
+  translation: 'Confidence: medium'
+- id: tl_mid_tip
+  translation: Few sources; needs cross-checking
+- id: f_search_ph
+  translation: Search models (e.g. Prius, kei car, sports car)
+- id: f_search_aria
+  translation: Search models
+- id: f_seg
+  translation: Type
+- id: f_era
+  translation: Era
+- id: f_maker
+  translation: Maker
+- id: f_all
+  translation: All
+- id: f_lead
+  translation: Filter by type, era, maker or keyword — conditions can be combined.
+- id: f_show
+  translation: Showing {{ .a }} / {{ .b }}
+- id: f_none
+  translation: No models match.
+- id: f_back
+  translation: ↑ Back to filters
+- id: f_more
+  translation: Tap to expand ▾
+- id: f_less
+  translation: Collapse ▴
+- id: term_back
+  translation: ← Back to all models
+- id: tp_group_rules
+  translation: Rules & terms
+- id: tp_group_types
+  translation: Body types
+- id: tp_crumb
+  translation: Topics
+- id: tp_models
+  translation: Models covered on this site
+- id: tp_related
+  translation: Further reading
+- id: tp_updated
+  translation: 'Last updated: '
+- id: rl_lead
+  translation: The tag beside each company shows its role. Click a maker's name for details.
+- id: rl_confuse
+  translation: Easy-to-mix-up points
+- id: rl_c1
+  translation: '<b>Brand ≠ subsidiary</b>: Lexus and GR are brands Toyota created itself, not separate companies. Daihatsu is a subsidiary (100% owned by Toyota) and a separate legal entity.'
+- id: rl_c2
+  translation: '<b>Hino no longer sits directly under Toyota</b>: Hino belongs to the commercial-vehicle holding company ARCHION; Toyota is linked only through its roughly 25% stake in ARCHION.'
+- id: rl_c3
+  translation: '<b>A stake ≠ a subsidiary</b>: Subaru, Mazda, Suzuki and Isuzu only have minority cross-holdings with Toyota and are run independently.'
+- id: rl_c4
+  translation: '<b>Alliance</b>: Nissan and Renault hold each other''s shares; Nissan also holds shares in Mitsubishi Motors. All three keep their own brands.'
+- id: rl_review
+  translation: Figures still to be verified
+- id: rl_review_d
+  translation: Sources disagree on the figures below, or no official number has been found. They are marked “Unverified” on the pages.
+- id: fam_key
+  translation: 'Start with the tags: the colored label beside each company shows its relation to the core company'
+- id: fam_parent
+  translation: Parent
+- id: fam_parent_d
+  translation: The core company of this group
+- id: fam_holds
+  translation: Stake
+- id: seg_kei
+  translation: Kei car
+- id: seg_compact
+  translation: Compact
+- id: seg_sedan
+  translation: Sedan
+- id: seg_suv
+  translation: SUV
+- id: seg_minivan
+  translation: Minivan / MPV
+- id: seg_sports
+  translation: Sports car
+- id: seg_truck
+  translation: Truck
+- id: seg_van
+  translation: Commercial van
+- id: seg_luxury
+  translation: Luxury
+- id: era_current
+  translation: Current
+- id: era_historic
+  translation: Classic
+- id: st_active
+  translation: Active
+- id: st_defunct
+  translation: Defunct
+- id: st_merged
+  translation: Merged
+- id: mt_maker
+  translation: Maker
+- id: mt_brand
+  translation: Brand
+- id: mt_defunct
+  translation: Defunct brand
+- id: grp_toyota-group
+  translation: Toyota Group
+- id: grp_nissan-alliance
+  translation: Nissan–Mitsubishi Alliance
+- id: grp_honda-group
+  translation: Honda family
+- id: grp_independent
+  translation: Independent makers
+- id: rel_owns
+  translation: Owns｜Owned by
+- id: rel_subsidiary
+  translation: Is its subsidiary｜Subsidiary
+- id: rel_brand_of
+  translation: Is its brand｜Brand
+- id: rel_equity_stake
+  translation: Holds a stake in｜Stake held by
+- id: rel_alliance
+  translation: Alliance / partner｜Alliance / partner
+- id: rel_spun_off_from
+  translation: Spun off from｜Spun off
+- id: rel_merged_into
+  translation: Merged into｜Absorbed
+- id: rel_renamed_from
+  translation: Renamed from｜Renamed to
+- id: ev_founding
+  translation: Founding
+- id: ev_split
+  translation: Spin-off
+- id: ev_merger
+  translation: Merger
+- id: ev_acquisition
+  translation: Acquisition
+- id: ev_investment
+  translation: Investment
+- id: ev_alliance
+  translation: Alliance
+- id: ev_brand_launch
+  translation: Brand
+- id: ev_model_launch
+  translation: Model
+- id: ev_milestone
+  translation: Milestone
+- id: ev_scandal
+  translation: Incident
+- id: ev_exit
+  translation: Exit

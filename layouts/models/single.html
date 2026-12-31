@@ -9,12 +9,12 @@
 
   <section class="info-card">
     <dl>
-      <div><dt>車廠</dt><dd>{{ with $maker }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</dd></div>
-      <div><dt>系列</dt><dd>{{ range .Params.series }}<a href="/series/{{ . }}/">{{ $.Params.series_zh }}</a>{{ end }}</dd></div>
-      <div><dt>分類</dt><dd><a class="seg seg-{{ .Params.segment }}" href="/segments/{{ .Params.segment }}/">{{ index $lab.segment .Params.segment }}</a></dd></div>
-      <div><dt>首次登場</dt><dd>{{ .Params.debut }}</dd></div>
-      <div><dt>定位</dt><dd><span class="pill">{{ index $lab.era .Params.era }}</span></dd></div>
-      {{ with .Params.related_models }}<div><dt>GR 版本</dt><dd>{{ range . }}{{ $r := site.GetPage (printf "/models/%s" .) }}{{ with $r }}<a href="{{ .RelPermalink }}">{{ .Params.name_en }}</a> {{ end }}{{ end }}</dd></div>{{ end }}
+      <div><dt>{{ i18n "mo_maker" }}</dt><dd>{{ with $maker }}<a href="{{ .RelPermalink }}">{{ partial "cars/mname.html" .Params.slug }}</a>{{ end }}</dd></div>
+      <div><dt>{{ i18n "mo_series" }}</dt><dd>{{ range .Params.series }}<a href="{{ printf "/series/%s/" . | relLangURL }}">{{ if eq (partial "cars/lang.html" $) "zh" }}{{ $.Params.series_zh }}{{ else }}{{ partial "cars/series-name.html" $ }}{{ end }}</a>{{ end }}</dd></div>
+      <div><dt>{{ i18n "mo_segment" }}</dt><dd><a class="seg seg-{{ .Params.segment }}" href="{{ printf "/segments/%s/" .Params.segment | relLangURL }}">{{ i18n (printf "seg_%s" .Params.segment) }}</a></dd></div>
+      <div><dt>{{ i18n "mo_debut" }}</dt><dd>{{ .Params.debut }}</dd></div>
+      <div><dt>{{ i18n "mo_era" }}</dt><dd><span class="pill">{{ i18n (printf "era_%s" .Params.era) }}</span></dd></div>
+      {{ with .Params.related_models }}<div><dt>{{ i18n "mo_gr" }}</dt><dd>{{ range . }}{{ $r := site.GetPage (printf "/models/%s" .) }}{{ with $r }}<a href="{{ .RelPermalink }}">{{ .Params.name_en }}</a> {{ end }}{{ end }}</dd></div>{{ end }}
     </dl>
   </section>
 
@@ -22,8 +22,8 @@
 
   {{ if $gens }}
   <section class="cars-section" id="generations">
-    <h2>世代</h2>
-    <div class="gen-chart" aria-label="世代年份圖">
+    <h2>{{ i18n "mo_gens" }}</h2>
+    <div class="gen-chart" aria-label="{{ i18n "mo_gens_aria" }}">
       {{ range $gens }}
         {{ $parts := split (string .years) "～" }}
         {{ $s := int (substr (index $parts 0) 0 4) }}
@@ -40,13 +40,14 @@
     </div>
     <div class="table-responsive">
     <table class="table cars-table">
-      <thead><tr><th>世代</th><th>年份</th><th>備註</th></tr></thead>
-      <tbody>{{ range $gens }}<tr><td class="nowrap">{{ .code }}</td><td class="nowrap">{{ .years }}</td><td>{{ .note }}</td></tr>{{ end }}</tbody>
+      <thead><tr><th>{{ i18n "th_gen" }}</th><th>{{ i18n "th_years" }}</th><th>{{ i18n "th_note" }}</th></tr></thead>
+      <tbody>{{ range $gens }}<tr><td class="nowrap">{{ .code }}</td><td class="nowrap">{{ .years }}</td><td>{{ partial "cars/t.html" (dict "o" . "k" "note" "_" $) | default .note }}</td></tr>{{ end }}</tbody>
     </table>
     </div>
   </section>
   {{ end }}
 
+  {{ partial "cars/langnotice.html" . }}
   {{ with .Content }}<article class="blog-post cars-intro">{{ . }}</article>{{ end }}
   {{ partial "cars/opinions.html" . }}
   {{ partial "cars/sources.html" . }}
@@ -55,7 +56,7 @@
   {{ $same = where $same "Permalink" "ne" .Permalink }}
   {{ if $same }}
   <section class="cars-section">
-    <h2>同系列車款</h2>
+    <h2>{{ i18n "mo_same" }}</h2>
     <div class="model-grid">{{ range $same }}{{ partial "cars/model-card.html" . }}{{ end }}</div>
   </section>
   {{ end }}

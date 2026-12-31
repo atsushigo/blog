@@ -1,14 +1,16 @@
 {{ define "header" }}<!-- list page: custom heading below -->{{ end }}
 {{ define "main" }}
 <div class="container cars-page nav-pad" role="main">
-  <h1 class="page-title">{{ .Title }}</h1>
-  <p class="lead-text">{{ .Params.description }}</p>
+  <h1 class="page-title">{{ partial "cars/ptitle.html" . }}</h1>
+  <p class="lead-text">{{ partial "cars/pdesc.html" . }}</p>
+  {{ partial "cars/langnotice.html" . }}
   {{ $all := .RegularPages }}
-  {{ range slice "制度與名詞" "車型" }}
+  {{ range slice (dict "k" "制度與名詞" "i" "tp_group_rules") (dict "k" "車型" "i" "tp_group_types") }}
+  {{ $gk := .k }}
   <section class="cars-section">
-    <h2>{{ . }}</h2>
+    <h2>{{ i18n .i }}</h2>
     <div class="topic-list">
-    {{ range where $all "Params.group" . }}
+    {{ range where $all "Params.group" $gk }}
       <a class="topic-card" href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><span>{{ with .Params.description }}{{ . }}{{ else }}{{ .Plain | truncate 90 }}{{ end }}</span></a>
     {{ end }}
     </div>

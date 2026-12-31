@@ -1,5 +1,4 @@
 {{- /* 車款一頁速覽卡：照片 + 四條重點 + Point。context = 車款頁 */ -}}
-{{ $lab := site.Data.cars.labels }}
 {{ $gens := .Params.generations }}
 {{ $last := "" }}{{ if $gens }}{{ $last = index $gens (sub (len $gens) 1) }}{{ end }}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -12,22 +11,22 @@
   <symbol id="ic-leaf" viewBox="0 0 24 24"><path d="M5 19c0-9 5-14 15-14 0 10-5 15-14 15M5 19l8-8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="ic-spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
 </svg>
-<section class="quick{{ if not .Params.image }} no-photo{{ end }}" aria-label="一頁速覽">
+<section class="quick{{ if not .Params.image }} no-photo{{ end }}" aria-label="{{ i18n "q_aria" }}">
   {{ if .Params.image }}<div class="quick-photo">{{ partial "cars/figure.html" . }}</div>{{ end }}
   <div class="quick-info">
-    <p class="quick-pill">一眼看懂</p>
+    <p class="quick-pill">{{ i18n "q_title" }}</p>
     <ul class="quick-rows">
-      <li><svg class="ic"><use href="#ic-car"/></svg><span class="q-k">分類</span><span class="q-v"><a href="/segments/{{ .Params.segment }}/">{{ index $lab.segment .Params.segment }}</a></span></li>
-      <li><svg class="ic"><use href="#ic-cal"/></svg><span class="q-k">首次登場</span><span class="q-v">{{ .Params.debut }}</span></li>
-      {{ if $last }}<li><svg class="ic"><use href="#ic-layers"/></svg><span class="q-k">{{ cond (eq .Params.era "current") "現行世代" "最後世代" }}</span><span class="q-v">{{ $last.code }}<small>{{ $last.years }}・共 {{ len $gens }} 代</small></span></li>{{ end }}
-      <li><svg class="ic"><use href="#ic-flag"/></svg><span class="q-k">定位</span><span class="q-v">{{ index $lab.era .Params.era }}</span></li>
+      <li><svg class="ic"><use href="#ic-car"/></svg><span class="q-k">{{ i18n "mo_segment" }}</span><span class="q-v"><a href="{{ printf "/segments/%s/" .Params.segment | relLangURL }}">{{ i18n (printf "seg_%s" .Params.segment) }}</a></span></li>
+      <li><svg class="ic"><use href="#ic-cal"/></svg><span class="q-k">{{ i18n "mo_debut" }}</span><span class="q-v">{{ .Params.debut }}</span></li>
+      {{ if $last }}<li><svg class="ic"><use href="#ic-layers"/></svg><span class="q-k">{{ cond (eq .Params.era "current") (i18n "q_cur") (i18n "q_last") }}</span><span class="q-v">{{ $last.code }}<small>{{ i18n "q_gens" (dict "years" $last.years "n" (len $gens)) }}</small></span></li>{{ end }}
+      <li><svg class="ic"><use href="#ic-flag"/></svg><span class="q-k">{{ i18n "mo_era" }}</span><span class="q-v">{{ i18n (printf "era_%s" .Params.era) }}</span></li>
     </ul>
-    {{ with .Params.fit_for }}
-    <p class="quick-pill alt">適合這樣的人</p>
+    {{ with (partial "cars/tlist.html" (dict "o" .Params "k" "fit_for")) }}
+    <p class="quick-pill alt">{{ i18n "q_fit" }}</p>
     <ul class="quick-rows fit">
-      {{ range $i, $t := first 4 . }}{{ $ic := index (slice "ic-user" "ic-road" "ic-leaf" "ic-spark") $i }}<li><svg class="ic"><use href="#{{ $ic }}"/></svg><span class="q-v">{{ $t }}</span></li>{{ end }}
+      {{ range $i, $t := first 4 (partial "cars/tlist.html" (dict "o" $.Params "k" "fit_for")) }}{{ $ic := index (slice "ic-user" "ic-road" "ic-leaf" "ic-spark") $i }}<li><svg class="ic"><use href="#{{ $ic }}"/></svg><span class="q-v">{{ $t }}</span></li>{{ end }}
     </ul>
     {{ end }}
   </div>
-  <div class="quick-point"><span>重點 POINT</span>{{ .Params.why_known_zh }}</div>
+  <div class="quick-point"><span>{{ i18n "q_point" }}</span>{{ partial "cars/t.html" (dict "o" .Params "k" "why_known") }}</div>
 </section>

@@ -1,0 +1,13 @@
+{{- /* 頁面標題（依語言）。參數：頁面 */ -}}
+{{- $l := partial "cars/lang.html" . -}}
+{{- $t := .Title -}}
+{{- if ne $l "zh" -}}
+  {{- if .IsHome -}}{{- $t = i18n "t_home" -}}
+  {{- else if eq .Section "makers" -}}{{- if .IsPage -}}{{- $t = partial "cars/mname.html" .Params.slug -}}{{- else -}}{{- $t = i18n "t_makers" -}}{{- end -}}
+  {{- else if eq .Section "models" -}}{{- if .IsPage -}}{{- $t = .Params.name_en -}}{{- else -}}{{- $t = i18n "t_models" -}}{{- end -}}
+  {{- else if eq .Section "topics" -}}{{- if not .IsPage -}}{{- $t = i18n "t_topics" -}}{{- end -}}
+  {{- else if eq .Section "relationships" -}}{{- $t = i18n "t_rel" -}}
+  {{- else if eq .Section "about" -}}{{- $t = i18n "t_about" -}}
+  {{- end -}}
+{{- end -}}
+{{- return $t -}}

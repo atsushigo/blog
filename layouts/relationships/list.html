@@ -1,17 +1,17 @@
 {{ define "header" }}<!-- list page: custom heading below -->{{ end }}
 {{ define "main" }}
 <div class="container cars-page nav-pad" role="main">
-  <h1 class="page-title">{{ .Title }}</h1>
-  <p class="lead-text">{{ .Params.description }}。每家公司旁邊的色塊標出它的身分；點車廠名稱可進入詳細頁。</p>
+  <h1 class="page-title">{{ partial "cars/ptitle.html" . }}</h1>
+  <p class="lead-text">{{ partial "cars/pdesc.html" . }}{{ i18n "sep_period" }}{{ i18n "rl_lead" }}</p>
   {{ partial "cars/graph.html" . }}
 
   <section class="cars-section">
-    <h2>最容易搞混的幾件事</h2>
+    <h2>{{ i18n "rl_confuse" }}</h2>
     <ul class="howto">
-      <li><b>品牌 ≠ 子公司</b>：Lexus、GR 是 Toyota 自己創的品牌，並不是另一家公司；Daihatsu 才是子公司（Toyota 持股 100%），是獨立的法人。</li>
-      <li><b>Hino 現在不直接隸屬 Toyota</b>：Hino 屬於商用車控股公司 ARCHION，Toyota 只透過持有 ARCHION 約 25% 與它有關。</li>
-      <li><b>有持股 ≠ 是子公司</b>：Subaru、Mazda、Suzuki、Isuzu 與 Toyota 只是少數持股、互相提攜，各自獨立經營。</li>
-      <li><b>聯盟</b>：Nissan 與 Renault 互相持股；Nissan 另持有 Mitsubishi Motors 的股份，三家各自保有品牌。</li>
+      <li>{{ i18n "rl_c1" | safeHTML }}</li>
+      <li>{{ i18n "rl_c2" | safeHTML }}</li>
+      <li>{{ i18n "rl_c3" | safeHTML }}</li>
+      <li>{{ i18n "rl_c4" | safeHTML }}</li>
     </ul>
   </section>
 
@@ -19,10 +19,10 @@
   {{ range site.Data.cars.relationships.relations }}{{ if .review }}{{ $rev = $rev | append . }}{{ end }}{{ end }}
   {{ if $rev }}
   <section class="cars-section">
-    <h2>仍待核對的數字</h2>
-    <p class="muted">以下資料來源之間有出入或尚未取得官方數字，頁面上會標示「待核」。</p>
+    <h2>{{ i18n "rl_review" }}</h2>
+    <p class="muted">{{ i18n "rl_review_d" }}</p>
     <ul class="howto">
-      {{ range $rev }}<li>{{ partial "cars/name.html" .from }} → {{ partial "cars/name.html" .to }}：{{ .review_note_zh }}</li>{{ end }}
+      {{ range $rev }}<li>{{ partial "cars/name.html" .from }} → {{ partial "cars/name.html" .to }}：{{ partial "cars/t.html" (dict "o" . "k" "review_note") }}</li>{{ end }}
     </ul>
   </section>
   {{ end }}

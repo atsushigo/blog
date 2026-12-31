@@ -1,4 +1,4 @@
-<p class="credits text-muted" style="text-align:center;font-size:.8rem;margin-top:-.4rem"><a href="/styles/">外觀試穿</a></p>
+{{ if eq (partial "cars/lang.html" .) "zh" }}<p class="credits text-muted" style="text-align:center;font-size:.8rem;margin-top:-.4rem"><a href="/styles/">外觀試穿</a></p>{{ end }}
 <script>
 /* 照片載入完成後才淡入（搭配模糊預覽圖，網速慢時畫面不會跳動） */
 (function () {
@@ -22,5 +22,14 @@
   }
   rows.forEach(function (tr) { tr.addEventListener('click', function (e) { if (!mq.matches || e.target.closest('a')) return; if (tr.classList.contains('clamped')) tr.classList.toggle('open'); }); });
   window.addEventListener('load', mark); mq.addEventListener('change', mark); mark();
+})();
+</script>
+<script>
+/* 記住使用者選的語言；點選單外面就收起選單 */
+(function () {
+  var d = document.querySelector('.lang-switch'); if (!d) return;
+  d.addEventListener('click', function (e) { var a = e.target.closest('a[data-lang]'); if (a) { try { localStorage.setItem('lang-choice', a.dataset.lang); } catch (x) {} } });
+  document.addEventListener('click', function (e) { if (!d.contains(e.target)) d.removeAttribute('open'); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') d.removeAttribute('open'); });
 })();
 </script>

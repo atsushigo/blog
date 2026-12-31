@@ -1,0 +1,4 @@
+{{- /* 回傳目前語言的短碼：zh／en／ja */ -}}
+{{- $l := lower site.Language.Lang -}}
+{{- $s := substr $l 0 2 -}}
+{{- return $s -}}

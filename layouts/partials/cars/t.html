@@ -1,0 +1,8 @@
+{{- /* 取「目前語言」的欄位，沒有就退回繁中。用法：partial "cars/t.html" (dict "o" 物件 "k" "title")  → 讀 title_en／title_ja／title_zh */ -}}
+{{- $l := partial "cars/lang.html" . -}}
+{{- $o := .o -}}{{- $k := .k -}}
+{{- $v := "" -}}
+{{- if $o -}}{{- $v = index $o (printf "%s_%s" $k $l) | default "" -}}{{- end -}}
+{{- if and (not $v) $o -}}{{- $v = index $o (printf "%s_zh" $k) | default "" -}}{{- end -}}
+{{- if and (not $v) $o -}}{{- $v = index $o $k | default "" -}}{{- end -}}
+{{- return $v -}}

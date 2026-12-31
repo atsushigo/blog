@@ -6,7 +6,7 @@
       <nav class="navbar navbar-expand-lg navbar-light fixed-top p-0">
         <div class="container">
 
-          <a class="navbar-brand fw-bold" href="{{ "" | absLangURL }}">{{ .Site.Title }}</a>
+          <a class="navbar-brand brand" href="{{ "/" | relLangURL }}" aria-label="{{ .Site.Title }}">{{ partial "cars/logo.html" . }}<span class="brand-word">{{ .Site.Title }}</span></a>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
             aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
@@ -41,8 +41,11 @@
               {{ end }}
               {{ end }}
 
+              <li class="nav-item nav-link lang-item">
+                {{ partial "cars/langswitch.html" . }}
+              </li>
               <li class="nav-item nav-link">
-                <a id="dark-mode-toggle" class="bi bi-moon-stars" role="button"></a>
+                <a id="dark-mode-toggle" class="bi bi-moon-stars" role="button" aria-label="{{ i18n "toggle_dark" }}" title="{{ i18n "toggle_dark" }}"></a>
               </li>
 
               {{ if .Site.Params.lunrSearch }}

@@ -1,0 +1,4 @@
+{{- /* 站內絕對連結（/models/… 這類）自動補上目前語言的前綴，這樣英文／日文頁內文的連結不會跳回中文 */ -}}
+{{- $d := .Destination -}}
+{{- if and (hasPrefix $d "/") (not (hasPrefix $d "//")) -}}{{- $d = $d | relLangURL -}}{{- end -}}
+<a href="{{ $d | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if strings.HasPrefix .Destination "http" }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Text | safeHTML }}</a>

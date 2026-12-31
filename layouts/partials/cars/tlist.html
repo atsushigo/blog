@@ -1,0 +1,5 @@
+{{- /* 清單型欄位的語言版本（例如 fit_for_en）；沒有就退回 fit_for */ -}}
+{{- $l := partial "cars/lang.html" . -}}
+{{- $v := index .o (printf "%s_%s" .k $l) | default slice -}}
+{{- if not $v -}}{{- $v = index .o .k | default slice -}}{{- end -}}
+{{- return $v -}}

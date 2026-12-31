@@ -17,6 +17,67 @@ summaryLength = "30"
     languageName = "繁體中文"
     languageCode = "zh-TW"
     weight = 1
+  [languages.en]
+    languageName = "English"
+    languageCode = "en"
+    title = "Japan Car Guide"
+    weight = 2
+    [languages.en.params]
+      homeTitle = "Japan Car Guide"
+      subtitle = "Makers, models and who owns whom — all in one place"
+      description = "A guide to the makers, brand relationships, timelines and models seen on Japanese roads. Sources are cited; compiled for academic and research purposes."
+      authorInfo = "I'm Car Buddy, a virtual helper living in Japan Car Guide. I organize the makers and models you commonly see in Japan."
+  [languages.ja]
+    languageName = "日本語"
+    languageCode = "ja"
+    title = "日本車図鑑"
+    weight = 3
+    [languages.ja.params]
+      homeTitle = "日本車図鑑"
+      subtitle = "メーカー・車種・資本関係を、ひと目で"
+      description = "日本の道路でよく見るメーカー、ブランド関係、年表、車種をまとめました。出典付きで、学術・調査目的です。"
+      authorInfo = "わたしはクルマ案内人。日本車図鑑に住む架空のキャラクターで、日本でよく見るメーカーと車種を整理しています。"
+
+# 同一份內容（content/）同時給三種語言使用；某語言有翻譯檔時放在 content_en／content_ja，會覆蓋同路徑的原檔。
+[module]
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+    lang = "zh-tw"
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+    lang = "en"
+  [[module.mounts]]
+    source = "content_en"
+    target = "content"
+    lang = "en"
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+    lang = "ja"
+  [[module.mounts]]
+    source = "content_ja"
+    target = "content"
+    lang = "ja"
+  [[module.mounts]]
+    source = "archetypes"
+    target = "archetypes"
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "data"
+    target = "data"
+  [[module.mounts]]
+    source = "i18n"
+    target = "i18n"
+  [[module.mounts]]
+    source = "layouts"
+    target = "layouts"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
 
 [taxonomies]
   series = "series"
@@ -34,7 +95,8 @@ socialShare = false
 delayDisqus = true
 showRelatedPosts = false
 summaryLength = "9"
-lunrSearch = true
+# 導覽列搜尋框（放大鏡）已停用：車款頁有自己的篩選與關鍵字搜尋。要恢復就改回 true。
+lunrSearch = false
 gcse = false
 lastmod = false
 rss = false
@@ -76,5 +138,55 @@ previewCardImagePlacement = "none"
 
 [[menu.main]]
     name = "關於"
+    url = "/about/"
+    weight = 6
+
+[[languages.en.menu.main]]
+    name = "Makers"
+    url = "/makers/"
+    weight = 2
+
+[[languages.en.menu.main]]
+    name = "Models"
+    url = "/models/"
+    weight = 3
+
+[[languages.en.menu.main]]
+    name = "Relations"
+    url = "/relationships/"
+    weight = 4
+
+[[languages.en.menu.main]]
+    name = "Topics"
+    url = "/topics/"
+    weight = 5
+
+[[languages.en.menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 6
+
+[[languages.ja.menu.main]]
+    name = "メーカー"
+    url = "/makers/"
+    weight = 2
+
+[[languages.ja.menu.main]]
+    name = "車種"
+    url = "/models/"
+    weight = 3
+
+[[languages.ja.menu.main]]
+    name = "関係図"
+    url = "/relationships/"
+    weight = 4
+
+[[languages.ja.menu.main]]
+    name = "特集"
+    url = "/topics/"
+    weight = 5
+
+[[languages.ja.menu.main]]
+    name = "このサイトについて"
     url = "/about/"
     weight = 6

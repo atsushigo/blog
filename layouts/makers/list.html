@@ -3,27 +3,28 @@
 {{ $lab := site.Data.cars.labels }}
 {{ $all := .RegularPages }}
 <div class="container cars-page nav-pad" role="main">
-  <h1 class="page-title">{{ .Title }}</h1>
-  <p class="lead-text">{{ .Params.description }}。依體系分組；點進去可看關係、時間線與旗下車款。</p>
+  <h1 class="page-title">{{ partial "cars/ptitle.html" . }}</h1>
+  <p class="lead-text">{{ partial "cars/pdesc.html" . }}{{ i18n "sep_period" }}{{ i18n "mk_lead" }}</p>
+  {{ partial "cars/langnotice.html" . }}
 
   {{ range $g := slice "toyota-group" "nissan-alliance" "honda-group" "independent" }}
     {{ $in := where $all "Params.group" $g }}
     {{ if $in }}
     <section class="cars-section">
-      <h2><span class="pill grp-{{ $g }}">{{ index $lab.group $g }}</span></h2>
+      <h2><span class="pill grp-{{ $g }}">{{ i18n (printf "grp_%s" $g) }}</span></h2>
       <div class="maker-grid">
         {{ range $in.ByWeight }}
         {{ $n := len (where (where site.RegularPages "Section" "models") "Params.maker" .Params.slug) }}
         {{ $ev := 0 }}{{ with index site.Data.cars.timelines .Params.slug }}{{ $ev = len .events }}{{ end }}
         <a class="maker-card grp-{{ $g }}{{ if eq .Params.status "defunct" }} defunct{{ end }}" href="{{ .RelPermalink }}">
-          <strong>{{ .Title }}</strong>
-          {{ if not (strings.Contains .Title .Params.name_en) }}<span class="mk-en">{{ .Params.name_en }}</span>{{ end }}
+          <strong>{{ partial "cars/mname.html" .Params.slug }}</strong>
+          {{ $mn := partial "cars/mname.html" .Params.slug }}{{ if not (strings.Contains $mn .Params.name_en) }}<span class="mk-en">{{ .Params.name_en }}</span>{{ end }}
           <span class="mk-meta">
-            <span class="pill">{{ index $lab.maker_type .Params.maker_type }}</span>
-            {{ if ne .Params.status "active" }}<span class="pill st-{{ .Params.status }}">{{ index $lab.status .Params.status }}</span>{{ end }}
-            <span>成立 {{ substr .Params.founded 0 4 }}</span>
+            <span class="pill">{{ i18n (printf "mt_%s" .Params.maker_type) }}</span>
+            {{ if ne .Params.status "active" }}<span class="pill st-{{ .Params.status }}">{{ i18n (printf "st_%s" .Params.status) }}</span>{{ end }}
+            <span>{{ i18n "founded_y" (dict "y" (substr .Params.founded 0 4)) }}</span>
           </span>
-          <span class="mk-count"><span class="mk-n">{{ $n }} 款車</span><span class="mk-e">{{ $ev }} 筆大事</span></span>
+          <span class="mk-count"><span class="mk-n">{{ i18n "n_models_car" (dict "n" $n) }}</span><span class="mk-e">{{ i18n "n_events" (dict "n" $ev) }}</span></span>
         </a>
         {{ end }}
       </div>

@@ -3,31 +3,31 @@
 {{ $lab := site.Data.cars.labels }}
 {{ $models := .RegularPages }}
 <div class="container cars-page nav-pad" role="main">
-  <h1 class="page-title">{{ .Title }} <small class="muted">（{{ len $models }}）</small></h1>
-  <p class="lead-text">{{ .Params.description }}。可用分類、時代、廠牌或關鍵字篩選，條件可以一起用。</p>
+  <h1 class="page-title">{{ partial "cars/ptitle.html" . }} <small class="muted">（{{ len $models }}）</small></h1>
+  <p class="lead-text">{{ partial "cars/pdesc.html" . }}{{ i18n "sep_period" }}{{ i18n "f_lead" }}</p>
 
   <div class="model-tools">
-    <input type="search" id="mq" class="form-control" placeholder="搜尋車款（例：Prius、輕自動車、跑車）" aria-label="搜尋車款">
-    <div class="fb-row"><span class="fb-label">分類</span>
+    <input type="search" id="mq" class="form-control" placeholder="{{ i18n "f_search_ph" }}" aria-label="{{ i18n "f_search_aria" }}">
+    <div class="fb-row"><span class="fb-label">{{ i18n "f_seg" }}</span>
       <div class="filterbar" id="seg-bar">
-        <button type="button" class="active" data-value="all">全部</button>
-        {{ range $models.GroupByParam "segment" }}<button type="button" data-value="{{ .Key }}" data-label="{{ index $lab.segment .Key }}">{{ index $lab.segment .Key }} <i>{{ len .Pages }}</i></button>{{ end }}
+        <button type="button" class="active" data-value="all">{{ i18n "f_all" }}</button>
+        {{ range $models.GroupByParam "segment" }}<button type="button" data-value="{{ .Key }}" data-label="{{ i18n (printf "seg_%s" .Key) }}">{{ i18n (printf "seg_%s" .Key) }} <i>{{ len .Pages }}</i></button>{{ end }}
       </div>
     </div>
-    <div class="fb-row"><span class="fb-label">時代</span>
+    <div class="fb-row"><span class="fb-label">{{ i18n "f_era" }}</span>
       <div class="filterbar" id="era-bar">
-        <button type="button" class="active" data-value="all">全部</button>
-        <button type="button" data-value="current" data-label="現行">現行 <i></i></button>
-        <button type="button" data-value="historic" data-label="歷史名車">歷史名車 <i></i></button>
+        <button type="button" class="active" data-value="all">{{ i18n "f_all" }}</button>
+        <button type="button" data-value="current" data-label="{{ i18n "era_current" }}">{{ i18n "era_current" }} <i></i></button>
+        <button type="button" data-value="historic" data-label="{{ i18n "era_historic" }}">{{ i18n "era_historic" }} <i></i></button>
       </div>
     </div>
-    <div class="fb-row"><span class="fb-label">廠牌</span>
+    <div class="fb-row"><span class="fb-label">{{ i18n "f_maker" }}</span>
       <div class="filterbar" id="maker-bar">
-        <button type="button" class="active" data-value="all">全部</button>
-        {{ range (site.GetPage "/makers").RegularPages.ByWeight }}{{ $ms := where $models "Params.maker" .Params.slug }}{{ if $ms }}<button type="button" data-value="{{ .Params.slug }}" data-label="{{ replaceRE "（.*）" "" .Title }}">{{ replaceRE "（.*）" "" .Title }} <i>{{ len $ms }}</i></button>{{ end }}{{ end }}
+        <button type="button" class="active" data-value="all">{{ i18n "f_all" }}</button>
+        {{ range (site.GetPage "/makers").RegularPages.ByWeight }}{{ $ms := where $models "Params.maker" .Params.slug }}{{ if $ms }}<button type="button" data-value="{{ .Params.slug }}" data-label="{{ replaceRE "（.*）" "" (partial "cars/mname.html" .Params.slug) }}">{{ replaceRE "（.*）" "" (partial "cars/mname.html" .Params.slug) }} <i>{{ len $ms }}</i></button>{{ end }}{{ end }}
       </div>
     </div>
-    <p id="model-count" class="muted"></p>
+    <p id="model-count" class="muted" data-tpl="{{ i18n "f_show" (dict "a" "{a}" "b" "{b}") }}"></p>
   </div>
 
   <div id="model-groups">
@@ -35,14 +35,14 @@
     {{ $ms := where $models "Params.maker" .Params.slug }}
     {{ if $ms }}
     <section class="cars-section maker-block" data-group>
-      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a> <small class="muted">{{ .Params.name_en }}</small></h2>
+      <h2><a href="{{ .RelPermalink }}">{{ partial "cars/mname.html" .Params.slug }}</a>{{ if eq (partial "cars/lang.html" .) "zh" }} <small class="muted">{{ .Params.name_en }}</small>{{ end }}</h2>
       <div class="model-grid">{{ range $ms.ByParam "debut" }}{{ partial "cars/model-card.html" . }}{{ end }}</div>
     </section>
     {{ end }}
   {{ end }}
   </div>
-  <button type="button" class="to-filter" id="to-filter" hidden>↑ 回到篩選</button>
-  <p id="model-empty" class="muted" hidden>沒有符合條件的車款。</p>
+  <button type="button" class="to-filter" id="to-filter" hidden>{{ i18n "f_back" }}</button>
+  <p id="model-empty" class="muted" hidden>{{ i18n "f_none" }}</p>
 </div>
 {{ end }}
 
@@ -69,7 +69,7 @@
         b.querySelector('i').textContent = n; b.classList.toggle('zero', n === 0 && st[k] !== b.dataset.value);
       });
     });
-    document.getElementById('model-count').textContent = '顯示 ' + shown + ' / ' + cards.length + ' 款';
+    var cEl = document.getElementById('model-count'); cEl.textContent = cEl.dataset.tpl.replace('{a}', shown).replace('{b}', cards.length);
     document.getElementById('model-empty').hidden = shown > 0;
     var u = new URLSearchParams();
     ['seg', 'era', 'maker'].forEach(function (k) { if (st[k] !== 'all') u.set(k, st[k]); });

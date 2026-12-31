@@ -7,34 +7,34 @@
 <div class="container cars-page" role="main">
 
   <section class="hero">
-    <img src="{{ $img.RelPermalink }}" alt="車車小幫手" class="hero-mascot" width="150" height="150">
+    <img src="{{ $img.RelPermalink }}" alt="{{ i18n "mascot" }}" class="hero-mascot" width="150" height="150">
     <div class="hero-text">
-      <h1>{{ site.Title }}</h1>
+      <h1 class="wordmark">{{ site.Title }}</h1>
       <p class="hero-sub">{{ site.Params.subtitle }}</p>
       <p>{{ site.Params.description }}</p>
       <p class="hero-cta">
-        <a class="btn btn-dark" href="/makers/">瀏覽車廠</a>
-        <a class="btn btn-outline-dark" href="/relationships/">看關係圖</a>
-        <a class="btn btn-outline-dark" href="/models/">找車款</a>
+        <a class="btn btn-dark" href="{{ "/makers/" | relLangURL }}">{{ i18n "h_browse" }}</a>
+        <a class="btn btn-outline-dark" href="{{ "/relationships/" | relLangURL }}">{{ i18n "h_rel" }}</a>
+        <a class="btn btn-outline-dark" href="{{ "/models/" | relLangURL }}">{{ i18n "h_find" }}</a>
       </p>
     </div>
   </section>
 
   <section class="stats">
-    <a href="/makers/"><b>{{ len $makers }}</b><span>車廠與品牌</span></a>
-    <a href="/models/"><b>{{ len $models }}</b><span>車款</span></a>
-    <a href="/makers/"><b>{{ $events }}</b><span>時間線事件</span></a>
-    <a href="/relationships/"><b>{{ len site.Data.cars.relationships.relations }}</b><span>資本與品牌關係</span></a>
+    <a href="{{ "/makers/" | relLangURL }}"><b>{{ len $makers }}</b><span>{{ i18n "stat_makers" }}</span></a>
+    <a href="{{ "/models/" | relLangURL }}"><b>{{ len $models }}</b><span>{{ i18n "stat_models" }}</span></a>
+    <a href="{{ "/makers/" | relLangURL }}"><b>{{ $events }}</b><span>{{ i18n "stat_events" }}</span></a>
+    <a href="{{ "/relationships/" | relLangURL }}"><b>{{ len site.Data.cars.relationships.relations }}</b><span>{{ i18n "stat_rels" }}</span></a>
   </section>
 
   <section class="cars-section">
-    <h2>四個體系</h2>
+    <h2>{{ i18n "h_groups" }}</h2>
     <div class="group-grid">
     {{ range $g := slice "toyota-group" "nissan-alliance" "honda-group" "independent" }}
       <div class="group-card grp-{{ $g }}">
-        <h3>{{ index $lab.group $g }}</h3>
+        <h3>{{ i18n (printf "grp_%s" $g) }}</h3>
         <div class="chip-cloud">
-          {{ range (where $makers "Params.group" $g).ByWeight }}<a class="chip{{ if eq .Params.status "defunct" }} defunct{{ end }}" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+          {{ range (where $makers "Params.group" $g).ByWeight }}<a class="chip{{ if eq .Params.status "defunct" }} defunct{{ end }}" href="{{ .RelPermalink }}">{{ partial "cars/mname.html" .Params.slug }}</a>{{ end }}
         </div>
       </div>
     {{ end }}
@@ -42,16 +42,16 @@
   </section>
 
   <section class="cars-section">
-    <h2>誰跟誰有關？ <a class="more" href="/relationships/">看完整說明 →</a></h2>
+    <h2>{{ i18n "h_who" }} <a class="more" href="{{ "/relationships/" | relLangURL }}">{{ i18n "h_full" }}</a></h2>
     {{ partial "cars/graph.html" . }}
   </section>
 
   <section class="cars-section">
-    <h2>先從這裡開始 <a class="more" href="/topics/">所有專題 →</a></h2>
+    <h2>{{ i18n "h_start" }} <a class="more" href="{{ "/topics/" | relLangURL }}">{{ i18n "h_alltopics" }}</a></h2>
     <div class="topic-list">
-      <a class="topic-card" href="/makers/toyota/"><strong>Toyota 與它的家人</strong><span>Lexus、Daihatsu、Hino 到底是分家還是子公司？</span></a>
-      <a class="topic-card" href="/topics/kei-car/"><strong>輕自動車是什麼？</strong><span>日本獨有的最小車種，為什麼路上到處都是。</span></a>
-      <a class="topic-card" href="/makers/nissan/"><strong>日產與聯盟</strong><span>Renault、三菱與 Nissan 的互相持股。</span></a>
+      <a class="topic-card" href="{{ "/makers/toyota/" | relLangURL }}"><strong>{{ i18n "s1t" }}</strong><span>{{ i18n "s1d" }}</span></a>
+      <a class="topic-card" href="{{ "/topics/kei-car/" | relLangURL }}"><strong>{{ i18n "s2t" }}</strong><span>{{ i18n "s2d" }}</span></a>
+      <a class="topic-card" href="{{ "/makers/nissan/" | relLangURL }}"><strong>{{ i18n "s3t" }}</strong><span>{{ i18n "s3d" }}</span></a>
     </div>
   </section>
 </div>
