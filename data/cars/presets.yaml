@@ -1,13 +1,16 @@
 # 外觀預設組合。要新增一組，照格式加在 presets 下面即可。
+# radius / font 是這組的建議值；網站外觀設定若選「跟隨預設組合」（auto）就會用這裡的值。
+# skin 非空時，會啟用對應的整套外觀（目前只有 retro＝復古圖鑑）。
 presets:
-  classic: {label: 車紅（目前）, accent: '#e94b4b', ink: '#25323d', line: '#e3e8ec'}
-  ocean:   {label: 海藍,        accent: '#2b7bd9', ink: '#1f2d3d', line: '#dde6ee'}
-  forest:  {label: 森綠,        accent: '#2f9e6f', ink: '#22332b', line: '#dfe9e3'}
-  sunset:  {label: 夕橙,        accent: '#f2803a', ink: '#3a2a24', line: '#efe3dc'}
-  indigo:  {label: 靛紫,        accent: '#6c5ce7', ink: '#26233d', line: '#e4e1f0'}
-  mono:    {label: 黑白,        accent: '#111111', ink: '#111111', line: '#e4e4e4'}
+  classic: {label: 車紅（目前）, accent: '#e94b4b', ink: '#25323d', line: '#e3e8ec', bg: '#ffffff', card: '#ffffff', radius: soft,  font: sans,  skin: ''}
+  retro:   {label: 復古圖鑑,     accent: '#b5392e', ink: '#2f2a24', line: '#d8cba9', bg: '#f3ead7', card: '#fbf6e9', radius: sharp, font: serif, skin: retro}
+  ocean:   {label: 海藍,        accent: '#2b7bd9', ink: '#1f2d3d', line: '#dde6ee', bg: '#ffffff', card: '#ffffff', radius: soft,  font: sans,  skin: ''}
+  forest:  {label: 森綠,        accent: '#2f9e6f', ink: '#22332b', line: '#dfe9e3', bg: '#ffffff', card: '#ffffff', radius: soft,  font: sans,  skin: ''}
+  sunset:  {label: 夕橙,        accent: '#f2803a', ink: '#3a2a24', line: '#efe3dc', bg: '#ffffff', card: '#ffffff', radius: soft,  font: sans,  skin: ''}
+  indigo:  {label: 靛紫,        accent: '#6c5ce7', ink: '#26233d', line: '#e4e1f0', bg: '#ffffff', card: '#ffffff', radius: soft,  font: sans,  skin: ''}
+  mono:    {label: 黑白,        accent: '#111111', ink: '#111111', line: '#e4e4e4', bg: '#ffffff', card: '#ffffff', radius: sharp, font: sans,  skin: ''}
 radius:
-  sharp: 4px
+  sharp: 3px
   soft: 12px
   round: 22px
 fonts:

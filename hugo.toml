@@ -70,6 +70,11 @@ previewCardImagePlacement = "none"
     weight = 4
 
 [[menu.main]]
+    name = "專題"
+    url = "/topics/"
+    weight = 5
+
+[[menu.main]]
     name = "關於"
     url = "/about/"
     weight = 6

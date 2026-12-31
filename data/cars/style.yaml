@@ -1,6 +1,6 @@
 # 全站外觀設定（也可以在後台「網站外觀」修改）。
 # 先到 /styles/ 試穿，滿意再把選項填在這裡。
-preset: classic   # classic / ocean / forest / sunset / indigo / mono
+preset: retro   # classic / retro / ocean / forest / sunset / indigo / mono
 accent: ''        # 想自訂主色就填，例如 '#d6336c'；留空＝用預設組合的顏色
-radius: soft      # sharp（銳利）/ soft（柔和）/ round（圓潤）
-font: sans        # sans（黑體）/ serif（明體）
+radius: auto      # auto（跟隨預設組合）/ sharp / soft / round
+font: auto        # auto（跟隨預設組合）/ sans / serif

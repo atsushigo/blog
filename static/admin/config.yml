@@ -123,6 +123,7 @@ collections:
       - { name: debut, label: 首次登場（YYYY 或 YYYY-MM）, widget: string }
       - { name: why_known_zh, label: 為什麼在日本常見／有名, widget: text }
       - { name: description, label: 摘要（SEO 用，可同上）, widget: text, required: false }
+      - { name: fit_for, label: 適合這樣的人（作者觀點，每條一句，最多 4 條；留空就不顯示）, widget: list, field: { name: t, label: 內容, widget: string }, required: false }
       - name: generations
         label: 世代
         widget: list
@@ -253,6 +254,7 @@ collections:
             widget: select
             options:
               - { label: 車紅（目前）, value: classic }
+              - { label: 復古圖鑑, value: retro }
               - { label: 海藍, value: ocean }
               - { label: 森綠, value: forest }
               - { label: 夕橙, value: sunset }
@@ -263,6 +265,7 @@ collections:
             label: 圓角
             widget: select
             options:
+              - { label: 跟隨顏色組合, value: auto }
               - { label: 銳利, value: sharp }
               - { label: 柔和, value: soft }
               - { label: 圓潤, value: round }
@@ -270,5 +273,6 @@ collections:
             label: 字型
             widget: select
             options:
+              - { label: 跟隨顏色組合, value: auto }
               - { label: 黑體, value: sans }
               - { label: 明體, value: serif }

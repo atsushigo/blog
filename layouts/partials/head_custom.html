@@ -2,22 +2,28 @@
 {{- $s := site.Data.cars.style | default dict -}}
 {{- $p := site.Data.cars.presets -}}
 {{- $pre := index $p.presets ($s.preset | default "classic") | default (index $p.presets "classic") -}}
+{{- $rad := $s.radius | default "auto" -}}{{- if eq $rad "auto" -}}{{- $rad = $pre.radius -}}{{- end -}}
+{{- $fnt := $s.font | default "auto" -}}{{- if eq $fnt "auto" -}}{{- $fnt = $pre.font -}}{{- end -}}
 <style id="site-style">
-:root{--accent:{{ $s.accent | default $pre.accent }};--ink:{{ $pre.ink }};--line:{{ $pre.line }};--radius:{{ index $p.radius ($s.radius | default "soft") | default "12px" }};}
+:root{--accent:{{ $s.accent | default $pre.accent }};--ink:{{ $pre.ink }};--line:{{ $pre.line }};--bg:{{ $pre.bg }};--card:{{ $pre.card }};--radius:{{ index $p.radius $rad | default "12px" }};}
 </style>
-<style id="site-font">{{ with index $p.fonts ($s.font | default "sans") }}html body, html .cars-page{font-family:{{ . | safeCSS }};}{{ end }}</style>
+<style id="site-font">{{ with index $p.fonts $fnt }}html body, html .cars-page{font-family:{{ . | safeCSS }};}{{ end }}</style>
 <script>
 (function () {
   var P = {{ $p | jsonify | safeJS }};
+  var de = document.documentElement;
+  {{ with $pre.skin }}de.setAttribute('data-skin', {{ . }});{{ end }}
   window.__styleData = P;
   window.applyStyleTryout = function (o) {
-    var r = document.documentElement.style, pre = P.presets[o.preset] || P.presets.classic;
+    var r = de.style, pre = P.presets[o.preset] || P.presets.classic;
+    var rad = (o.radius && o.radius !== 'auto') ? o.radius : pre.radius;
+    var fnt = (o.font && o.font !== 'auto') ? o.font : pre.font;
     r.setProperty('--accent', o.accent || pre.accent);
-    r.setProperty('--ink', pre.ink);
-    r.setProperty('--line', pre.line);
-    r.setProperty('--radius', P.radius[o.radius] || P.radius.soft);
-    var f = P.fonts[o.font];
+    ['ink', 'line', 'bg', 'card'].forEach(function (k) { r.setProperty('--' + k, pre[k]); });
+    r.setProperty('--radius', P.radius[rad] || P.radius.soft);
+    var f = P.fonts[fnt];
     document.getElementById('site-font').textContent = f ? 'html body, html .cars-page{font-family:' + f + ';}' : '';
+    if (pre.skin) de.setAttribute('data-skin', pre.skin); else de.removeAttribute('data-skin');
   };
   try {
     var o = JSON.parse(localStorage.getItem('style-tryout') || 'null');

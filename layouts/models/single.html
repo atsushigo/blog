@@ -18,9 +18,7 @@
     </dl>
   </section>
 
-  {{ partial "cars/figure.html" . }}
-
-  <p class="why-callout"><span>為什麼在日本常見／有名</span>{{ .Params.why_known_zh }}</p>
+  {{ partial "cars/quick.html" . }}
 
   {{ if $gens }}
   <section class="cars-section" id="generations">

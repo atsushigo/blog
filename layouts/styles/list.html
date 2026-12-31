@@ -14,12 +14,12 @@
 
     <h2>圓角</h2>
     <div class="try-row" id="try-radius">
-      <button type="button" data-v="sharp">銳利</button><button type="button" data-v="soft">柔和</button><button type="button" data-v="round">圓潤</button>
+      <button type="button" data-v="auto">跟隨組合</button><button type="button" data-v="sharp">銳利</button><button type="button" data-v="soft">柔和</button><button type="button" data-v="round">圓潤</button>
     </div>
 
     <h2>字型</h2>
     <div class="try-row" id="try-font">
-      <button type="button" data-v="sans">黑體</button><button type="button" data-v="serif">明體</button>
+      <button type="button" data-v="auto">跟隨組合</button><button type="button" data-v="sans">黑體</button><button type="button" data-v="serif">明體</button>
     </div>
   </div>
 
@@ -39,7 +39,7 @@
 <script>
 (function () {
   var site = {{ site.Data.cars.style | default dict | jsonify | safeJS }};
-  var cur = JSON.parse(localStorage.getItem('style-tryout') || 'null') || { preset: site.preset || 'classic', accent: site.accent || '', radius: site.radius || 'soft', font: site.font || 'sans' };
+  var cur = JSON.parse(localStorage.getItem('style-tryout') || 'null') || { preset: site.preset || 'classic', accent: site.accent || '', radius: site.radius || 'auto', font: site.font || 'auto' };
   var $ = function (id) { return document.getElementById(id); };
   function mark() {
     [['try-preset', 'preset'], ['try-radius', 'radius'], ['try-font', 'font']].forEach(function (x) {
@@ -53,7 +53,7 @@
   [['try-preset', 'preset'], ['try-radius', 'radius'], ['try-font', 'font']].forEach(function (x) {
     $(x[0]).addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
-      cur[x[1]] = b.dataset.v; if (x[1] === 'preset') cur.accent = ''; save();
+      cur[x[1]] = b.dataset.v; if (x[1] === 'preset') { cur.accent = ''; cur.radius = 'auto'; cur.font = 'auto'; } save();
     });
   });
   $('try-accent').addEventListener('input', function (e) { cur.accent = e.target.value; save(); });

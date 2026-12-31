@@ -3,10 +3,16 @@
 <div class="container cars-page nav-pad" role="main">
   <h1 class="page-title">{{ .Title }}</h1>
   <p class="lead-text">{{ .Params.description }}</p>
-  <div class="topic-list">
-  {{ range .RegularPages }}
-    <a class="topic-card" href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><span>{{ .Plain | truncate 90 }}</span></a>
+  {{ $all := .RegularPages }}
+  {{ range slice "制度與名詞" "車型" }}
+  <section class="cars-section">
+    <h2>{{ . }}</h2>
+    <div class="topic-list">
+    {{ range where $all "Params.group" . }}
+      <a class="topic-card" href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><span>{{ with .Params.description }}{{ . }}{{ else }}{{ .Plain | truncate 90 }}{{ end }}</span></a>
+    {{ end }}
+    </div>
+  </section>
   {{ end }}
-  </div>
 </div>
 {{ end }}

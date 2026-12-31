@@ -1,7 +1,15 @@
 ---
 title: 日本輕自動車（軽自動車／Kei car）制度與市場
 slug: kei-car
+weight: 2
+group: 制度與名詞
 updated: '2026-12-31'
+segments_shown:
+- kei
+related_topics:
+- body-types
+- plates
+description: 日本獨有的最小車種級距：規格、稅金與主要廠牌。
 sources:
 - https://ja.wikipedia.org/wiki/軽自動車
 - https://en.wikipedia.org/wiki/Kei_car
