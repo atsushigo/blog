@@ -47,5 +47,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2024_Mitsubishi_Outlander_PHEV_P_Executive_Package.jpg
+highlights:
+  - kind: engine
+    tag: "PHEV 先驅"
+    tag_en: "PHEV pioneer"
+    tag_ja: "PHEVの先駆け"
+    text: "2013 年的 Outlander PHEV 是世界上最早量產的插電式油電 SUV 之一。"
+    text_en: "The 2013 Outlander PHEV was one of the world's first mass-produced plug-in hybrid SUVs."
+    text_ja: "2013年のアウトランダーPHEVは、世界で最初期の量産プラグインハイブリッドSUVの一つ。"
+  - kind: interior
+    tag: "三排座椅"
+    tag_en: "Three-row seating"
+    tag_ja: "3列シート"
+    text: "可選配三排七人座，在 SUV 裡很實用。"
+    text_en: "A three-row seven-seat layout is available, practical for an SUV."
+    text_ja: "3列7人乗りを選べ、SUVとして実用的。"
 ---
 

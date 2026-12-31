@@ -38,5 +38,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Subaru_LEVORG_GT-H_EX_(2nd_generation)_front.jpg
+highlights:
+  - kind: exterior
+    tag: "運動旅行車"
+    tag_en: "Sport wagon"
+    tag_ja: "スポーツワゴン"
+    text: "Legacy 旅行車的繼承者，車身尺寸更適合日本道路。"
+    text_en: "The successor to the Legacy wagon, sized more for Japanese roads."
+    text_ja: "レガシィ・ツーリングワゴンの後継で、日本の道路事情に合ったサイズ。"
+  - kind: tech
+    tag: "EyeSight X"
+    tag_en: "EyeSight X"
+    tag_ja: "アイサイトX"
+    text: "新世代提供 EyeSight X，高速公路上有進階的行駛輔助。"
+    text_en: "The new generation offers EyeSight X with advanced motorway driving assistance."
+    text_ja: "新型はアイサイトXで、高速道路での高度な運転支援を備える。"
 ---
 

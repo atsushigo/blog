@@ -402,3 +402,15 @@
   translation: "区分"
 - id: tx_segments_lead
   translation: "ボディタイプと用途で分けた区分です。開くとその区分の車種を一覧できます。"
+- id: mo_hl
+  translation: "注目ポイント"
+- id: hl_exterior
+  translation: "外装"
+- id: hl_interior
+  translation: "内装"
+- id: hl_engine
+  translation: "パワートレイン"
+- id: hl_tech
+  translation: "技術・安全"
+- id: hl_story
+  translation: "ストーリー"

@@ -32,5 +32,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2023_(71)_-_Toyota_GR_YARIS_GR_PARTS_CONCEPT_2023.jpg
+highlights:
+  - kind: engine
+    tag: "1.6 升三缸渦輪"
+    tag_en: "1.6L three-cylinder turbo"
+    tag_ja: "1.6L 3気筒ターボ"
+    text: "小小的 1.6 升三缸渦輪引擎有 272 匹馬力，後來升級到 304 匹。"
+    text_en: "The small 1.6-litre three-cylinder turbo made 272 PS and was later raised to 304 PS."
+    text_ja: "小さな1.6L 3気筒ターボで272PS、のちに304PSへ強化された。"
+  - kind: tech
+    tag: "GR-FOUR 四驅"
+    tag_en: "GR-FOUR AWD"
+    tag_ja: "GR-FOUR"
+    text: "專用的 GR-FOUR 四輪驅動，可調整前後驅動力分配。"
+    text_en: "The dedicated GR-FOUR all-wheel drive allows the front/rear split to be adjusted."
+    text_ja: "専用のGR-FOUR四輪駆動で、前後の駆動力配分を切り替えられる。"
 ---
 

@@ -51,5 +51,27 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:The_frontview_of_Toyota_PRIUS_Z_2WD_(6AA-MXWH60-AHXHB).jpg
+highlights:
+  - kind: story
+    tag: "量產油電先驅"
+    tag_en: "Hybrid pioneer"
+    tag_ja: "量産HVの先駆け"
+    text: "1997 年上市的初代 Prius 是世界第一款量產油電混合車，後來改變了整個業界的動力走向。"
+    text_en: "The first-generation Prius of 1997 was the world's first mass-produced hybrid car and changed the direction of the industry."
+    text_ja: "1997年登場の初代プリウスは世界初の量産ハイブリッド車で、業界の流れを変えた。"
+  - kind: tech
+    tag: "TNGA 平台"
+    tag_en: "TNGA platform"
+    tag_ja: "TNGAプラットフォーム"
+    text: "第四代起採用 TNGA 新平台，重心降低、操控明顯更紮實。"
+    text_en: "From the fourth generation it moved to the new TNGA platform, with a lower centre of gravity and noticeably tighter handling."
+    text_ja: "4代目からTNGAプラットフォームを採用し、低重心で走りが大きく向上した。"
+  - kind: engine
+    tag: "HEV 與 PHEV"
+    tag_en: "HEV and PHEV"
+    tag_ja: "HEVとPHEV"
+    text: "第五代（2023-）外型更低更流線，提供油電（HEV）與插電式油電（PHEV）。"
+    text_en: "The fifth generation (2023–) is lower and sleeker and comes as a hybrid (HEV) or a plug-in hybrid (PHEV)."
+    text_ja: "5代目（2023年〜）はよりスタイリッシュになり、HEVとプラグインハイブリッド（PHEV）を設定。"
 ---
 

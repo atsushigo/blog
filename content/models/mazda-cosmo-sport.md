@@ -38,5 +38,13 @@ image_credit: NAParish
 image_license: CC BY-SA 2.0
 image_license_url: https://creativecommons.org/licenses/by-sa/2.0
 image_source: https://commons.wikimedia.org/wiki/File:Mazda_Cosmo_Sport_in_the_Mazda_Museum.jpg
+highlights:
+  - kind: story
+    tag: "量產雙轉子先驅"
+    tag_en: "First two-rotor production car"
+    tag_ja: "世界初の2ローター量産車"
+    text: "1967 年上市，是世界首款量產的雙轉子引擎跑車。"
+    text_en: "Launched in 1967, it was the world's first mass-produced two-rotor sports car."
+    text_ja: "1967年に発売された、世界初の2ローターロータリーエンジン搭載量産スポーツカー。"
 ---
 

@@ -32,5 +32,20 @@ image_credit: Mr.choppers
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2024_Lexus_LBX_Relax_in_Sonic_Quartz,_front_right.jpg
+highlights:
+  - kind: exterior
+    tag: "Lexus 最小 SUV"
+    tag_en: "Smallest Lexus SUV"
+    tag_ja: "最小のレクサスSUV"
+    text: "2023 年底上市，是 Lexus 目前尺寸最小的 SUV，主打「小而精緻」。"
+    text_en: "Launched at the end of 2023, it is the smallest Lexus SUV, built around the idea of small but refined."
+    text_ja: "2023年末に登場した、レクサスで最も小さなSUV。「小さくても上質」がコンセプト。"
+  - kind: engine
+    tag: "Morizo RR"
+    tag_en: "Morizo RR"
+    tag_ja: "MORIZO RR"
+    text: "另有與 GR 合作的 Morizo RR，搭載 1.6 升三缸渦輪引擎。"
+    text_en: "A Morizo RR version developed with GR has a 1.6-litre three-cylinder turbo engine."
+    text_ja: "GRと開発したMORIZO RRは1.6L 3気筒ターボエンジンを積む。"
 ---
 

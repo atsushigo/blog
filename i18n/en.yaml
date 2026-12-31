@@ -402,3 +402,15 @@
   translation: "Segments"
 - id: tx_segments_lead
   translation: "Models grouped by body style and use. Open one to see everything in that segment."
+- id: mo_hl
+  translation: "Highlights"
+- id: hl_exterior
+  translation: "Exterior"
+- id: hl_interior
+  translation: "Interior"
+- id: hl_engine
+  translation: "Powertrain"
+- id: hl_tech
+  translation: "Tech & safety"
+- id: hl_story
+  translation: "Story"

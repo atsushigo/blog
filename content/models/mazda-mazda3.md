@@ -43,5 +43,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:MAZDA3_FASTBACK_15C_2WD_(6BA-BP5P)_front.jpg
+highlights:
+  - kind: exterior
+    tag: "魂動造型"
+    tag_en: "KODO styling"
+    tag_ja: "魂動デザイン"
+    text: "線條簡潔但有光影變化的設計，被視為同級最好看的車款之一。"
+    text_en: "Its simple lines with subtle highlights are among the best-looking in the class."
+    text_ja: "シンプルな面と繊細な陰影で、このクラスで最も美しいと評されるデザイン。"
+  - kind: tech
+    tag: "Skyactiv-X"
+    tag_en: "Skyactiv-X"
+    tag_ja: "スカイアクティブX"
+    text: "搭載 Skyactiv-X 引擎，是世界首款量產的壓燃式汽油引擎。"
+    text_en: "It carries Skyactiv-X, the world's first mass-production compression-ignition petrol engine."
+    text_ja: "世界初の量産圧縮着火ガソリンエンジン、スカイアクティブXを搭載した。"
 ---
 

@@ -49,5 +49,13 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2025_Isuzu_Giga_GVW25.jpg
+highlights:
+  - kind: exterior
+    tag: "大型卡車"
+    tag_en: "Heavy-duty truck"
+    tag_ja: "大型トラック"
+    text: "Isuzu 的大型卡車，以長途運輸與砂石車等為主。"
+    text_en: "Isuzu's heavy-duty truck, used for long-haul freight, tippers and more."
+    text_ja: "いすゞの大型トラックで、長距離輸送やダンプなどに使われる。"
 ---
 

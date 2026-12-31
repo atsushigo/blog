@@ -49,5 +49,20 @@ image_credit: MercurySable99
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2024_Subaru_Impreza_Base,_front_right,_03-02-2024.jpg
+highlights:
+  - kind: story
+    tag: "WRC 背景"
+    tag_en: "WRC heritage"
+    tag_ja: "WRCの血統"
+    text: "在世界拉力錦標賽（WRC）上成績亮眼，WRX 系列由此發展。"
+    text_en: "Its World Rally Championship success gave rise to the WRX line."
+    text_ja: "世界ラリー選手権（WRC）での活躍が、WRXシリーズにつながった。"
+  - kind: tech
+    tag: "全時四驅"
+    tag_en: "Full-time AWD"
+    tag_ja: "フルタイムAWD"
+    text: "日本版可選全時四輪驅動（AWD），是 Subaru 的招牌配置。"
+    text_en: "In Japan full-time all-wheel drive (AWD) is available, a Subaru signature."
+    text_ja: "日本仕様ではフルタイムAWDを選べ、スバルの看板装備となっている。"
 ---
 

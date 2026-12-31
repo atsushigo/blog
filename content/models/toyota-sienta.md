@@ -40,5 +40,20 @@ image_credit: オーバードライブ83
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2022_Toyota_Sienta_Z_1.5_5BA-MXPC10G_(20220823).jpg
+highlights:
+  - kind: exterior
+    tag: "雙側滑門"
+    tag_en: "Sliding doors"
+    tag_ja: "両側スライドドア"
+    text: "小車身加上雙側滑門，窄巷或停車位上下車都很方便。"
+    text_en: "A compact body with sliding doors on both sides makes it easy to get in and out in narrow streets and parking spaces."
+    text_ja: "コンパクトな車体に両側スライドドアで、狭い道や駐車場でも乗り降りしやすい。"
+  - kind: interior
+    tag: "7 人座"
+    tag_en: "Seven seats"
+    tag_ja: "7人乗り"
+    text: "在這個尺寸裡仍提供七人座，是日本家庭很愛的配置。"
+    text_en: "Despite its size it offers seven seats, a layout Japanese families love."
+    text_ja: "このサイズで7人乗りを選べるのが、日本の家庭に人気の理由。"
 ---
 

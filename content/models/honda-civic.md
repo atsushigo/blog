@@ -62,5 +62,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Honda_CIVIC_RS_(5BA-FL1)_front.jpg
+highlights:
+  - kind: story
+    tag: "全球核心車款"
+    tag_en: "Global core model"
+    tag_ja: "グローバルの中核"
+    text: "1972 年起生產，是 Honda 在全球銷量最大的車款之一。"
+    text_en: "In production since 1972, it is among Honda's best-selling models worldwide."
+    text_ja: "1972年から生産され、ホンダの世界販売の柱の一つ。"
+  - kind: exterior
+    tag: "掀背造型"
+    tag_en: "Hatchback styling"
+    tag_ja: "ハッチバック"
+    text: "現行（第 11 代）以簡潔俐落的掀背造型為主，擺脫以往的花俏設計。"
+    text_en: "The current 11th generation takes a clean, understated hatchback shape, moving away from earlier flashy designs."
+    text_ja: "現行の11代目はすっきりとしたハッチバックスタイルで、以前の派手なデザインから変わった。"
 ---
 

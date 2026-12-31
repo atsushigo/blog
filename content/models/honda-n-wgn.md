@@ -38,5 +38,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2019-2022_Honda_N-WGN_Custom_L_Turbo_with_optional_front_grille.jpg
+highlights:
+  - kind: interior
+    tag: "低底板輕自動車"
+    tag_en: "Low-floor kei"
+    tag_ja: "低床の軽"
+    text: "重視乘坐與上下車的便利，是日常使用的標準型輕自動車。"
+    text_en: "Built around easy access and comfort, a standard everyday kei car."
+    text_ja: "乗り降りのしやすさと使い勝手を重視した、日常使いの軽ワゴン。"
+  - kind: tech
+    tag: "Honda SENSING 標配"
+    tag_en: "Honda SENSING standard"
+    tag_ja: "ホンダセンシング標準"
+    text: "標準配備 Honda SENSING 安全輔助。"
+    text_en: "Honda SENSING safety assistance is standard."
+    text_ja: "ホンダセンシングを標準装備する。"
 ---
 

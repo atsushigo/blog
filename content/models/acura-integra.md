@@ -41,5 +41,20 @@ image_credit: Kevauto
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2023_Acura_Integra_A-Spec,_front_4.3.23.jpg
+highlights:
+  - kind: story
+    tag: "Acura 入門車"
+    tag_en: "Acura's entry car"
+    tag_ja: "アキュラの入門車"
+    text: "1986 年 Acura 品牌創立時的主力之一，Integra Type R 在美國有很高的聲望。"
+    text_en: "One of Acura's cars at its 1986 launch; the Integra Type R is highly regarded in the US."
+    text_ja: "1986年のアキュラ創設時の主力車種の一つで、インテグラ・タイプRは米国で高い評価を得ている。"
+  - kind: engine
+    tag: "VTEC 自然進氣"
+    tag_en: "VTEC NA engine"
+    tag_ja: "VTEC自然吸気"
+    text: "DC2 Type R 的 1.8 升自然進氣 VTEC 引擎可轉到約 8,400 轉。"
+    text_en: "The DC2 Type R's 1.8-litre naturally aspirated VTEC revs to around 8,400 rpm."
+    text_ja: "DC2タイプRの1.8L自然吸気VTECは約8,400rpmまで回る。"
 ---
 

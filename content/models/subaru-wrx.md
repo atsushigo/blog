@@ -42,5 +42,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Subaru_WRX_S4_STI_Sport_R-Black_Limited_(5BA-VBH)_front.jpg
+highlights:
+  - kind: engine
+    tag: "水平對臥渦輪"
+    tag_en: "Turbo boxer"
+    tag_ja: "水平対向ターボ"
+    text: "搭載 2.4 升水平對臥渦輪引擎，日本版 WRX S4 搭配 CVT 自動變速箱。"
+    text_en: "It carries a 2.4-litre turbocharged boxer; the Japanese WRX S4 pairs it with a CVT automatic."
+    text_ja: "2.4L水平対向ターボを搭載し、日本仕様のS4はCVTと組み合わせる。"
+  - kind: story
+    tag: "WRX 的由來"
+    tag_en: "The WRX name"
+    tag_ja: "WRXの名前"
+    text: "一般認為 WRX 取自 World Rally eXperimental，與拉力賽的背景有關。"
+    text_en: "WRX is commonly said to stand for World Rally eXperimental, reflecting its rally roots."
+    text_ja: "WRXはWorld Rally eXperimentalに由来するとされ、ラリーでの活躍が背景にある。"
 ---
 

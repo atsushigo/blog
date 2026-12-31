@@ -41,5 +41,20 @@ image_credit: DY5W-sport
 image_license: CC BY-SA 3.0
 image_license_url: https://creativecommons.org/licenses/by-sa/3.0
 image_source: https://commons.wikimedia.org/wiki/File:Subaru_Sambar_Truck_TC_0259.JPG
+highlights:
+  - kind: engine
+    tag: "後置後驅傳統"
+    tag_en: "Rear-engine tradition"
+    tag_ja: "RRの伝統"
+    text: "直到 2012 年為止的 Sambar 一直是少見的後置引擎、後輪驅動（RR）輕貨車；現行車則與 Daihatsu Hijet 是同一款。"
+    text_en: "Up to 2012 the Sambar was a rare rear-engine, rear-drive (RR) kei truck; today's car is the same as the Daihatsu Hijet."
+    text_ja: "2012年までのサンバーは軽では珍しいRR（リアエンジン・後輪駆動）で、現行車はダイハツ・ハイゼットと同じ車。"
+  - kind: story
+    tag: "Subaru 自家生產結束"
+    tag_en: "Subaru stopped building it"
+    tag_ja: "スバル自社生産の終了"
+    text: "2012 年起 Subaru 不再自行生產，改由 Daihatsu 供應。"
+    text_en: "Since 2012 Subaru has stopped building it and Daihatsu supplies it."
+    text_ja: "2012年にスバルは自社生産を終了し、ダイハツからのOEM供給となった。"
 ---
 

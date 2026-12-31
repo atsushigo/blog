@@ -54,5 +54,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2025_Nissan_Roox_Highway_Star_X.jpg
+highlights:
+  - kind: exterior
+    tag: "高車身滑門輕自動車"
+    tag_en: "Tall slide-door kei"
+    tag_ja: "スーパーハイトワゴン"
+    text: "高車身加雙側滑門的輕自動車，與三菱 eK Space 系列同車。"
+    text_en: "A tall kei with sliding doors on both sides, shared with the Mitsubishi eK Space."
+    text_ja: "両側スライドドアのスーパーハイトワゴンで、三菱eKスペースと兄弟車。"
+  - kind: tech
+    tag: "ProPILOT 輔助"
+    tag_en: "ProPILOT"
+    tag_ja: "プロパイロット"
+    text: "是輕自動車裡較早搭載 ProPILOT 駕駛輔助的車款。"
+    text_en: "Among kei cars it was an early adopter of ProPILOT driver assistance."
+    text_ja: "軽自動車では早い段階でプロパイロットを搭載した。"
 ---
 

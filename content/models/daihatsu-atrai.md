@@ -53,4 +53,19 @@ image_credit: "Tokumeigakarinoaoshima"
 image_license: "CC BY-SA 4.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 image_source: "https://commons.wikimedia.org/wiki/File:Daihatsu_ATRAI_RS_2WD_(3BA-S700V-ZBXZ)_front.jpg"
+highlights:
+  - kind: story
+    tag: "Hijet 的廂型車版"
+    tag_en: "Hijet's van twin"
+    tag_ja: "ハイゼットカーゴの兄弟"
+    text: "Atrai 是 Hijet Cargo 的兄弟車，Daihatsu 以不同名稱銷售。"
+    text_en: "The Atrai is a sister of the Hijet Cargo, sold under a different name."
+    text_ja: "アトレーはハイゼットカーゴと兄弟車で、別名で販売される。"
+  - kind: exterior
+    tag: "輕自動車廂型車"
+    tag_en: "Kei van"
+    tag_ja: "軽の1BOX"
+    text: "輕自動車等級的廂型車，兼具乘用與商用的用途。"
+    text_en: "A kei-class van that serves both passenger and commercial uses."
+    text_ja: "軽規格のワンボックスで、乗用と商用の両方に使われる。"
 ---

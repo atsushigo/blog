@@ -53,5 +53,27 @@ image_credit: Bull-Doser
 image_license: Public domain
 image_license_url: ''
 image_source: https://commons.wikimedia.org/wiki/File:%2722_Subaru_Forester.jpg
+highlights:
+  - kind: exterior
+    tag: "視野與車室"
+    tag_en: "Visibility and space"
+    tag_ja: "見晴らしのよい視界"
+    text: "強調視野寬闊，車窗大，可用性高。"
+    text_en: "Known for excellent visibility, with big windows."
+    text_ja: "大きな窓で視界が良く、実用性が高い。"
+  - kind: engine
+    tag: "水平對臥與 e-BOXER"
+    tag_en: "Boxer and e-BOXER"
+    tag_ja: "水平対向とe-BOXER"
+    text: "搭載水平對臥引擎，並提供 e-BOXER 輕油電。"
+    text_en: "It has a boxer engine and offers the e-BOXER mild hybrid."
+    text_ja: "水平対向エンジンに加え、e-BOXER（ハイブリッド）も設定。"
+  - kind: tech
+    tag: "EyeSight 安全"
+    tag_en: "EyeSight safety"
+    tag_ja: "アイサイト"
+    text: "標配 EyeSight 立體雙鏡頭駕駛輔助。"
+    text_en: "Standard EyeSight stereo-camera driver assistance."
+    text_ja: "ステレオカメラ式運転支援システム、アイサイトを搭載。"
 ---
 

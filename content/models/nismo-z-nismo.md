@@ -32,5 +32,13 @@ image_credit: Aos.1905
 image_license: CC BY 4.0
 image_license_url: https://creativecommons.org/licenses/by/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Nissan_Fairlady_Z_NISMO_(RZ34)_(front_three-quarter_view)_in_Osaka,_Japan.jpg
+highlights:
+  - kind: engine
+    tag: "Z 的高性能版"
+    tag_en: "Z, turned up"
+    tag_ja: "Zの高性能版"
+    text: "以 Z 的 3.0 升 V6 雙渦輪為基礎，提高輸出並加上 NISMO 專用的懸吊與空力。"
+    text_en: "Based on the Z's 3.0-litre twin-turbo V6 with more power plus NISMO-specific suspension and aero."
+    text_ja: "ZのV6ツインターボを高出力化し、NISMO専用のサスペンションと空力を与えた。"
 ---
 

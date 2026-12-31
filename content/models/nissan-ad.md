@@ -45,4 +45,19 @@ image_credit: "TTTNIS"
 image_license: "CC0"
 image_license_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
 image_source: "https://commons.wikimedia.org/wiki/File:2016-2021_Nissan_NV150_AD.jpg"
+highlights:
+  - kind: story
+    tag: "商用廂型車"
+    tag_en: "Commercial van"
+    tag_ja: "商用バン"
+    text: "日產的小型商用廂型車，也曾長期擔任外送與業務用車。"
+    text_en: "Nissan's small commercial van, long used for deliveries and business use."
+    text_ja: "日産の小型商用バンで、配送や営業に長く使われた。"
+  - kind: story
+    tag: "Wingroad 的商用版"
+    tag_en: "Wingroad's cargo twin"
+    tag_ja: "ウイングロードの商用版"
+    text: "與 Wingroad 同系，因此外觀更像旅行車。"
+    text_en: "It shares its basis with the Wingroad, giving it a wagon-like look."
+    text_ja: "ウイングロードと同系統で、外観はワゴンに近い。"
 ---

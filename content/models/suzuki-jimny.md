@@ -49,5 +49,27 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_XC_(3BA-JB64W-JXCR-J).jpg
+highlights:
+  - kind: exterior
+    tag: "梯形車架"
+    tag_en: "Ladder frame"
+    tag_ja: "ラダーフレーム"
+    text: "小車身卻使用梯形車架、前後硬軸，是少見的硬派小型越野車。"
+    text_en: "A tiny body with a ladder frame and solid axles front and rear, a true compact off-roader."
+    text_ja: "小さなボディにラダーフレームと前後リジッドアクスルを持つ、本格的なコンパクト四駆。"
+  - kind: story
+    tag: "訂單排隊"
+    tag_en: "Years-long waiting list"
+    tag_ja: "納期待ち"
+    text: "2018 年新款上市後，交車等待時間曾長達一年以上。"
+    text_en: "After the 2018 redesign, delivery waiting times reached over a year."
+    text_ja: "2018年の新型は人気が殺到し、納車待ちが1年を超えた。"
+  - kind: story
+    tag: "Jimny Sierra"
+    tag_en: "Jimny Sierra"
+    tag_ja: "ジムニーシエラ"
+    text: "還有車身加寬、1.5 升引擎的 Jimny Sierra，海外銷售很好。"
+    text_en: "The wider Jimny Sierra with a 1.5-litre engine sells well overseas."
+    text_ja: "車幅を広げ1.5Lエンジンを積むジムニーシエラは海外でも人気。"
 ---
 

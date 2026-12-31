@@ -38,5 +38,20 @@ image_credit: 円周率３パーセント
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Nagoya_20210127-03.jpg
+highlights:
+  - kind: exterior
+    tag: "輕貨車代表"
+    tag_en: "Kei truck staple"
+    tag_ja: "軽トラの定番"
+    text: "日本農業與建築現場常用的輕貨車，Daihatsu Hijet 的競爭對手。"
+    text_en: "A kei truck common on farms and building sites, rival of the Daihatsu Hijet."
+    text_ja: "農業や建設現場で活躍する軽トラックで、ダイハツ・ハイゼットのライバル。"
+  - kind: story
+    tag: "OEM 供應"
+    tag_en: "Supplied to others"
+    tag_ja: "OEM供給"
+    text: "同款車也以 Mazda Scrum 與 Nissan Clipper 的名義銷售。"
+    text_en: "The same truck is sold as the Mazda Scrum and the Nissan Clipper."
+    text_ja: "同じ車がマツダ・スクラムや日産クリッパーとして販売されている。"
 ---
 

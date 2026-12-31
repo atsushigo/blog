@@ -42,5 +42,20 @@ image_credit: Kieran White
 image_license: CC BY 2.0
 image_license_url: https://creativecommons.org/licenses/by/2.0
 image_source: https://commons.wikimedia.org/wiki/File:1991-2002_Mazda_RX-7_(53651968782).jpg
+highlights:
+  - kind: engine
+    tag: "轉子引擎"
+    tag_en: "Rotary engine"
+    tag_ja: "ロータリーエンジン"
+    text: "第三代 FD3S 搭載雙渦輪的 13B-REW 轉子引擎，車身輕、重心低。"
+    text_en: "The third-generation FD3S uses the twin-turbo 13B-REW rotary engine in a light, low-slung body."
+    text_ja: "3代目FD3Sはツインターボの13B-REWロータリーを搭載し、軽量・低重心だった。"
+  - kind: story
+    tag: "轉子引擎的代表"
+    tag_en: "Face of the rotary"
+    tag_ja: "ロータリーの象徴"
+    text: "馬自達是長年量產轉子引擎的代表車廠，RX-7 就是它的招牌車款。"
+    text_en: "Mazda is the automaker best known for mass-producing rotary engines over decades, and the RX-7 is its icon."
+    text_ja: "マツダは長年ロータリーエンジンを量産してきたメーカーで、RX-7はその代表車種。"
 ---
 

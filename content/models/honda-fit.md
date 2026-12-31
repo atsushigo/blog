@@ -47,5 +47,27 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Honda_FIT_HOME_2WD_(6BA-GR1).jpg
+highlights:
+  - kind: interior
+    tag: "魔術座椅"
+    tag_en: "Magic Seat"
+    tag_ja: "マジックシート"
+    text: "後座可以折起、掀起，能放進高大的物品，空間運用是 Fit 的招牌。"
+    text_en: "The rear seat can fold flat or flip up to take tall items; clever packaging is the Fit's trademark."
+    text_ja: "後席を折りたたんだり跳ね上げたりして背の高い荷物も積める、フィットの代名詞的な空間活用。"
+  - kind: tech
+    tag: "燃料箱在座椅下"
+    tag_en: "Centre tank layout"
+    tag_ja: "センタータンクレイアウト"
+    text: "把油箱放在前座下方，才有餘裕做出這麼大的後座與行李空間。"
+    text_en: "Placing the fuel tank under the front seats is what makes the large rear space possible."
+    text_ja: "燃料タンクを前席下に置くことで、広い後席と荷室を実現している。"
+  - kind: engine
+    tag: "e:HEV 雙馬達"
+    tag_en: "e:HEV two-motor hybrid"
+    tag_ja: "e:HEV"
+    text: "現行主力是兩個馬達的 e:HEV，市區多以馬達行駛。"
+    text_en: "The main powertrain is the two-motor e:HEV, which drives mostly on the motor in town."
+    text_ja: "現行の主力は2モーターのe:HEVで、市街地ではモーター走行が中心。"
 ---
 

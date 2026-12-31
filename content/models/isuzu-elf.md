@@ -77,5 +77,20 @@ image_credit: Ypy31
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Isuzu_Plaza_Isuzu_Elf_NJR88AF.jpg
+highlights:
+  - kind: exterior
+    tag: "輕中型卡車代表"
+    tag_en: "Light-truck staple"
+    tag_ja: "小型トラックの定番"
+    text: "日本街頭最常見的小型卡車之一，已有 60 多年歷史。"
+    text_en: "One of the most common light trucks on Japanese roads, with over 60 years of history."
+    text_ja: "国内の道路で最もよく見かける小型トラックの一つで、60年以上の歴史を持つ。"
+  - kind: tech
+    tag: "ISUZU 柴油"
+    tag_en: "Diesel specialist"
+    tag_ja: "ディーゼルのいすゞ"
+    text: "Isuzu 以柴油引擎見長，Elf 另有純電動版本。"
+    text_en: "Isuzu is known for diesels, and the Elf also has an electric version."
+    text_ja: "ディーゼルに強いいすゞだが、エルフにはEV仕様もある。"
 ---
 

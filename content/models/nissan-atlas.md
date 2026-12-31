@@ -45,4 +45,12 @@ image_credit: "Mr.choppers"
 image_license: "CC BY-SA 4.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 image_source: "https://commons.wikimedia.org/wiki/File:Nissan_Atlas_(single_cab)_in_White,_front_right.jpg"
+highlights:
+  - kind: story
+    tag: "Isuzu 兄弟車"
+    tag_en: "Isuzu's sister"
+    tag_ja: "いすゞの兄弟車"
+    text: "Atlas 的底盤與 Isuzu Elf 共用，是日本常見的小型卡車。"
+    text_en: "The Atlas shares its basis with the Isuzu Elf, a common light truck in Japan."
+    text_ja: "アトラスはいすゞ・エルフとOEM関係にあり、国内で広く使われる小型トラック。"
 ---

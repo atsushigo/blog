@@ -47,5 +47,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:The_frontview_of_Toyota_COROLLA_Sport_G%22Z%222WD_(3BA-NRE210H-BHXNZ-Z)_with_MODELLISTA_AERO_KIT_PARTS.jpg
+highlights:
+  - kind: story
+    tag: "世界銷量傳奇"
+    tag_en: "A global best-seller"
+    tag_ja: "世界的ベストセラー"
+    text: "自 1966 年起累計銷量全球名列前茅，是 Toyota 最具代表性的車名之一。"
+    text_en: "Since 1966 its cumulative sales have been among the highest in the world, making it one of Toyota's defining names."
+    text_ja: "1966年の登場以来、累計販売台数は世界トップクラスで、トヨタを代表する車名。"
+  - kind: exterior
+    tag: "多種車身"
+    tag_en: "Many body styles"
+    tag_ja: "豊富なボディ"
+    text: "同一個車名有房車（Axio）、旅行車（Fielder）、掀背（Sport）與跨界休旅（Cross）等多種車身。"
+    text_en: "The name covers a sedan (Axio), a wagon (Fielder), a hatchback (Sport) and a crossover (Cross)."
+    text_ja: "セダン（アクシオ）、ワゴン（フィールダー）、ハッチバック（スポーツ）、クロス（クロスオーバー）と多彩なボディがある。"
 ---
 

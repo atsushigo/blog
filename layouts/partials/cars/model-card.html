@@ -1,6 +1,7 @@
 {{ $seg := .Params.segment }}
+{{ $hl := "" }}{{ range .Params.highlights }}{{ $hl = printf "%s %s %s" $hl (partial "cars/t.html" (dict "o" . "k" "tag")) (partial "cars/t.html" (dict "o" . "k" "text")) }}{{ end }}
 <a class="model-card" href="{{ .RelPermalink }}" data-seg="{{ $seg }}" data-era="{{ .Params.era }}" data-maker="{{ .Params.maker }}"
-   data-text="{{ printf "%s %s %s %s %s" .Params.name_en .Params.name_ja .Params.series_zh .Params.why_known_zh (partial "cars/t.html" (dict "o" .Params "k" "why_known")) | lower }}">
+   data-text="{{ printf "%s %s %s %s %s" .Params.name_en .Params.name_ja .Params.series_zh .Params.why_known_zh (partial "cars/t.html" (dict "o" .Params "k" "why_known")) | lower }}{{ $hl | lower }}">
   {{ with .Params.image }}
   {{ $b := path.Base . | strings.TrimSuffix ".jpg" }}
   {{ $thumb := printf "/img/cars/thumbs/%s.webp" $b }}
@@ -15,4 +16,5 @@
   <span class="mc-ja">{{ .Params.name_ja }}</span>
   <span class="mc-meta">{{ i18n "debut_y" (dict "y" (substr .Params.debut 0 4)) }}</span>
   <span class="mc-why">{{ partial "cars/t.html" (dict "o" .Params "k" "why_known") | truncate (cond (eq (partial "cars/lang.html" .) "zh") 54 110) }}</span>
+  {{ with .Params.highlights }}<span class="mc-tags">{{ range first 2 . }}<i class="mc-tag hl-{{ .kind }}">{{ partial "cars/t.html" (dict "o" . "k" "tag") }}</i>{{ end }}</span>{{ end }}
 </a>

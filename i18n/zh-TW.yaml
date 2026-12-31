@@ -402,3 +402,15 @@
   translation: "車型分類"
 - id: tx_segments_lead
   translation: "依車身與用途分類，點進去看該類別的所有車款。"
+- id: mo_hl
+  translation: "特色亮點"
+- id: hl_exterior
+  translation: "外觀"
+- id: hl_interior
+  translation: "內裝"
+- id: hl_engine
+  translation: "動力"
+- id: hl_tech
+  translation: "科技與安全"
+- id: hl_story
+  translation: "故事"

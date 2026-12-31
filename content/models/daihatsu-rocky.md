@@ -37,5 +37,27 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Daihatsu_Rocky_G_2WD_(5BA-A200S-GBSV)_front.jpg
+highlights:
+  - kind: exterior
+    tag: "小型 SUV"
+    tag_en: "Compact SUV"
+    tag_ja: "コンパクトSUV"
+    text: "車身全長約 4 公尺以下的小型 SUV，與 Toyota Raize 是同一款車。"
+    text_en: "A compact SUV about four metres long, the same car as the Toyota Raize."
+    text_ja: "全長約4mのコンパクトSUVで、トヨタ・ライズとは同じ車。"
+  - kind: engine
+    tag: "e-SMART HYBRID"
+    tag_en: "e-SMART HYBRID"
+    tag_ja: "e-SMART HYBRID"
+    text: "搭載 Daihatsu 的串聯式油電系統 e-SMART HYBRID。"
+    text_en: "It has Daihatsu's series hybrid system, e-SMART HYBRID."
+    text_ja: "ダイハツのシリーズハイブリッドe-SMART HYBRIDを搭載する。"
+  - kind: tech
+    tag: "DNGA 平台"
+    tag_en: "DNGA platform"
+    tag_ja: "DNGA"
+    text: "採用 Daihatsu 的新世代 DNGA 平台，車身輕量且剛性高。"
+    text_en: "It uses Daihatsu's new-generation DNGA platform, light yet rigid."
+    text_ja: "ダイハツの新世代DNGAプラットフォームを採用し、軽量かつ高剛性。"
 ---
 

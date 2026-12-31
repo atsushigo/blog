@@ -37,5 +37,13 @@ image_credit: Mr.choppers
 image_license: CC BY-SA 3.0
 image_license_url: https://creativecommons.org/licenses/by-sa/3.0
 image_source: https://commons.wikimedia.org/wiki/File:2023_Toyota_Aqua_G_in_Emotional_Red_II,_front_left.jpg
+highlights:
+  - kind: engine
+    tag: "低油耗油電"
+    tag_en: "Frugal hybrid"
+    tag_ja: "低燃費ハイブリッド"
+    text: "主打小型油電的低油耗，2011 年上市後多次登上日本年度銷量前段班。"
+    text_en: "A small hybrid built around low fuel use; after its 2011 launch it repeatedly ranked near the top of Japan's yearly sales."
+    text_ja: "小型ハイブリッドの低燃費が持ち味で、2011年の登場以来、国内年間販売の上位の常連。"
 ---
 

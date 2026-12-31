@@ -56,4 +56,19 @@ image_credit: "Tokumeigakarinoaoshima"
 image_license: "CC BY-SA 4.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 image_source: "https://commons.wikimedia.org/wiki/File:Mazda_BONGO_VAN_DX_(5BF-S403Z)_front.jpg"
+highlights:
+  - kind: story
+    tag: "Toyota 供應"
+    tag_en: "Supplied by Toyota"
+    tag_ja: "トヨタからのOEM"
+    text: "現行 Bongo 是 Toyota Town Ace 的 OEM 版本。"
+    text_en: "The current Bongo is an OEM version of the Toyota Town Ace."
+    text_ja: "現行ボンゴはトヨタ・タウンエースのOEM車。"
+  - kind: story
+    tag: "卡車版也有"
+    tag_en: "Truck version too"
+    tag_ja: "トラックもある"
+    text: "也有貨卡版本，兼具小型廂型車與輕貨車的用途。"
+    text_en: "A truck version is also offered, covering both small van and light-truck uses."
+    text_ja: "トラック仕様もあり、小型バンと小型トラックの両方に使える。"
 ---

@@ -61,5 +61,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Suzuki_Alto_HA37S_A.jpg
+highlights:
+  - kind: story
+    tag: "47 萬日圓傳說"
+    tag_en: "The 470,000-yen car"
+    tag_ja: "47万円の衝撃"
+    text: "1979 年初代以全日本最低的 47 萬日圓上市，一舉改變輕自動車市場。"
+    text_en: "The first Alto of 1979 sold for just 470,000 yen, the lowest price in Japan, and changed the kei market."
+    text_ja: "1979年の初代は47万円という破格の価格で登場し、軽自動車市場を一変させた。"
+  - kind: engine
+    tag: "低油耗"
+    tag_en: "Fuel-efficient"
+    tag_ja: "低燃費"
+    text: "現行車重非常輕，以低油耗為主要特色。"
+    text_en: "The current car is very light, with low fuel use as its main appeal."
+    text_ja: "現行型は車重が非常に軽く、低燃費が最大の特徴。"
 ---
 

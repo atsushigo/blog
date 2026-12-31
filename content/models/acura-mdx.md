@@ -33,5 +33,20 @@ why_known_ja: アキュラの中大型SUVで、2001年から販売。
 description: Acura 的中大型 SUV，2001 年起販售。
 sources:
 - https://en.wikipedia.org/wiki/Acura
+highlights:
+  - kind: interior
+    tag: "3 排座椅 SUV"
+    tag_en: "Three-row SUV"
+    tag_ja: "3列シートSUV"
+    text: "Acura 的三排座位中大型 SUV，主打家庭用途。"
+    text_en: "Acura's three-row mid-size SUV, aimed at families."
+    text_ja: "アキュラの3列シート中型SUVで、ファミリー用途を意識している。"
+  - kind: engine
+    tag: "Type S 渦輪"
+    tag_en: "Type S turbo"
+    tag_ja: "Type Sのターボ"
+    text: "Type S 版搭載 3.0 升 V6 渦輪引擎，是 MDX 的高性能版本。"
+    text_en: "The Type S has a 3.0-litre turbocharged V6 and is the performance version."
+    text_ja: "Type Sは3.0L V6ターボを搭載する高性能版。"
 ---
 

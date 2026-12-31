@@ -57,5 +57,20 @@ image_credit: Dx6682
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Nissan_Serena_(C28)_e-POWER_LUXION.jpg
+highlights:
+  - kind: tech
+    tag: "ProPILOT 自動駕駛輔助"
+    tag_en: "ProPILOT assist"
+    tag_ja: "プロパイロット"
+    text: "是日本最早在 MPV 上提供單車道自動駕駛輔助（ProPILOT）的車款之一。"
+    text_en: "One of the first minivans in Japan to offer single-lane driving assistance (ProPILOT)."
+    text_ja: "ミニバンとして初めて単一車線の運転支援プロパイロットを設定した。"
+  - kind: engine
+    tag: "e-POWER 油電"
+    tag_en: "e-POWER hybrid"
+    tag_ja: "e-POWER"
+    text: "新世代（2022-）的主力是 e-POWER 油電系統，同時也有純汽油車型。"
+    text_en: "The latest generation (2022–) centres on the e-POWER hybrid system, alongside petrol-only versions."
+    text_ja: "現行型（2022年〜）はe-POWERが中心で、ガソリン車も設定する。"
 ---
 

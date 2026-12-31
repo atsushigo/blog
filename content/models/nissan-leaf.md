@@ -42,5 +42,27 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2026_Nissan_Leaf_B7_G.jpg
+highlights:
+  - kind: story
+    tag: "量產純電先驅"
+    tag_en: "EV pioneer"
+    tag_ja: "量産EVの先駆け"
+    text: "2010 年上市，是世界最早量產並大量銷售的純電動車之一。"
+    text_en: "Launched in 2010, it was among the first mass-produced electric cars sold in large numbers worldwide."
+    text_ja: "2010年に発売され、世界で最初期に量産・大量販売された電気自動車の一つ。"
+  - kind: tech
+    tag: "e-Pedal 單踏板"
+    tag_en: "e-Pedal"
+    tag_ja: "e-Pedal"
+    text: "只用油門踏板就能加減速甚至停車的 e-Pedal 功能。"
+    text_en: "The e-Pedal lets you accelerate, slow down and even stop with just the accelerator."
+    text_ja: "アクセルペダルだけで加速・減速・停車までできるe-Pedalを備える。"
+  - kind: tech
+    tag: "V2H 供電"
+    tag_en: "V2H power"
+    tag_ja: "V2H"
+    text: "可以把車上電池的電力供應給住家使用，災害時也能派上用場。"
+    text_en: "The battery can power a house, which is useful during disasters."
+    text_ja: "車の電力を家庭に供給でき、災害時の備えにもなる。"
 ---
 

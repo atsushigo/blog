@@ -42,5 +42,20 @@ image_credit: Oq10pass
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Honda_N-ONE_RS_%2726_(1).jpg
+highlights:
+  - kind: exterior
+    tag: "復古造型"
+    tag_en: "Retro styling"
+    tag_ja: "レトロなデザイン"
+    text: "造型靈感來自 1967 年的 N360。"
+    text_en: "Its look is inspired by the 1967 N360."
+    text_ja: "1967年のN360をモチーフにしたデザイン。"
+  - kind: engine
+    tag: "RS 與手排"
+    tag_en: "RS with manual"
+    tag_ja: "RSとMT"
+    text: "RS 版搭載渦輪引擎，並提供六速手排，在輕自動車裡很少見。"
+    text_en: "The RS version has a turbo engine and a six-speed manual, a rarity among kei cars."
+    text_ja: "RSはターボエンジンを積み、6速MTも設定される。軽では珍しい。"
 ---
 

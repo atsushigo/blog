@@ -55,5 +55,20 @@ image_credit: 雲下人
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Da17v.jpg
+highlights:
+  - kind: story
+    tag: "兄弟車眾多"
+    tag_en: "Many sister cars"
+    tag_ja: "兄弟車"
+    text: "與 Mazda Scrum、Nissan NV100 Clipper 同車，Suzuki 供應。"
+    text_en: "Shared with the Mazda Scrum and Nissan NV100 Clipper, supplied by Suzuki."
+    text_ja: "マツダ・スクラムや日産NV100クリッパーと同じ車で、スズキが供給している。"
+  - kind: exterior
+    tag: "輕商用廂型"
+    tag_en: "Kei cargo van"
+    tag_ja: "軽の商用バン"
+    text: "日本許多店家與送貨業者使用的輕商用車。"
+    text_en: "A kei van used by many shops and delivery businesses in Japan."
+    text_ja: "国内の多くの商店や配送業者が使う軽商用バン。"
 ---
 

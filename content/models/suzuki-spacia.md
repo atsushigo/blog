@@ -43,5 +43,20 @@ image_credit: Oq10pass
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Suzuki_Spacia_%2724_(1).jpg
+highlights:
+  - kind: exterior
+    tag: "滑門輕自動車"
+    tag_en: "Slide-door kei wagon"
+    tag_ja: "スライドドアの軽"
+    text: "高車身、雙側滑門，是 Suzuki 的家庭用輕自動車。"
+    text_en: "Tall and with sliding doors on both sides, Suzuki's family kei car."
+    text_ja: "背が高く両側スライドドアの、スズキのファミリー向け軽。"
+  - kind: interior
+    tag: "Spacia Gear"
+    tag_en: "Spacia Gear"
+    tag_ja: "スペーシアギア"
+    text: "Gear 版採用露營風格的造型與防水座椅。"
+    text_en: "The Gear version adds rugged, outdoor-style looks and water-resistant seats."
+    text_ja: "ギアはアウトドア風の外観と防汚タイプのシートが特徴。"
 ---
 

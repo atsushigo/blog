@@ -24,5 +24,20 @@ why_known_ja: アキュラの創立時のフラッグシップで、米国の高
 description: Acura 的創立旗艦，打入美國高級車市場的日本車。
 sources:
 - https://en.wikipedia.org/wiki/Acura
+highlights:
+  - kind: story
+    tag: "Acura 的旗艦"
+    tag_en: "Acura's flagship"
+    tag_ja: "アキュラの旗艦"
+    text: "與 Integra 一同在 1986 年登場，是 Acura 最早的旗艦房車。"
+    text_en: "Launched with the Integra in 1986 as Acura's first flagship sedan."
+    text_ja: "インテグラと同じ1986年に登場した、アキュラ最初の旗艦セダン。"
+  - kind: tech
+    tag: "SH-AWD 先驅"
+    tag_en: "SH-AWD pioneer"
+    tag_ja: "SH-AWDの先駆け"
+    text: "第四代（2004-2012）導入 Honda 的 SH-AWD 四輪驅動系統。"
+    text_en: "The fourth generation (2004–2012) introduced Honda's SH-AWD all-wheel-drive system."
+    text_ja: "4代目（2004-2012年）でホンダのSH-AWDを採用した。"
 ---
 

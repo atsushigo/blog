@@ -42,5 +42,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2026_Mazda_CX-5_e-SKYACTIV_G_2.5_L.jpg
+highlights:
+  - kind: engine
+    tag: "SKYACTIV 技術"
+    tag_en: "SKYACTIV technology"
+    tag_ja: "スカイアクティブ"
+    text: "搭載 SKYACTIV 系列引擎與變速箱，柴油版也很有名。"
+    text_en: "It uses SKYACTIV engines and transmissions, and the diesel is also well known."
+    text_ja: "スカイアクティブのエンジンとトランスミッションを搭載し、ディーゼルも人気。"
+  - kind: exterior
+    tag: "魂動設計"
+    tag_en: "KODO design"
+    tag_ja: "魂動デザイン"
+    text: "馬自達的「魂動」設計語彙讓 SUV 也有流動感的車身線條。"
+    text_en: "Mazda's \"Kodo\" design language gives the SUV flowing body lines."
+    text_ja: "マツダの「魂動デザイン」により、SUVでも躍動感のあるボディラインを持つ。"
 ---
 

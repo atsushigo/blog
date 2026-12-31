@@ -47,5 +47,20 @@ image_credit: Aos.1905
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Nissan_X-Trail_(T33)_G_e-4ORCE_(front_three-quarter_view)_at_LaLaport_Kadoma.jpg
+highlights:
+  - kind: interior
+    tag: "可水洗內裝"
+    tag_en: "Washable interior"
+    tag_ja: "防水内装"
+    text: "早期車款強調行李廂與座椅可用水清洗，是為戶外活動設計的 SUV。"
+    text_en: "Early models stressed a cargo area and seats that could be washed with water, an SUV made for outdoor life."
+    text_ja: "初期モデルは荷室やシートを水洗いできるのが特徴で、アウトドア志向のSUV。"
+  - kind: engine
+    tag: "VC-Turbo 與 e-POWER"
+    tag_en: "VC-Turbo and e-POWER"
+    tag_ja: "VCターボとe-POWER"
+    text: "新一代可選可變壓縮比的 VC-Turbo 引擎搭配 e-POWER。"
+    text_en: "The latest generation pairs e-POWER with a variable-compression VC-Turbo engine."
+    text_ja: "現行型は可変圧縮比のVCターボエンジンを使ったe-POWERを搭載。"
 ---
 

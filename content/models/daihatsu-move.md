@@ -44,5 +44,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2025_Daihatsu_Move_X.jpg
+highlights:
+  - kind: exterior
+    tag: "輕自動車高車身的先驅"
+    tag_en: "Tall kei pioneer"
+    tag_ja: "トールワゴンの先駆け"
+    text: "1995 年上市，以高車身與寬廣車室成為家庭用輕自動車的代表。"
+    text_en: "Launched in 1995, its tall body and spacious cabin made it a family kei staple."
+    text_ja: "1995年に登場し、背の高いボディと広い室内でファミリー向け軽の定番となった。"
+  - kind: story
+    tag: "Move Canbus"
+    tag_en: "Move Canbus"
+    tag_ja: "ムーヴキャンバス"
+    text: "滑門版的 Move Canbus 復古可愛的造型很受歡迎。"
+    text_en: "The sliding-door Move Canbus is popular for its cute, retro look."
+    text_ja: "スライドドア仕様のムーヴキャンバスは、レトロでかわいいデザインが人気。"
 ---
 

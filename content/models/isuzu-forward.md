@@ -68,5 +68,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:6th_generation_Isuzu_Forward_F-Cargo.jpg
+highlights:
+  - kind: exterior
+    tag: "中型卡車"
+    tag_en: "Medium-duty truck"
+    tag_ja: "中型トラック"
+    text: "日本街上看到的中型卡車，運送業的主力。"
+    text_en: "The medium-duty truck seen everywhere on Japanese roads, a logistics mainstay."
+    text_ja: "国内でよく見かける中型トラックで、物流の主力。"
+  - kind: tech
+    tag: "Smoother 自動變速"
+    tag_en: "Smoother transmission"
+    tag_ja: "スムーサー"
+    text: "Isuzu 的 Smoother 自動手排，讓大貨車也能輕鬆駕駛。"
+    text_en: "Isuzu's Smoother automated manual makes big trucks easier to drive."
+    text_ja: "いすゞのスムーサー（AMT）で、大型でも運転しやすい。"
 ---
 

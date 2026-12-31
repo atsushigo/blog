@@ -33,5 +33,27 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Mazda_MX-30_Basic_Set_2WD_(5AA-DREJ3P).jpg
+highlights:
+  - kind: exterior
+    tag: "對開式車門"
+    tag_en: "Freestyle doors"
+    tag_ja: "フリースタイルドア"
+    text: "後門為反向對開的 Freestyle 車門，沒有中柱。"
+    text_en: "The rear doors are rear-hinged Freestyle doors with no centre pillar."
+    text_ja: "後席は観音開きのフリースタイルドアで、センターピラーがない。"
+  - kind: engine
+    tag: "轉子增程版"
+    tag_en: "Rotary range extender"
+    tag_ja: "ロータリーEV"
+    text: "R-EV 車型以轉子引擎擔任發電機，延長純電行駛里程。"
+    text_en: "The R-EV uses a rotary engine as a generator to extend electric range."
+    text_ja: "R-EVはロータリーエンジンを発電機として使い、EV走行距離を伸ばす。"
+  - kind: interior
+    tag: "軟木與再生材質"
+    tag_en: "Cork and recycled materials"
+    tag_ja: "コルクと再生素材"
+    text: "內裝使用軟木與再生材料。"
+    text_en: "The interior uses cork and recycled materials."
+    text_ja: "内装にコルクや再生素材を使っている。"
 ---
 

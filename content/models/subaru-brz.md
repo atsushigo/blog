@@ -37,5 +37,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Subaru_BRZ_S_(3BA-ZD8)_front.jpg
+highlights:
+  - kind: engine
+    tag: "水平對臥引擎"
+    tag_en: "Boxer engine"
+    tag_ja: "水平対向エンジン"
+    text: "2.4 升水平對臥引擎，重心很低，後輪驅動。"
+    text_en: "A 2.4-litre boxer engine gives a very low centre of gravity with rear-wheel drive."
+    text_ja: "2.4L水平対向エンジンで低重心、後輪駆動。"
+  - kind: story
+    tag: "86 的兄弟車"
+    tag_en: "The 86's twin"
+    tag_ja: "86の兄弟車"
+    text: "與 Toyota 86／GR86 共同開發，Subaru 主要負責引擎。"
+    text_en: "Co-developed with the Toyota 86/GR86, with Subaru mainly responsible for the engine."
+    text_ja: "トヨタ86／GR86と共同開発で、エンジンはスバルが担当。"
 ---
 

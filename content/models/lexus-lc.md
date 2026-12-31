@@ -32,5 +32,20 @@ image_credit: HJUdall
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:19_Lexus_LC_500_Base.jpg
+highlights:
+  - kind: exterior
+    tag: "概念車般的外型"
+    tag_en: "Concept-car looks"
+    tag_ja: "コンセプトカーのような外観"
+    text: "量產車卻保有概念車的低趴姿態與大尺寸輪圈，是 Lexus 的設計代表作。"
+    text_en: "A production car that keeps the low stance and big wheels of a concept car, one of Lexus's showpiece designs."
+    text_ja: "市販車ながらコンセプトカーのような低く構えた姿と大径ホイールを持つ、レクサスのデザインの象徴。"
+  - kind: engine
+    tag: "5.0 升 V8"
+    tag_en: "5.0L V8"
+    tag_ja: "5.0L V8"
+    text: "LC500 搭載 5.0 升自然進氣 V8，LC500h 則是多段變速的油電系統。"
+    text_en: "The LC 500 has a 5.0-litre naturally aspirated V8, while the LC 500h uses a multi-stage hybrid system."
+    text_ja: "LC500は5.0L自然吸気V8、LC500hは有段ギアを組み合わせたマルチステージハイブリッドを搭載する。"
 ---
 

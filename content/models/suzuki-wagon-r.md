@@ -52,5 +52,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Suzuki_WAGON_R_HYBRID_FX-S_2WD_(5AA-MH95S-WFXB-A4)_front.jpg
+highlights:
+  - kind: exterior
+    tag: "高車身輕自動車的先驅"
+    tag_en: "Pioneer of tall kei wagons"
+    tag_ja: "トールワゴンの草分け"
+    text: "1993 年上市，開創了「高車身輕自動車」這個類別。"
+    text_en: "Launched in 1993, it created the tall kei wagon category."
+    text_ja: "1993年に登場し、軽トールワゴンというジャンルを切り開いた。"
+  - kind: engine
+    tag: "輕油電"
+    tag_en: "Mild hybrid"
+    tag_ja: "マイルドハイブリッド"
+    text: "搭載 Suzuki 的 S-ENE CHARGE 輕油電系統。"
+    text_en: "It uses Suzuki's mild hybrid system."
+    text_ja: "スズキのマイルドハイブリッドを搭載する。"
 ---
 

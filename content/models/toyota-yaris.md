@@ -50,5 +50,20 @@ image_credit: Benespit
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:0_Toyota_Yaris_(XP210)_1.jpg
+highlights:
+  - kind: story
+    tag: "Vitz 改名"
+    tag_en: "Renamed from Vitz"
+    tag_ja: "ヴィッツから改名"
+    text: "日本長期使用 Vitz 之名，2020 年改為與海外相同的 Yaris。"
+    text_en: "Japan used the name Vitz for years, then switched to the global name Yaris in 2020."
+    text_ja: "日本では長くヴィッツの名で売られ、2020年に海外と同じヤリスに改名した。"
+  - kind: engine
+    tag: "3 缸 1.5 升"
+    tag_en: "1.5L three-cylinder"
+    tag_ja: "1.5L 3気筒"
+    text: "新世代搭載 1.5 升三缸引擎與油電版，油耗表現是同級頂尖。"
+    text_en: "The latest generation has a 1.5-litre three-cylinder engine and a hybrid, with class-leading fuel economy."
+    text_ja: "現行型は1.5L 3気筒エンジンとハイブリッドを搭載し、燃費はクラストップレベル。"
 ---
 

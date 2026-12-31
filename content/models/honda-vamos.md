@@ -37,4 +37,19 @@ image_credit: "Tokumeigakarinoaoshima"
 image_license: "CC BY-SA 4.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 image_source: "https://commons.wikimedia.org/wiki/File:Honda_VAMOS_L%E3%83%BBLOWDOWN_2WD_(ABA-HM1)_front.jpg"
+highlights:
+  - kind: exterior
+    tag: "Acty 的乘用版"
+    tag_en: "Acty's passenger twin"
+    tag_ja: "アクティのバン派生"
+    text: "以 Acty 為底，做成像是小型 MPV 的輕自動車，後方還有拉門。"
+    text_en: "Based on the Acty, it is a small MPV-like kei with sliding doors."
+    text_ja: "アクティをベースにしたワンボックス軽で、スライドドアを備える。"
+  - kind: story
+    tag: "長壽車"
+    tag_en: "Long-lived"
+    tag_ja: "ロングセラー"
+    text: "18 年沒有全面改款，後繼車是 N-VAN。"
+    text_en: "It went 18 years without a full redesign and was succeeded by the N-VAN."
+    text_ja: "18年間フルモデルチェンジをせず、後継はN-VAN。"
 ---

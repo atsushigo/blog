@@ -35,5 +35,20 @@ image_credit: Wlb5V
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2024_Lexus_NX.jpg
+highlights:
+  - kind: exterior
+    tag: "小型豪華 SUV"
+    tag_en: "Compact luxury SUV"
+    tag_ja: "コンパクト高級SUV"
+    text: "2014 年上市的 Lexus 中小型 SUV，銳利的菱形造型是它的特徵。"
+    text_en: "Launched in 2014, this compact Lexus SUV is known for its sharp, angular styling."
+    text_ja: "2014年登場のレクサスのコンパクトSUVで、シャープな面構成が特徴。"
+  - kind: engine
+    tag: "插電式油電"
+    tag_en: "Plug-in hybrid"
+    tag_ja: "プラグインハイブリッド"
+    text: "NX450h+ 是插電式油電，可以純電行駛一段距離。"
+    text_en: "The NX 450h+ is a plug-in hybrid that can drive a certain distance on electric power alone."
+    text_ja: "NX450h+はプラグインハイブリッドで、EV走行もできる。"
 ---
 

@@ -43,5 +43,27 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Daihatsu_HIJET_CARGO_Deluxe_(3BD-S700V-ZBDF)_front.jpg
+highlights:
+  - kind: exterior
+    tag: "輕貨車的代表"
+    tag_en: "The kei-truck staple"
+    tag_ja: "軽トラの定番"
+    text: "日本最常見的輕貨車之一，農業與建設用途特別多。"
+    text_en: "One of Japan's most common kei trucks, especially on farms and building sites."
+    text_ja: "国内で最も普及している軽トラックの一つで、農業や建設現場に多い。"
+  - kind: story
+    tag: "OEM 供應"
+    tag_en: "Supplied to others"
+    tag_ja: "OEM供給"
+    text: "同款車也以 Toyota Pixis Truck、Subaru Sambar 名義銷售。"
+    text_en: "The same truck is sold as the Toyota Pixis Truck and the Subaru Sambar."
+    text_ja: "同じ車がトヨタ・ピクシストラックやスバル・サンバーとして販売されている。"
+  - kind: tech
+    tag: "電動版"
+    tag_en: "Electric version"
+    tag_ja: "電気自動車"
+    text: "另有純電動的 e-Hijet 商用車型。"
+    text_en: "An all-electric e-Hijet commercial model is also available."
+    text_ja: "電気自動車のe-ハイゼットカーゴも設定されている。"
 ---
 

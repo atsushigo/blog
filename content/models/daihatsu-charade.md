@@ -45,5 +45,13 @@ image_credit: Calreyn88
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:1987_Daihatsu_Charade_CX_Auto_1.jpg
+highlights:
+  - kind: engine
+    tag: "三缸小引擎"
+    tag_en: "Small three-cylinder"
+    tag_ja: "3気筒エンジン"
+    text: "1977 年上市，用 1.0 升級的三缸引擎，在當時的小型車裡很少見，後來也有三缸柴油版。"
+    text_en: "Launched in 1977 with a one-litre three-cylinder engine, unusual for a small car then; a three-cylinder diesel followed."
+    text_ja: "1977年登場。1.0Lクラスの3気筒エンジンを積んだのが当時の小型車では珍しく、のちに3気筒ディーゼルも設定された。"
 ---
 

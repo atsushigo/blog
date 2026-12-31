@@ -47,5 +47,20 @@ image_credit: Kevauto
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2020_Toyota_Supra_front_in_red_NYIAS_2019.jpg
+highlights:
+  - kind: engine
+    tag: "BMW 直列六缸"
+    tag_en: "BMW inline-six"
+    tag_ja: "BMW直列6気筒"
+    text: "搭載 BMW 的 3.0 升直列六缸渦輪引擎，與 BMW Z4 共同開發。"
+    text_en: "It uses BMW's 3.0-litre turbocharged inline-six and was co-developed with the BMW Z4."
+    text_ja: "BMW製の3.0L直列6気筒ターボを搭載し、BMW Z4と共同開発された。"
+  - kind: story
+    tag: "Supra 復活"
+    tag_en: "The Supra returns"
+    tag_ja: "スープラ復活"
+    text: "睽違約 17 年，2019 年重新登場的 Supra。"
+    text_en: "The Supra returned in 2019 after roughly 17 years away."
+    text_ja: "約17年ぶりに2019年に復活したスープラ。"
 ---
 

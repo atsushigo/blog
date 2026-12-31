@@ -43,5 +43,13 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Toyota_HARRIER_G_4WD_(6BA-MXUA85-ANXGB).jpg
+highlights:
+  - kind: story
+    tag: "豪華 SUV 先驅"
+    tag_en: "Luxury SUV pioneer"
+    tag_ja: "高級SUVの先駆け"
+    text: "1997 年上市，首開「都會豪華 SUV」這個類別，海外版就是 Lexus RX。"
+    text_en: "Launched in 1997, it created the \"urban luxury SUV\" category; overseas it is sold as the Lexus RX."
+    text_ja: "1997年登場。「都会派高級SUV」というジャンルを切り開き、海外ではレクサスRXとして販売された。"
 ---
 

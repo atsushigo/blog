@@ -20,6 +20,21 @@
 
   {{ partial "cars/quick.html" . }}
 
+  {{ with .Params.highlights }}
+  {{ partial "cars/hl-icons.html" . }}
+  <section class="cars-section" id="highlights">
+    <h2>{{ i18n "mo_hl" }}</h2>
+    <ul class="hl-grid">
+      {{ range . }}
+      <li class="hl hl-{{ .kind }}">
+        <span class="hl-ic"><svg aria-hidden="true"><use href="#hl-{{ .kind }}"/></svg></span>
+        <div class="hl-body"><b class="hl-k">{{ i18n (printf "hl_%s" .kind) }}<em>{{ partial "cars/t.html" (dict "o" . "k" "tag") }}</em></b><p>{{ partial "cars/t.html" (dict "o" . "k" "text") }}</p></div>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+
   {{ if $gens }}
   <section class="cars-section" id="generations">
     <h2>{{ i18n "mo_gens" }}</h2>

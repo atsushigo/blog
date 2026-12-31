@@ -38,5 +38,13 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Suzuki_HUSTLER_TOUGHWILD_(5AA-MR92S-HBFB-ZN3)_front.jpg
+highlights:
+  - kind: exterior
+    tag: "SUV 風輕自動車"
+    tag_en: "SUV-style kei"
+    tag_ja: "SUV風の軽"
+    text: "把 SUV 的造型帶進輕自動車，方正的車身與鮮豔的車色很有個性。"
+    text_en: "SUV styling in a kei car, with a boxy body and bright colours that give it character."
+    text_ja: "軽自動車にSUVの雰囲気を取り入れた、ボクシーなボディと豊富なカラーが個性的。"
 ---
 

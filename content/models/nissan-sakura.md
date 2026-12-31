@@ -34,5 +34,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2024_Nissan_Sakura_G.jpg
+highlights:
+  - kind: engine
+    tag: "輕自動車純電"
+    tag_en: "Electric kei car"
+    tag_ja: "軽の電気自動車"
+    text: "2022 年登場的純電輕自動車，與三菱 eK X EV 是同系車。"
+    text_en: "An all-electric kei car launched in 2022, sharing its basis with the Mitsubishi eK X EV."
+    text_ja: "2022年登場の軽EVで、三菱eKクロスEVと兄弟車。"
+  - kind: story
+    tag: "日本年度風雲車"
+    tag_en: "Japan Car of the Year"
+    tag_ja: "日本カー・オブ・ザ・イヤー"
+    text: "獲得 2022-2023 年日本年度風雲車（Japan Car of the Year）。"
+    text_en: "It won the 2022–2023 Japan Car of the Year award."
+    text_ja: "2022-2023日本カー・オブ・ザ・イヤーを受賞した。"
 ---
 

@@ -43,5 +43,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Honda_FREED_AIR_EX_2WD%E3%83%BB6-seater_(5BA-GT1)_front.jpg
+highlights:
+  - kind: exterior
+    tag: "小型滑門 MPV"
+    tag_en: "Compact slide-door MPV"
+    tag_ja: "コンパクトミニバン"
+    text: "車身短小、雙側滑門，適合窄巷與停車位。"
+    text_en: "A short body with sliding doors on both sides suits narrow streets and parking spaces."
+    text_ja: "全長が短く両側スライドドアで、狭い道や駐車場でも扱いやすい。"
+  - kind: interior
+    tag: "CROSSTAR 露營風"
+    tag_en: "CROSSTAR variant"
+    tag_ja: "CROSSTAR"
+    text: "CROSSTAR 版外觀偏 SUV，帶有戶外用品的感覺。"
+    text_en: "The CROSSTAR version has SUV-like styling with an outdoor feel."
+    text_ja: "クロスターはSUV風の外観でアウトドアの雰囲気がある。"
 ---
 

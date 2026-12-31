@@ -55,5 +55,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Mitsubishi_eK_X.jpg
+highlights:
+  - kind: story
+    tag: "與日產共同開發"
+    tag_en: "Co-developed with Nissan"
+    tag_ja: "日産と共同開発"
+    text: "由 NMKV（日產與三菱合資公司）共同開發，日產的版本叫 Dayz。"
+    text_en: "Co-developed through NMKV, the Nissan–Mitsubishi joint venture; Nissan's version is the Dayz."
+    text_ja: "日産と三菱の合弁会社NMKVで共同開発され、日産版はデイズ。"
+  - kind: engine
+    tag: "輕油電"
+    tag_en: "Mild hybrid"
+    tag_ja: "マイルドハイブリッド"
+    text: "搭載輕油電系統，油耗表現不錯。"
+    text_en: "It carries a mild hybrid system with good fuel economy."
+    text_ja: "マイルドハイブリッドを搭載し、燃費に優れる。"
 ---
 

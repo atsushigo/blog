@@ -47,5 +47,27 @@ image_credit: 先従隗始
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Mitsubishi_CBA-CZ4A_Lancer_Evolution_Final_Edition_(25081018340).jpg
+highlights:
+  - kind: engine
+    tag: "4G63 渦輪"
+    tag_en: "4G63 turbo"
+    tag_ja: "4G63ターボ"
+    text: "搭載 2.0 升 4G63 渦輪引擎，Evolution 系列的核心。"
+    text_en: "The 2.0-litre 4G63 turbo engine is the heart of the Evolution line."
+    text_ja: "2.0Lの4G63型ターボエンジンがエボリューションの心臓部。"
+  - kind: tech
+    tag: "S-AWC 與 AYC"
+    tag_en: "S-AWC and AYC"
+    tag_ja: "S-AWCとAYC"
+    text: "以 AYC（主動偏航控制）等技術，讓四輪驅動的過彎表現更好。"
+    text_en: "Technologies such as AYC (active yaw control) improve the all-wheel-drive car's cornering."
+    text_ja: "AYC（アクティブ・ヨー・コントロール）などで四輪駆動の旋回性能を高めている。"
+  - kind: story
+    tag: "WRC 冠軍"
+    tag_en: "WRC champion"
+    tag_ja: "WRC王者"
+    text: "Tommi Mäkinen 駕駛 Lancer Evolution 在 1996–1999 年連續四年拿下 WRC 車手總冠軍。"
+    text_en: "Tommi Mäkinen won four consecutive WRC drivers' titles from 1996 to 1999 in the Lancer Evolution."
+    text_ja: "トミ・マキネンがランサーエボリューションで1996〜1999年に4年連続WRCドライバーズタイトルを獲得した。"
 ---
 

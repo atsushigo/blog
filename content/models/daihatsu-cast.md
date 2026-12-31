@@ -32,5 +32,13 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2015-2017_Daihatsu_Cast_Style_G.jpg
+highlights:
+  - kind: exterior
+    tag: "可換色外板"
+    tag_en: "Swappable look"
+    tag_ja: "着せ替え"
+    text: "同一車款有 Style、Activa、Sport 三種造型，主打個性化。"
+    text_en: "The Cast comes in three looks — Style, Activa and Sport — built around personalisation."
+    text_ja: "スタイル、アクティバ、スポーツの3タイプがあり、個性を楽しめるのが特徴。"
 ---
 

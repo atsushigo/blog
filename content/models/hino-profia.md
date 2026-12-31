@@ -42,5 +42,20 @@ image_credit: Comyu
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Hino_Profia_FW1EXHG_Wing_Van_at_Tokyo_Auto_Salon_2019.jpg
+highlights:
+  - kind: exterior
+    tag: "大型卡車"
+    tag_en: "Heavy-duty truck"
+    tag_ja: "大型トラック"
+    text: "Hino 的大型卡車，主力車型為牽引車與大型貨車。"
+    text_en: "Hino's heavy-duty truck, mainly tractor units and big cargo trucks."
+    text_ja: "日野の大型トラックで、トラクターや大型貨物車が中心。"
+  - kind: tech
+    tag: "燃料電池版"
+    tag_en: "Fuel-cell version"
+    tag_ja: "燃料電池"
+    text: "有燃料電池（FCEV）大型卡車的實證車款。"
+    text_en: "A fuel-cell (FCEV) heavy truck has been tested."
+    text_ja: "燃料電池（FCEV）の大型トラックの実証車がある。"
 ---
 

@@ -37,5 +37,20 @@ image_credit: Kevauto
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2018_Infiniti_QX80_front_4.2.18.jpg
+highlights:
+  - kind: exterior
+    tag: "大型 SUV"
+    tag_en: "Full-size SUV"
+    tag_ja: "フルサイズSUV"
+    text: "Infiniti 最大的 SUV，是日產 Patrol（Y62）的高級版。"
+    text_en: "Infiniti's biggest SUV, an upmarket version of the Nissan Patrol (Y62)."
+    text_ja: "インフィニティ最大のSUVで、日産パトロール（Y62）の高級版。"
+  - kind: engine
+    tag: "5.6 升 V8"
+    tag_en: "5.6L V8"
+    tag_ja: "5.6L V8"
+    text: "搭載 5.6 升自然進氣 V8，近年新世代改為 V6 雙渦輪。"
+    text_en: "It has a 5.6-litre naturally aspirated V8, while the new generation switches to a twin-turbo V6."
+    text_ja: "5.6L自然吸気V8を搭載し、新世代ではV6ツインターボに変わる。"
 ---
 

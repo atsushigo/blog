@@ -37,5 +37,20 @@ image_credit: HJUdall
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:14_Infiniti_Q50_Premium.jpg
+highlights:
+  - kind: engine
+    tag: "V6 雙渦輪"
+    tag_en: "Twin-turbo V6"
+    tag_ja: "V6ツインターボ"
+    text: "搭載 3.0 升 V6 雙渦輪引擎，高性能版 Red Sport 400 有 400 匹馬力。"
+    text_en: "A 3.0-litre twin-turbo V6, with the Red Sport 400 making 400 hp."
+    text_ja: "3.0L V6ツインターボを搭載し、レッドスポーツ400は400馬力。"
+  - kind: story
+    tag: "日本叫 Skyline"
+    tag_en: "Skyline in Japan"
+    tag_ja: "日本ではスカイライン"
+    text: "與日本的 Skyline（V37）是同一款車，只是海外以 Infiniti 銷售。"
+    text_en: "The same car as the Japanese Skyline (V37), sold abroad as an Infiniti."
+    text_ja: "日本のスカイライン（V37）と同じ車で、海外ではインフィニティとして販売される。"
 ---
 

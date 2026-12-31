@@ -34,5 +34,20 @@ image_credit: Vogue2Voke
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2021_Mitsubishi_Eclipse_Cross.jpg
+highlights:
+  - kind: exterior
+    tag: "轎跑風 SUV"
+    tag_en: "Coupé-style SUV"
+    tag_ja: "クーペスタイルSUV"
+    text: "轎跑式的流線車身；2017 年初期車款的後窗分成上下兩片，是很有辨識度的設計。"
+    text_en: "A sleek coupé-style body; early 2017 cars had a split rear window, a distinctive touch."
+    text_ja: "クーペ風の流麗なボディで、2017年の初期型はリアウインドウが上下に分かれた特徴的なデザインだった。"
+  - kind: engine
+    tag: "PHEV 版本"
+    tag_en: "PHEV version"
+    tag_ja: "PHEV"
+    text: "提供插電式油電（PHEV）車型，搭配 S-AWC 四輪控制。"
+    text_en: "A plug-in hybrid (PHEV) is offered, with the S-AWC all-wheel control system."
+    text_ja: "PHEVを設定し、S-AWC（四輪制御）と組み合わせる。"
 ---
 

@@ -38,5 +38,13 @@ image_credit: Oq10pass
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Suzuki_Suzulight_(SL)_%2757_(1).jpg
+highlights:
+  - kind: story
+    tag: "輕自動車的起點"
+    tag_en: "Where it began"
+    tag_ja: "軽自動車の原点"
+    text: "1955 年登場，是 Suzuki 的第一款四輪車，也是日本最早的輕自動車之一。"
+    text_en: "Launched in 1955 as Suzuki's first four-wheeler and one of Japan's earliest kei cars."
+    text_ja: "1955年に登場した、スズキ初の四輪車で、日本の軽自動車の草分けの一つ。"
 ---
 

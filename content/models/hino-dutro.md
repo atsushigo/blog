@@ -41,5 +41,27 @@ image_credit: Comyu
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Hino_Dutro_Hybrid_Wide_Cab_XKU712M_with_PCS_at_Tokyo_Motor_Show_2017.jpg
+highlights:
+  - kind: exterior
+    tag: "小型卡車"
+    tag_en: "Light-duty truck"
+    tag_ja: "小型トラック"
+    text: "日本代表性的小型卡車之一，常見於送貨與施工。"
+    text_en: "One of Japan's best-known light trucks, common on deliveries and building work."
+    text_ja: "日本を代表する小型トラックの一つで、配送や工事現場でよく使われる。"
+  - kind: story
+    tag: "Toyota 兄弟車"
+    tag_en: "Toyota's sister"
+    tag_ja: "トヨタの兄弟車"
+    text: "與 Toyota Dyna 為同一車款，兩者以不同名稱銷售。"
+    text_en: "The same truck as the Toyota Dyna, sold under different names."
+    text_ja: "トヨタ・ダイナと同じ車で、名前を変えて販売される。"
+  - kind: tech
+    tag: "Z EV 電動版"
+    tag_en: "Z EV electric"
+    tag_ja: "Z EV"
+    text: "另有純電動版 Dutro Z EV。"
+    text_en: "There is also an all-electric Dutro Z EV."
+    text_ja: "電気自動車のデュトロ Z EVもある。"
 ---
 

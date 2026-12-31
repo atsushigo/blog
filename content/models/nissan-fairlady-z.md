@@ -62,5 +62,27 @@ image_credit: オーバードライブ83
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2022_Nissan_Fairlady_Z_Version_ST_3.0_3BA-RZ34_(20220819).jpg
+highlights:
+  - kind: exterior
+    tag: "長鼻短尾跑車"
+    tag_en: "Long nose, short tail"
+    tag_ja: "ロングノーズ"
+    text: "長引擎蓋、短車尾的經典跑車比例，從 1969 年初代 S30 一路延續到現行 Z。"
+    text_en: "Long hood, short tail: the classic sports-car proportions carried from the 1969 S30 to today's Z."
+    text_ja: "ロングノーズ・ショートデッキの古典的なスポーツカーの姿は、1969年のS30から現行型まで受け継がれている。"
+  - kind: engine
+    tag: "V6 雙渦輪與手排"
+    tag_en: "Twin-turbo V6, manual"
+    tag_ja: "V6ツインターボ＋MT"
+    text: "現行 Z 搭載 3.0 升 V6 雙渦輪引擎，可選六速手排。"
+    text_en: "The current Z has a 3.0-litre twin-turbo V6 and a six-speed manual is available."
+    text_ja: "現行Zは3.0L V6ツインターボを搭載し、6速MTも選べる。"
+  - kind: story
+    tag: "海外叫 240Z"
+    tag_en: "Sold abroad as 240Z"
+    tag_ja: "海外では240Z"
+    text: "在北美以 Datsun 240Z 之名銷售，讓日本跑車在海外大受歡迎。"
+    text_en: "Sold in North America as the Datsun 240Z, it made Japanese sports cars hugely popular abroad."
+    text_ja: "北米ではダットサン240Zとして販売され、日本製スポーツカーの人気を世界に広げた。"
 ---
 

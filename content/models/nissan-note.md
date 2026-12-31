@@ -43,5 +43,20 @@ image_credit: Kazyakuruma
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Nissan_Note_e-POWER_(E13),_2021,_front-left.jpg
+highlights:
+  - kind: engine
+    tag: "e-POWER"
+    tag_en: "e-POWER"
+    tag_ja: "e-POWER"
+    text: "用引擎發電、馬達驅動的 e-POWER，不用外接充電，開起來像電動車。"
+    text_en: "With e-POWER the engine only generates power and the motor drives the wheels, so it feels like an EV without plugging in."
+    text_ja: "エンジンで発電しモーターで駆動するe-POWER。充電不要で、EVのような走り味。"
+  - kind: story
+    tag: "日本銷量冠軍"
+    tag_en: "Sales champion"
+    tag_ja: "販売1位"
+    text: "2018 年曾登上日本新車銷量第一。"
+    text_en: "It ranked first in Japan's new-car sales in 2018."
+    text_ja: "2018年には国内新車販売台数で1位になった。"
 ---
 

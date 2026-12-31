@@ -124,6 +124,19 @@ collections:
       - { name: why_known_zh, label: 為什麼在日本常見／有名, widget: text }
       - { name: description, label: 摘要（SEO 用，可同上）, widget: text, required: false }
       - { name: fit_for, label: 適合這樣的人（作者觀點，每條一句，最多 4 條；留空就不顯示）, widget: list, field: { name: t, label: 內容, widget: string }, required: false }
+      - name: highlights
+        label: 特色亮點（外觀／內裝／動力／科技／故事，建議 2～3 條；英日文欄位可留空）
+        widget: list
+        required: false
+        summary: "{{fields.kind}}：{{fields.tag}}"
+        fields:
+          - { name: kind, label: 類別, widget: select, options: [{ label: 外觀, value: exterior }, { label: 內裝, value: interior }, { label: 動力, value: engine }, { label: 科技與安全, value: tech }, { label: 故事, value: story }] }
+          - { name: tag, label: 短標題（卡片上也會顯示）, widget: string }
+          - { name: text, label: 說明（一到兩句）, widget: text }
+          - { name: tag_en, label: 短標題（英文）, widget: string, required: false }
+          - { name: text_en, label: 說明（英文）, widget: text, required: false }
+          - { name: tag_ja, label: 短標題（日文）, widget: string, required: false }
+          - { name: text_ja, label: 說明（日文）, widget: text, required: false }
       - name: generations
         label: 世代
         widget: list

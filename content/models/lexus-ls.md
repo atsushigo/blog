@@ -49,5 +49,27 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Lexus_LS_500_F_SPORT_(3BA-VXFA50-AEUQT(F))_front.jpg
+highlights:
+  - kind: story
+    tag: "Lexus 的起點"
+    tag_en: "Where Lexus began"
+    tag_ja: "レクサスの原点"
+    text: "1989 年的初代 LS400 以靜肅與品質震撼歐美高級車市場，也是 Lexus 這個品牌的起點。"
+    text_en: "The first LS400 of 1989 stunned the luxury market with its quietness and build quality and was the start of the Lexus brand."
+    text_ja: "1989年の初代LS400は静粛性と品質で欧米の高級車市場を驚かせ、レクサスブランドの出発点となった。"
+  - kind: interior
+    tag: "後座按摩與腳靠"
+    tag_en: "Rear massage & ottoman"
+    tag_ja: "後席マッサージとオットマン"
+    text: "頂級配置的後座有電動腳靠與按摩功能，是專為「坐後面的人」設計。"
+    text_en: "Top trims give rear passengers a powered ottoman and a massage function, designed for those sitting in the back."
+    text_ja: "上級仕様の後席にはオットマンとマッサージ機能があり、後ろに座る人のための装備になっている。"
+  - kind: engine
+    tag: "旗艦油電"
+    tag_en: "Flagship hybrid"
+    tag_ja: "フラッグシップHV"
+    text: "LS 600h 是首款搭載 V8 的豪華油電旗艦，之後也有 V6 油電的 LS 500h。"
+    text_en: "The LS 600h was a V8 luxury hybrid flagship, and a V6 hybrid LS 500h followed."
+    text_ja: "LS600hはV8を積む高級ハイブリッドのフラッグシップで、のちにV6ハイブリッドのLS500hもある。"
 ---
 

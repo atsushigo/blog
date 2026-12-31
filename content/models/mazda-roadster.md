@@ -48,5 +48,27 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Mazda_ROADSTER_Caramel_Top_(5BA-ND5RC)_front.jpg
+highlights:
+  - kind: story
+    tag: "世界最暢銷的雙座敞篷"
+    tag_en: "Best-selling two-seat roadster"
+    tag_ja: "世界で最も売れた2人乗りオープン"
+    text: "自 1989 年起累計銷量創下雙座敞篷跑車的世界紀錄，也上過金氏紀錄。"
+    text_en: "Since 1989 it has set the world record for two-seat open sports cars, recognised by Guinness."
+    text_ja: "1989年の登場以来、2人乗りオープンスポーツカーとして世界一の販売台数を記録し、ギネスにも認定された。"
+  - kind: tech
+    tag: "人馬一體"
+    tag_en: "Jinba Ittai"
+    tag_ja: "人馬一体"
+    text: "主打「人馬一體」的操控哲學，車身輕、前後重量分配接近五五對半。"
+    text_en: "Built on the idea of \"Jinba Ittai\", it is light with a near 50:50 weight distribution."
+    text_ja: "「人馬一体」を掲げ、軽量で前後重量配分がほぼ50:50に近い。"
+  - kind: engine
+    tag: "前置引擎後輪驅動"
+    tag_en: "Front-engine, rear-drive"
+    tag_ja: "FR"
+    text: "堅持前置引擎、後輪驅動，並提供手排。"
+    text_en: "It sticks to front-engine, rear-wheel drive and offers a manual gearbox."
+    text_ja: "FRレイアウトを守り、MTも設定する。"
 ---
 

@@ -48,5 +48,13 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2022-2025_Mazda_Carol_GL.jpg
+highlights:
+  - kind: story
+    tag: "馬自達的輕自動車"
+    tag_en: "Mazda's kei car"
+    tag_ja: "マツダの軽"
+    text: "馬自達目前的輕自動車，與 Suzuki Alto 為同一台車（OEM）。"
+    text_en: "Mazda's current kei car, an OEM version of the Suzuki Alto."
+    text_ja: "マツダの軽自動車で、スズキ・アルトのOEM車。"
 ---
 

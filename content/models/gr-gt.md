@@ -35,5 +35,13 @@ image_credit: Aos.1905
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Toyota_GR_GT_prototype_(front_three-quarter_view)_at_Osaka_Auto_Messe_2026_(cropped).jpg
+highlights:
+  - kind: story
+    tag: "LFA 的精神繼承者"
+    tag_en: "Spiritual successor to LFA"
+    tag_ja: "LFAの精神的後継"
+    text: "GR 品牌的旗艦超跑，被視為 LFA 的精神繼承者。"
+    text_en: "The flagship supercar of the GR brand, seen as the spiritual successor to the LFA."
+    text_ja: "GRブランドの旗艦スーパーカーで、LFAの精神的な後継とされる。"
 ---
 

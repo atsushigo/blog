@@ -54,5 +54,27 @@ image_credit: Throwawayacc222
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2007_Mitsubishi_Pajero_3.8_SWB_silver_front.jpg
+highlights:
+  - kind: story
+    tag: "達喀爾拉力賽"
+    tag_en: "Dakar Rally champion"
+    tag_ja: "ダカールラリー"
+    text: "在達喀爾拉力賽拿下 12 次總冠軍，是歷史上最成功的車款之一。"
+    text_en: "It won the Dakar Rally 12 times, one of the most successful cars in its history."
+    text_ja: "ダカールラリーで通算12回の総合優勝を果たした。"
+  - kind: tech
+    tag: "Super Select 四驅"
+    tag_en: "Super Select 4WD"
+    tag_ja: "スーパーセレクト4WD"
+    text: "可以在公路與非鋪裝路面切換的 Super Select 四輪驅動。"
+    text_en: "The Super Select 4WD can be switched between road and off-road use."
+    text_ja: "舗装路と悪路で切り替えられるスーパーセレクト4WDを備える。"
+  - kind: story
+    tag: "國內停產"
+    tag_en: "Discontinued in Japan"
+    tag_ja: "国内生産終了"
+    text: "日本國內的生產已在 2019 年結束。"
+    text_en: "Japanese production ended in 2019."
+    text_ja: "国内での生産は2019年に終了した。"
 ---
 

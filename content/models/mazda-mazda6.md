@@ -40,5 +40,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Mazda_ATENZA_SEDAN_25S_L_Package_(GJ)_front.JPG
+highlights:
+  - kind: engine
+    tag: "柴油旗艦房車"
+    tag_en: "Diesel flagship"
+    tag_ja: "ディーゼルのフラッグシップ"
+    text: "搭載 2.2 升柴油引擎與 2.5 升汽油渦輪，是馬自達的旗艦房車。"
+    text_en: "It has a 2.2-litre diesel and a 2.5-litre turbo petrol, Mazda's flagship sedan."
+    text_ja: "2.2Lディーゼルと2.5Lガソリンターボを設定した、マツダの旗艦セダン。"
+  - kind: story
+    tag: "Atenza 之名"
+    tag_en: "The Atenza name"
+    tag_ja: "アテンザ"
+    text: "日本曾稱為 Atenza，2019 年起統一為 Mazda6。"
+    text_en: "Sold in Japan as the Atenza before being unified as the Mazda6 in 2019."
+    text_ja: "日本ではアテンザと呼ばれ、2019年にマツダ6へ統一された。"
 ---
 

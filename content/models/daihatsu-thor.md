@@ -32,5 +32,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2016-2020_Daihatsu_Thor_Custom_G.jpg
+highlights:
+  - kind: exterior
+    tag: "與 Toyota 同款"
+    tag_en: "Same as Toyota's"
+    tag_ja: "トヨタと同じ車"
+    text: "Toyota 稱為 Roomy 與 Tank，Daihatsu 稱為 Thor，同一台車三個名字。"
+    text_en: "Toyota sells it as the Roomy (and formerly Tank), Daihatsu as the Thor: one car under several names."
+    text_ja: "トヨタはルーミー（かつてタンク）、ダイハツはトールという名前で販売する同じ車。"
+  - kind: exterior
+    tag: "小型滑門車"
+    tag_en: "Compact slide-door car"
+    tag_ja: "コンパクトスライドドア"
+    text: "車身緊湊、雙側滑門，是小型家庭車。"
+    text_en: "A compact body with sliding doors on both sides, a small family car."
+    text_ja: "コンパクトなボディに両側スライドドアを備える、小型ファミリーカー。"
 ---
 

@@ -32,5 +32,27 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2015-2020_Honda_S660.jpg
+highlights:
+  - kind: engine
+    tag: "中置後驅輕自動車"
+    tag_en: "Mid-engine kei"
+    tag_ja: "ミッドシップの軽"
+    text: "引擎放在座椅後方（MR），後輪驅動，是少見的輕自動車跑車。"
+    text_en: "The engine sits behind the seats and drives the rear wheels, a rare kei sports car."
+    text_ja: "エンジンを座席の後ろに置くMRで、軽自動車では珍しい本格スポーツ。"
+  - kind: exterior
+    tag: "手動敞篷"
+    tag_en: "Manual roof"
+    tag_ja: "手動式ルーフ"
+    text: "車頂是手動拆卸式，能收進前行李廂。"
+    text_en: "The roof is removed by hand and stowed in the front luggage space."
+    text_ja: "ルーフは手動で外し、前方のスペースに収納できる。"
+  - kind: engine
+    tag: "六速手排"
+    tag_en: "Six-speed manual"
+    tag_ja: "6速MT"
+    text: "可選六速手排，是軽自動車的一大特色。"
+    text_en: "A six-speed manual is available, a notable feature for a kei car."
+    text_ja: "6速MTを選べるのも軽自動車では大きな特徴。"
 ---
 

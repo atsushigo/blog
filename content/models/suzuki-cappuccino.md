@@ -37,5 +37,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Suzuki_Cappuccino_front.JPG
+highlights:
+  - kind: engine
+    tag: "輕自動車三缸渦輪"
+    tag_en: "Kei turbo three-cylinder"
+    tag_ja: "軽の3気筒ターボ"
+    text: "660cc 三缸渦輪、後輪驅動，是 1990 年代初的輕自動車跑車。"
+    text_en: "A 660cc three-cylinder turbo with rear-wheel drive, an early-1990s kei sports car."
+    text_ja: "660cc 3気筒ターボ・後輪駆動の、1990年代初頭の軽スポーツ。"
+  - kind: exterior
+    tag: "三段式車頂"
+    tag_en: "Three-way roof"
+    tag_ja: "3ウェイオープン"
+    text: "車頂可以拆成多種形式，包括敞篷。"
+    text_en: "The roof can be set in several configurations including fully open."
+    text_ja: "ルーフはクーペ、タルガ、フルオープンの3通りに変えられる。"
 ---
 

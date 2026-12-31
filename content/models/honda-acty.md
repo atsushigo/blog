@@ -49,4 +49,19 @@ image_credit: "TTTNIS"
 image_license: "CC0"
 image_license_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
 image_source: "https://commons.wikimedia.org/wiki/File:Honda_Acty_Truck_HA9.jpg"
+highlights:
+  - kind: engine
+    tag: "引擎在座椅中間"
+    tag_en: "Mid-engine truck"
+    tag_ja: "ミッドシップ"
+    text: "日本唯一的輕型卡車用中置引擎、後輪驅動，是少數的特殊設計。"
+    text_en: "The only kei truck in Japan with a mid-mounted engine and rear-wheel drive."
+    text_ja: "国内で唯一エンジンを中央に置き後輪を駆動する軽トラック。"
+  - kind: story
+    tag: "農道 NSX"
+    tag_en: "The farm-road NSX"
+    tag_ja: "農道のNSX"
+    text: "因為中置後驅的配置，被愛好者戲稱為「農道的 NSX」。"
+    text_en: "Because of its mid-engine, rear-drive layout, fans call it the \"NSX of the farm roads\"."
+    text_ja: "ミッドシップ・後輪駆動の構成から、愛好家には「農道のNSX」と呼ばれる。"
 ---

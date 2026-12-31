@@ -32,5 +32,20 @@ image_credit: MercurySable99
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2013_Scion_FR-S,_front_right,_07-09-2023.jpg
+highlights:
+  - kind: story
+    tag: "Scion 的 86"
+    tag_en: "The Scion 86"
+    tag_ja: "サイオンの86"
+    text: "86／BRZ 在美國以 Scion FR-S 的名稱銷售，目標是吸引年輕人。"
+    text_en: "The 86/BRZ was sold in the US as the Scion FR-S, aimed at attracting younger buyers."
+    text_ja: "86／BRZは北米でサイオンFR-Sとして販売され、若者の取り込みを狙った。"
+  - kind: engine
+    tag: "水平對臥後驅"
+    tag_en: "Boxer, rear drive"
+    tag_ja: "水平対向・FR"
+    text: "與 86 相同，水平對臥引擎與後輪驅動。"
+    text_en: "As with the 86, a boxer engine and rear-wheel drive."
+    text_ja: "86と同様、水平対向エンジンとFRレイアウト。"
 ---
 

@@ -41,5 +41,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Daihatsu_Tanto_Custom_RS_(5BA-LA650S-GBVZ)_front.jpg
+highlights:
+  - kind: interior
+    tag: "無中柱大開口"
+    tag_en: "Miracle Open Door"
+    tag_ja: "ミラクルオープンドア"
+    text: "副駕駛側的前門與滑門之間沒有中柱，打開後開口非常大。"
+    text_en: "On the passenger side there is no centre pillar between the front door and sliding door, leaving a very wide opening."
+    text_ja: "助手席側のセンターピラーをなくし、前席ドアとスライドドアを開けると大開口になる。"
+  - kind: story
+    tag: "滑門輕自動車的代表"
+    tag_en: "Sliding-door kei icon"
+    tag_ja: "スライドドア軽の代表"
+    text: "是高車身滑門輕自動車的代表車款，也是 Daihatsu 的銷量支柱。"
+    text_en: "A leading tall sliding-door kei car and a sales pillar for Daihatsu."
+    text_ja: "スライドドア軽の代表格で、ダイハツの主力車種。"
 ---
 

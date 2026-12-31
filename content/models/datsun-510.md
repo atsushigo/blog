@@ -32,5 +32,20 @@ image_credit: MercurySable99
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:1972_Datsun_510_wagon,_front_left_(ISWC_meet,_July_15,_2023).jpg
+highlights:
+  - kind: story
+    tag: "平民 BMW"
+    tag_en: "Poor man's BMW"
+    tag_ja: "プアマンズBMW"
+    text: "1960 年代末的小型房車，操控扎實、價格便宜，被美國人暱稱為「平民 BMW」。"
+    text_en: "A late-1960s small sedan with solid handling at a low price, nicknamed the \"poor man's BMW\" in the US."
+    text_ja: "1960年代後半の小型セダンで、確かな操縦性と手頃な価格から米国で「プアマンズBMW」と呼ばれた。"
+  - kind: exterior
+    tag: "四輪獨立懸吊"
+    tag_en: "Independent rear suspension"
+    tag_ja: "四輪独立懸架"
+    text: "後輪獨立懸吊在同級中很少見（旅行車除外）。"
+    text_en: "Independent rear suspension was rare in this class (the wagon excepted)."
+    text_ja: "後輪独立懸架はこのクラスでは珍しかった（ワゴンを除く）。"
 ---
 

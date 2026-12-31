@@ -40,5 +40,20 @@ image_credit: Toyotacoronaexsaloon
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Hino_ranger_fd2ab_1_f.jpg
+highlights:
+  - kind: exterior
+    tag: "中型卡車"
+    tag_en: "Medium-duty truck"
+    tag_ja: "中型トラック"
+    text: "Hino 的中型卡車，在運送、冷藏與工程車上都有使用。"
+    text_en: "Hino's medium-duty truck, used for freight, refrigerated transport and construction."
+    text_ja: "日野の中型トラックで、運送、冷凍車、工事用など幅広く使われる。"
+  - kind: story
+    tag: "Dakar 賽車"
+    tag_en: "Dakar competitor"
+    tag_ja: "ダカールラリー"
+    text: "Hino 的卡車以耐久性著稱，長年參加達喀爾拉力賽，並拿下級別冠軍。"
+    text_en: "Hino trucks are known for durability and have competed in the Dakar Rally, winning their class."
+    text_ja: "日野のトラックは耐久性で知られ、ダカールラリーに長年参戦してクラス優勝も果たした。"
 ---
 

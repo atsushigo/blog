@@ -32,5 +32,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2019-2022_Mazda_CX-30_SKYACTIV-G_2.0_Signature_Style.jpg
+highlights:
+  - kind: exterior
+    tag: "小型 SUV 的流線造型"
+    tag_en: "Sleek compact SUV"
+    tag_ja: "流麗なコンパクトSUV"
+    text: "車身比 CX-5 小一圈，比較容易在市區使用。"
+    text_en: "A size smaller than the CX-5, easier to use in the city."
+    text_ja: "CX-5よりひと回り小さく、街中で扱いやすい。"
+  - kind: engine
+    tag: "Skyactiv-X"
+    tag_en: "Skyactiv-X"
+    tag_ja: "スカイアクティブX"
+    text: "曾提供 Skyactiv-X 引擎，結合汽油的點火與柴油式的壓縮燃燒。"
+    text_en: "It offered the Skyactiv-X engine, combining spark ignition with diesel-like compression ignition."
+    text_ja: "圧縮着火を取り入れたスカイアクティブXエンジンを設定していた。"
 ---
 

@@ -46,4 +46,19 @@ image_credit: "TTTNIS"
 image_license: "CC0"
 image_license_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
 image_source: "https://commons.wikimedia.org/wiki/File:2024_Nissan_Caravan_Premium_GX.jpg"
+highlights:
+  - kind: exterior
+    tag: "大型廂型車"
+    tag_en: "Large van"
+    tag_ja: "大型ワンボックス"
+    text: "日產的大型廂型車，主要對手是 Toyota HiAce。"
+    text_en: "Nissan's large van, mainly rivalling the Toyota HiAce."
+    text_ja: "日産の大型ワンボックスで、主なライバルはトヨタ・ハイエース。"
+  - kind: story
+    tag: "NV350 Caravan"
+    tag_en: "NV350 Caravan"
+    tag_ja: "NV350キャラバン"
+    text: "目前的 E26 型從 2012 年起以 NV350 Caravan 銷售。"
+    text_en: "The current E26 has been sold since 2012 as the NV350 Caravan."
+    text_ja: "現行のE26型は2012年からNV350キャラバンとして販売される。"
 ---

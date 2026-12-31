@@ -32,5 +32,20 @@ image_credit: Bertel Schmitt
 image_license: CC BY-SA 3.0
 image_license_url: https://creativecommons.org/licenses/by-sa/3.0
 image_source: https://commons.wikimedia.org/wiki/File:Datsun_Go_Launch_New_Delhi_India_July_15_2013_Picture_by_Bertel_Schmitt_4.jpg
+highlights:
+  - kind: story
+    tag: "Datsun 復活"
+    tag_en: "The Datsun revival"
+    tag_ja: "ダットサン復活"
+    text: "2013 年 Datsun 品牌為新興市場而復活，Go 就是第一款車。"
+    text_en: "The Datsun brand was revived in 2013 for emerging markets, and the Go was its first car."
+    text_ja: "2013年に新興国向けに復活したダットサンの第1号車。"
+  - kind: exterior
+    tag: "低價小型車"
+    tag_en: "Low-cost hatchback"
+    tag_ja: "低価格コンパクト"
+    text: "主要在印度、印尼等市場銷售，強調低價與實用。"
+    text_en: "Sold mainly in India and Indonesia, it stresses low price and practicality."
+    text_ja: "インドやインドネシアなどで販売され、低価格と実用性を重視している。"
 ---
 

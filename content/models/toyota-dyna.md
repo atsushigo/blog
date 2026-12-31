@@ -55,4 +55,19 @@ image_credit: "Comyu"
 image_license: "CC BY-SA 3.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/3.0"
 image_source: "https://commons.wikimedia.org/wiki/File:Toyota_Rent-a-car_Dyna_(8th-wide)_Dry_van.jpg"
+highlights:
+  - kind: story
+    tag: "Hino 製造"
+    tag_en: "Made with Hino"
+    tag_ja: "日野との兄弟車"
+    text: "與 Hino Dutro 是同一款車，兩者以不同名稱銷售。"
+    text_en: "The same truck as the Hino Dutro, sold under different names."
+    text_ja: "日野・デュトロと同じ車で、名前を変えて販売される。"
+  - kind: exterior
+    tag: "小型卡車"
+    tag_en: "Light-duty truck"
+    tag_ja: "小型トラック"
+    text: "小型卡車的代表之一，約 1.5 噸到 3 噸級。"
+    text_en: "A leading light truck in roughly the 1.5- to 3-tonne class."
+    text_ja: "1.5〜3トンクラスの代表的な小型トラック。"
 ---

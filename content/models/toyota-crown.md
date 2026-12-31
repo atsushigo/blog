@@ -53,5 +53,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:The_frontview_of_Toyota_CROWN_CROSSOVER_G%22Advanced%EF%BD%A5Leather_Package%22_(6AA-AZSH35-AEXMB(I)).jpg
+highlights:
+  - kind: story
+    tag: "國產高級房車元祖"
+    tag_en: "Japan's own luxury sedan"
+    tag_ja: "国産高級車の元祖"
+    text: "1955 年上市，是日本第一款完全由國內企業自行開發的量產乘用車，之後成為「高級房車」的代名詞。"
+    text_en: "Launched in 1955, it was the first mass-produced passenger car developed entirely by a Japanese company and became a byword for the luxury sedan."
+    text_ja: "1955年登場。日本の企業が純国産で開発した初の量産乗用車で、高級セダンの代名詞となった。"
+  - kind: exterior
+    tag: "四種車身"
+    tag_en: "Four body styles"
+    tag_ja: "4つのボディ"
+    text: "第十六代（2022-）一口氣推出 Crossover、Sport、Sedan、Estate 四種車身，打破傳統房車形象。"
+    text_en: "The sixteenth generation (2022–) came in four body styles at once, Crossover, Sport, Sedan and Estate, breaking the traditional sedan image."
+    text_ja: "16代目（2022年〜）はクロスオーバー、スポーツ、セダン、エステートの4種を同時に展開し、従来のセダン像を変えた。"
 ---
 

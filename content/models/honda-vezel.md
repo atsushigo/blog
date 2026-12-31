@@ -37,5 +37,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Honda_VEZEL_e-HEV_PLaY.jpg
+highlights:
+  - kind: exterior
+    tag: "跨界造型"
+    tag_en: "Coupe-like crossover"
+    tag_ja: "クーペライクなSUV"
+    text: "把 SUV 的高度與轎跑式的流線車身結合。"
+    text_en: "It combines SUV height with a coupé-like sleek roofline."
+    text_ja: "SUVの高さとクーペのような流麗なシルエットを組み合わせた。"
+  - kind: engine
+    tag: "e:HEV 油電"
+    tag_en: "e:HEV hybrid"
+    tag_ja: "e:HEV"
+    text: "新世代主力為 e:HEV 油電，也有純汽油車型。"
+    text_en: "The latest generation is mainly the e:HEV hybrid, with petrol-only versions also offered."
+    text_ja: "現行型はe:HEVが中心で、ガソリン車も設定する。"
 ---
 

@@ -44,5 +44,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:MAZDA2_15S_L_Package_i-ELOOP_version_2WD_(6BA-DJLFS)_front.jpg
+highlights:
+  - kind: story
+    tag: "Demio 的後繼"
+    tag_en: "Successor to the Demio"
+    tag_ja: "デミオの後継"
+    text: "日本原名 Demio，2019 年改為與海外相同的 Mazda2。"
+    text_en: "Known as the Demio in Japan, it took the global name Mazda2 in 2019."
+    text_ja: "日本ではデミオの名で販売され、2019年に海外と同じマツダ2へ改名した。"
+  - kind: engine
+    tag: "柴油小型車"
+    tag_en: "Small diesel"
+    tag_ja: "小型ディーゼル"
+    text: "是少數在小型車級距提供柴油引擎的車款。"
+    text_en: "One of few cars in this class to offer a diesel engine."
+    text_ja: "このクラスでは珍しくディーゼルエンジンを設定している。"
 ---
 

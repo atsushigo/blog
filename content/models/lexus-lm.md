@@ -37,5 +37,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Lexus_LM_300h_(AYH36)_front.jpg
+highlights:
+  - kind: interior
+    tag: "四人座 Executive"
+    tag_en: "Four-seat Executive"
+    tag_ja: "4人乗りエグゼクティブ"
+    text: "四人座版在前後座之間有隔板與大型螢幕，後座像一間移動的包廂。"
+    text_en: "The four-seat version has a partition and a large display between the front and rear, so the back becomes a private cabin."
+    text_ja: "4人乗り仕様は前後席の間にパーティションと大型ディスプレイを備え、後席が移動する個室のようになる。"
+  - kind: story
+    tag: "Alphard 的兄弟"
+    tag_en: "Alphard-based"
+    tag_ja: "アルファードがベース"
+    text: "以 Alphard／Vellfire 為基礎，定位拉高到 Lexus 的旗艦 MPV。"
+    text_en: "Built on the Alphard/Vellfire and positioned as Lexus's flagship MPV."
+    text_ja: "アルファード／ヴェルファイアをベースに、レクサスの最上級ミニバンとして仕立てられた。"
 ---
 

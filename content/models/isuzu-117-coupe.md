@@ -43,5 +43,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:1968-1972_Isuzu_117_Coupe.jpg
+highlights:
+  - kind: exterior
+    tag: "Giugiaro 設計"
+    tag_en: "Designed by Giugiaro"
+    tag_ja: "ジウジアーロのデザイン"
+    text: "1968 年上市，由義大利設計師 Giorgetto Giugiaro 負責造型。"
+    text_en: "Launched in 1968, styled by the Italian designer Giorgetto Giugiaro."
+    text_ja: "1968年に登場し、イタリアのジョルジェット・ジウジアーロがデザインした。"
+  - kind: story
+    tag: "手工打造"
+    tag_en: "Hand-built early cars"
+    tag_ja: "手作りの初期モデル"
+    text: "初期車款以手工製造，是日本少見的手工藝高級跑車。"
+    text_en: "Early cars were largely hand-built, a rare craft-made coupe in Japan."
+    text_ja: "初期モデルは手作業で作られた、日本では珍しい高級クーペだった。"
 ---
 

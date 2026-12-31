@@ -47,5 +47,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Red_Suzuki_SWIFT_HYBRID_MZ_(5AA-ZCEDS-VBZB-ZN).jpg
+highlights:
+  - kind: engine
+    tag: "Swift Sport"
+    tag_en: "Swift Sport"
+    tag_ja: "スイフトスポーツ"
+    text: "Sport 版搭載 1.4 升渦輪引擎，並提供六速手排，是平價熱血小鋼炮。"
+    text_en: "The Sport has a 1.4-litre turbo and a six-speed manual, an affordable hot hatch."
+    text_ja: "スポーツは1.4Lターボと6速MTを備える、手頃なホットハッチ。"
+  - kind: story
+    tag: "歐洲也很有名"
+    tag_en: "Popular in Europe"
+    tag_ja: "欧州でも人気"
+    text: "在歐洲以操控好著稱，是 Suzuki 的國際級車款。"
+    text_en: "Known in Europe for good handling, it is one of Suzuki's global models."
+    text_ja: "欧州でも運転の楽しさで知られる、スズキのグローバルカー。"
 ---
 

@@ -32,5 +32,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Mazda_CX-60_XD-HYBRID_Exclusive_Sports_(3CA-KH3R3P)_front.jpg
+highlights:
+  - kind: engine
+    tag: "直列六缸縱置"
+    tag_en: "Longitudinal inline-six"
+    tag_ja: "直列6気筒縦置き"
+    text: "新世代大型平台，搭載縱置直列六缸柴油與插電式油電（PHEV）。"
+    text_en: "The new Large platform has longitudinal inline-six diesel engines and a plug-in hybrid (PHEV)."
+    text_ja: "新ラージ商品群のプラットフォームで、縦置き直列6気筒ディーゼルやPHEVを設定する。"
+  - kind: story
+    tag: "Large 系列第一款"
+    tag_en: "First of the Large range"
+    tag_ja: "ラージ商品群の第1弾"
+    text: "馬自達「Large」大型後驅系列的第一款車。"
+    text_en: "The first car in Mazda's Large rear-drive-based range."
+    text_ja: "マツダの後輪駆動ベース「ラージ商品群」の第1弾。"
 ---
 

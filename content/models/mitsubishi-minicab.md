@@ -47,5 +47,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Mitsubishi_MINICAB_VAN_G_(5BD-DS17V-LVBDJ4)_front.jpg
+highlights:
+  - kind: story
+    tag: "輕商用車"
+    tag_en: "Kei work vehicle"
+    tag_ja: "軽の商用車"
+    text: "三菱的輕貨車／廂型車，商店與工地都常見。"
+    text_en: "Mitsubishi's kei truck and van, a familiar sight at shops and building sites."
+    text_ja: "三菱の軽トラック／軽バンで、商店や現場でよく見かける。"
+  - kind: tech
+    tag: "電動版 MiEV"
+    tag_en: "Electric MiEV"
+    tag_ja: "ミニキャブ・ミーブ"
+    text: "另有純電動的 Minicab MiEV，是輕商用電動車的先驅。"
+    text_en: "An all-electric Minicab MiEV is offered, an early kei commercial EV."
+    text_ja: "電気自動車のミニキャブ・ミーブがあり、軽商用EVの先駆けだった。"
 ---
 

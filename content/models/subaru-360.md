@@ -32,5 +32,27 @@ image_credit: Coolalabright
 image_license: CC BY 4.0
 image_license_url: https://creativecommons.org/licenses/by/4.0
 image_source: https://commons.wikimedia.org/wiki/File:1959_Subaru_360_(K111)_Coupe.jpg
+highlights:
+  - kind: story
+    tag: "國民車"
+    tag_en: "The people's car"
+    tag_ja: "国民車"
+    text: "1958 年上市，在日本被稱為「瓢蟲」，是讓一般家庭買得起車的國民車。"
+    text_en: "Launched in 1958 and nicknamed \"ladybug\", it brought car ownership within reach of ordinary families."
+    text_ja: "1958年に発売され「てんとう虫」と呼ばれた、一般家庭にクルマを普及させた国民車。"
+  - kind: exterior
+    tag: "單體車身"
+    tag_en: "Monocoque body"
+    tag_ja: "モノコックボディ"
+    text: "採用輕量的單體式車身，以玻璃纖維等減輕重量。"
+    text_en: "A light monocoque body, with parts such as fibreglass used to save weight."
+    text_ja: "モノコックボディの採用などで軽量化を図った。"
+  - kind: engine
+    tag: "後置後驅"
+    tag_en: "Rear-engine, rear-drive"
+    tag_ja: "RR"
+    text: "引擎放在車尾，後輪驅動。"
+    text_en: "The engine sits at the rear and drives the rear wheels."
+    text_ja: "エンジンを後部に積み、後輪を駆動するRR方式。"
 ---
 

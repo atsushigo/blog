@@ -47,5 +47,20 @@ image_credit: 玄史生
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Lexus_ES_BGV-8966_right_side_on_Xinsheng_South_Road_20200809.jpg
+highlights:
+  - kind: story
+    tag: "日本首度導入"
+    tag_en: "Finally in Japan"
+    tag_ja: "日本初導入"
+    text: "ES 長年主要在北美販售，2018 年的第七代才首次在日本上市。"
+    text_en: "The ES was long a North American model; the seventh generation in 2018 was the first sold in Japan."
+    text_ja: "ESは長く北米中心のモデルで、2018年の7代目で初めて日本で発売された。"
+  - kind: engine
+    tag: "前驅油電"
+    tag_en: "Front-drive hybrid"
+    tag_ja: "FFハイブリッド"
+    text: "日本版以前驅油電為主，強調安靜與舒適。"
+    text_en: "The Japanese version centres on a front-drive hybrid, emphasising quietness and comfort."
+    text_ja: "日本仕様はFFのハイブリッドが中心で、静粛性と快適性を重視している。"
 ---
 

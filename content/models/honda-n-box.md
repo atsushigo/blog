@@ -43,5 +43,27 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Honda_N-BOX_(6BA-JF5)_front.jpg
+highlights:
+  - kind: exterior
+    tag: "輕自動車銷量王"
+    tag_en: "Kei best-seller"
+    tag_ja: "軽販売の王者"
+    text: "日本連續多年的新車銷量第一，是目前最暢銷的輕自動車。"
+    text_en: "Japan's top-selling new car for several years running, and the best-selling kei car today."
+    text_ja: "国内新車販売で何年も連続1位を獲得している、最も売れている軽自動車。"
+  - kind: tech
+    tag: "Honda SENSING 標配"
+    tag_en: "Honda SENSING standard"
+    tag_ja: "ホンダセンシング標準"
+    text: "全車標準配備 Honda SENSING 駕駛輔助系統。"
+    text_en: "Honda SENSING driver assistance is standard on every trim."
+    text_ja: "全車にホンダセンシングを標準装備している。"
+  - kind: tech
+    tag: "低底板設計"
+    tag_en: "Low floor"
+    tag_ja: "低床設計"
+    text: "同樣採用中置油箱，地板低，車內高度很高。"
+    text_en: "The centre fuel tank layout gives a low floor and generous headroom."
+    text_ja: "センタータンクレイアウトで床が低く、室内高が高い。"
 ---
 

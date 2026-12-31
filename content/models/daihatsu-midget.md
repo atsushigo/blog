@@ -42,5 +42,20 @@ image_credit: SuFlyer
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Daihatsu_Midget_MP5_at_Japan_Mobility_Show_2023.jpg
+highlights:
+  - kind: exterior
+    tag: "三輪小貨車"
+    tag_en: "Three-wheeled truck"
+    tag_ja: "三輪トラック"
+    text: "1957 年的初代 Midget 是三輪貨車，因為便宜好用而在戰後日本大受歡迎。"
+    text_en: "The first Midget of 1957 was a three-wheeled truck, cheap and handy, popular in post-war Japan."
+    text_ja: "1957年の初代ミゼットは三輪トラックで、安価で使い勝手がよく戦後の日本で人気となった。"
+  - kind: story
+    tag: "重新登場"
+    tag_en: "Revived in 1996"
+    tag_ja: "復活"
+    text: "1996 年推出的 Midget II 則是兩人座的小型貨車，造型帶有復古感。"
+    text_en: "The Midget II of 1996 was a two-seat mini truck with a retro feel."
+    text_ja: "1996年のミゼットIIは2人乗りの小型トラックで、レトロな雰囲気を持っていた。"
 ---
 

@@ -50,5 +50,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:1970_Nissan_Skyline_2000GT-R.jpg
+highlights:
+  - kind: engine
+    tag: "RB26 直六雙渦輪"
+    tag_en: "RB26 twin-turbo inline-six"
+    tag_ja: "RB26直6ツイン"
+    text: "BNR32／33／34 搭載 RB26DETT 直列六缸雙渦輪引擎，官方標示 280 匹馬力。"
+    text_en: "The BNR32/33/34 use the RB26DETT twin-turbo inline-six, officially rated at 280 PS."
+    text_ja: "BNR32／33／34はRB26DETT型直列6気筒ツインターボを搭載し、公称馬力は280PS。"
+  - kind: story
+    tag: "重回賽道"
+    tag_en: "Back on the track"
+    tag_ja: "レースでの復活"
+    text: "1989 年復活的 R32 GT-R 在日本房車賽橫掃對手。"
+    text_en: "The R32 GT-R, revived in 1989, dominated Japan's touring-car racing."
+    text_ja: "1989年に復活したR32 GT-Rは国内ツーリングカーレースを席巻した。"
 ---
 

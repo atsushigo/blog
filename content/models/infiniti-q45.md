@@ -43,5 +43,20 @@ image_credit: Elise240SX
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:1994_Infiniti_Q45a_in_Black_Obsidian,_Front_Left,_04-26-2023.jpg
+highlights:
+  - kind: story
+    tag: "Infiniti 起家車"
+    tag_en: "Infiniti's launch car"
+    tag_ja: "インフィニティの旗艦"
+    text: "1989 年 Infiniti 品牌創立時與 Q45 一起登場，是品牌的旗艦房車。"
+    text_en: "The Q45 debuted in 1989 alongside the Infiniti brand as its flagship sedan."
+    text_ja: "1989年のインフィニティ立ち上げ時に登場した旗艦セダン。"
+  - kind: exterior
+    tag: "沒有水箱護罩"
+    tag_en: "No grille"
+    tag_ja: "グリルレス"
+    text: "初代刻意拿掉傳統格柵，只放一枚徽章，風格很特別。"
+    text_en: "The first generation deliberately omitted the traditional grille and used only an emblem, a distinctive look."
+    text_ja: "初代は意図的にグリルを省き、エンブレムだけを置いた独特の顔つき。"
 ---
 

@@ -40,5 +40,20 @@ image_credit: Elise240SX
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2008_Scion_xB_in_Blackberry_Crush_Metallic,_Front_Right,_05-02-2023.jpg
+highlights:
+  - kind: exterior
+    tag: "方盒子造型"
+    tag_en: "Boxy shape"
+    tag_ja: "ボックス型"
+    text: "取自日本的 bB，方正的車身是它最大的特色。"
+    text_en: "Taken from the Japanese bB, its boxy shape is its signature."
+    text_ja: "日本のbBをベースにした、四角いボディが最大の特徴。"
+  - kind: story
+    tag: "在美國走紅"
+    tag_en: "A US hit"
+    tag_ja: "北米でヒット"
+    text: "在北美以個性化與低價深受年輕人喜愛。"
+    text_en: "In North America it won over young drivers with personalisation and low price."
+    text_ja: "北米では個性的なデザインと低価格で若者に支持された。"
 ---
 

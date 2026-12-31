@@ -57,5 +57,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Honda_CIVIC_TYPE_R_(6BA-FL5)_front.jpg
+highlights:
+  - kind: engine
+    tag: "2.0 升渦輪 VTEC"
+    tag_en: "2.0L turbo VTEC"
+    tag_ja: "2.0L VTECターボ"
+    text: "FL5 搭載 2.0 升 VTEC 渦輪引擎，只提供六速手排。"
+    text_en: "The FL5 has a 2.0-litre VTEC turbo engine and comes only with a six-speed manual."
+    text_ja: "FL5は2.0L VTECターボを積み、6速MTのみ設定される。"
+  - kind: story
+    tag: "紐柏林紀錄"
+    tag_en: "Nürburgring record"
+    tag_ja: "ニュルブルクリンク記録"
+    text: "歷代 Type R 多次刷新前驅車的紐柏林北環單圈紀錄。"
+    text_en: "Successive Type Rs have repeatedly set front-wheel-drive lap records at the Nürburgring."
+    text_ja: "歴代タイプRは、FF車のニュルブルクリンク北コース最速記録を何度も更新した。"
 ---
 

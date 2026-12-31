@@ -32,5 +32,20 @@ image_credit: ShunyaIshiwatari
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2024_Nissan_GT-R_NISMO_Special_Edition.jpg
+highlights:
+  - kind: engine
+    tag: "加強型 V6"
+    tag_en: "Uprated V6"
+    tag_ja: "強化V6"
+    text: "搭載 GT-R 同款 V6 雙渦輪，並以 GT3 賽車的渦輪等部件提升到 600 匹。"
+    text_en: "The GT-R's twin-turbo V6 is boosted to 600 PS using turbochargers derived from the GT3 race car."
+    text_ja: "GT-Rと同じV6ツインターボを、GT3由来のターボなどで600PSまで高めた。"
+  - kind: exterior
+    tag: "碳纖維外觀"
+    tag_en: "Carbon-fibre body"
+    tag_ja: "カーボン外装"
+    text: "大量使用碳纖維套件，降低重量並增加下壓力。"
+    text_en: "Extensive carbon-fibre parts reduce weight and add downforce."
+    text_ja: "カーボン部品を多用し、軽量化とダウンフォースの向上を図っている。"
 ---
 

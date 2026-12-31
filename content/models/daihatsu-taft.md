@@ -32,5 +32,20 @@ image_credit: Mr.choppers
 image_license: CC BY-SA 3.0
 image_license_url: https://creativecommons.org/licenses/by-sa/3.0
 image_source: https://commons.wikimedia.org/wiki/File:2023_Daihatsu_Taft_G_in_Lake_Blue_Metallic,_front_left.jpg
+highlights:
+  - kind: exterior
+    tag: "玻璃車頂"
+    tag_en: "Sky Field roof"
+    tag_ja: "スカイフィールドトップ"
+    text: "大面積的玻璃天窗（Sky Field Top）讓車室感覺開闊。"
+    text_en: "A large glass roof (Sky Field Top) makes the cabin feel open."
+    text_ja: "大型ガラスルーフ「スカイフィールドトップ」で開放感がある。"
+  - kind: exterior
+    tag: "方正的越野造型"
+    tag_en: "Boxy off-road look"
+    tag_ja: "ボクシーなクロカン風"
+    text: "方方正正的外型，帶有輕越野車的味道。"
+    text_en: "A boxy shape with the flavour of a light off-roader."
+    text_ja: "四角いシルエットで、軽クロカンのような雰囲気。"
 ---
 

@@ -32,5 +32,20 @@ image_credit: MrWalkr
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2011_Lexus_LFA_Front.jpg
+highlights:
+  - kind: engine
+    tag: "V10 自然進氣"
+    tag_en: "Naturally aspirated V10"
+    tag_ja: "V10自然吸気"
+    text: "4.8 升 V10 自然進氣引擎，最高轉速極高，排氣聲由 Yamaha 協助調校，被稱為「天使的嗓音」。"
+    text_en: "A 4.8-litre naturally aspirated V10 that revs extremely high; Yamaha helped tune its exhaust note, often called an angelic sound."
+    text_ja: "4.8L V10自然吸気エンジンは極めて高回転まで回り、ヤマハが協力した排気音は「天使の咆哮」と称される。"
+  - kind: exterior
+    tag: "碳纖維車體"
+    tag_en: "Carbon-fibre body"
+    tag_ja: "カーボン車体"
+    text: "車體大量採用碳纖維強化塑膠（CFRP），限量 500 台。"
+    text_en: "The body makes extensive use of carbon-fibre reinforced plastic, and production was limited to 500 cars."
+    text_ja: "車体にカーボン（CFRP）を多用し、生産台数は500台限定だった。"
 ---
 

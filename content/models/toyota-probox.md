@@ -41,4 +41,12 @@ image_credit: "Benespit"
 image_license: "CC BY-SA 4.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 image_source: "https://commons.wikimedia.org/wiki/File:Toyota_Probox_(2014_model),_front_left.jpg"
+highlights:
+  - kind: story
+    tag: "商用車的代表"
+    tag_en: "Commercial staple"
+    tag_ja: "商用バンの定番"
+    text: "與 Succeed 一起，是日本最常見的小型商用廂型車之一，專為業務用途設計。"
+    text_en: "With the Succeed, one of Japan's most common small vans, built for business use."
+    text_ja: "サクシードとともに、国内で最も普及している小型商用バンの一つ。"
 ---

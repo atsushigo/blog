@@ -37,4 +37,19 @@ image_credit: "TTTNIS"
 image_license: "CC0"
 image_license_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
 image_source: "https://commons.wikimedia.org/wiki/File:Honda_N-VAN_G.jpg"
+highlights:
+  - kind: interior
+    tag: "全平貨艙"
+    tag_en: "Flat load floor"
+    tag_ja: "フラットな荷室"
+    text: "把副駕駛座與後座折下，就能形成一個完全平坦的大空間，可載長物。"
+    text_en: "Folding the passenger and rear seats creates a completely flat floor for long loads."
+    text_ja: "助手席と後席を倒すと完全にフラットになり、長尺物も積める。"
+  - kind: tech
+    tag: "中置油箱商用車"
+    tag_en: "Centre-tank van"
+    tag_ja: "センタータンクの商用車"
+    text: "沿用 N-BOX 的底盤，所以裝卸貨物時地板很低。"
+    text_en: "It uses the N-BOX platform, so the load floor is low for easy loading."
+    text_ja: "N-BOXの骨格を使い、荷室の床が低く積み降ろしがしやすい。"
 ---

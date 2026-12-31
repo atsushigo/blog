@@ -57,5 +57,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Honda_Step_WGN_RP8_e-HEV_Spada_Premium_Line.jpg
+highlights:
+  - kind: exterior
+    tag: "方盒子 MPV"
+    tag_en: "Boxy MPV"
+    tag_ja: "ボックス型ミニバン"
+    text: "方正的車身讓室內空間利用率很高，是日本中型箱型車的代表之一。"
+    text_en: "The boxy body makes efficient use of interior space and is a Japanese mid-size minivan staple."
+    text_ja: "ボックス型のボディで室内空間を有効に使える、国内ミニバンの代表格。"
+  - kind: interior
+    tag: "Waku Waku 門"
+    tag_en: "Waku Waku Gate"
+    tag_ja: "わくわくゲート"
+    text: "第五代起後門可往旁邊開，也可向上掀開，是獨特的設計。"
+    text_en: "From the fifth generation the tailgate opens sideways as well as upward, a unique feature."
+    text_ja: "5代目からテールゲートが横にも上にも開くわくわくゲートを採用している。"
 ---
 

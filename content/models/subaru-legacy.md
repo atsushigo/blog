@@ -49,5 +49,13 @@ image_credit: IFCAR
 image_license: Public domain
 image_license_url: ''
 image_source: https://commons.wikimedia.org/wiki/File:1st-Subaru-Legacy.jpg
+highlights:
+  - kind: story
+    tag: "旅行車王道"
+    tag_en: "The wagon benchmark"
+    tag_ja: "ワゴンの定番"
+    text: "旅行車與全時四驅的組合在日本與歐洲都有名。"
+    text_en: "The combination of wagon body and full-time AWD is well known in Japan and Europe."
+    text_ja: "ワゴンと四輪駆動の組み合わせで日本や欧州で人気を集めた。"
 ---
 

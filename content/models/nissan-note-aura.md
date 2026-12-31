@@ -32,5 +32,20 @@ image_credit: Kazyakuruma
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Nissan_Note_Aura_(FE13),_2021,_front-left.jpg
+highlights:
+  - kind: interior
+    tag: "高級小型車"
+    tag_en: "Premium compact"
+    tag_ja: "上質コンパクト"
+    text: "同樣的車身用更好的材質與配備，做出「小而高級」的 Note 版本。"
+    text_en: "The same body with better materials and equipment, creating a small but upscale version of the Note."
+    text_ja: "同じボディに上質な素材と装備を与え、「小さな高級車」に仕立てたノート。"
+  - kind: tech
+    tag: "Bose 音響"
+    tag_en: "Bose audio"
+    tag_ja: "ボーズ"
+    text: "可選配 Bose 個人化音響系統，座椅喇叭設計讓音場更集中。"
+    text_en: "An optional Bose Personal audio system with speakers in the headrests focuses the sound on the occupants."
+    text_ja: "ボーズ・パーソナルプラスを設定でき、ヘッドレストのスピーカーで音に包まれる。"
 ---
 

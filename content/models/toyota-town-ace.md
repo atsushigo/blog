@@ -49,4 +49,19 @@ image_credit: "円周率３パーセント"
 image_license: "CC BY-SA 4.0"
 image_license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 image_source: "https://commons.wikimedia.org/wiki/File:Kita_20210602-09.jpg"
+highlights:
+  - kind: story
+    tag: "Daihatsu 製造"
+    tag_en: "Built by Daihatsu"
+    tag_ja: "ダイハツ製造"
+    text: "現行車由 Daihatsu 負責製造，與 Daihatsu Gran Max 同系。"
+    text_en: "The current car is built by Daihatsu and shares its basis with the Daihatsu Gran Max."
+    text_ja: "現行型はダイハツが製造し、ダイハツ・グランマックスと同系の車。"
+  - kind: story
+    tag: "Mazda 兄弟車"
+    tag_en: "Mazda Bongo twin"
+    tag_ja: "マツダ・ボンゴと兄弟"
+    text: "Mazda 的 Bongo 就是同一台車，換了名字銷售。"
+    text_en: "The Mazda Bongo is the same vehicle sold under another name."
+    text_ja: "マツダ・ボンゴは同じ車で、名前を変えて販売される。"
 ---

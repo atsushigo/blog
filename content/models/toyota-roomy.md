@@ -33,5 +33,13 @@ image_credit: 先従隗始
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Toyota_5BA-M900A_Roomy_G_(23020810571).jpg
+highlights:
+  - kind: exterior
+    tag: "低底板滑門車"
+    tag_en: "Low floor, sliding door"
+    tag_ja: "低床スライドドア"
+    text: "高車身加滑門，上下車與放嬰兒車都輕鬆；與 Daihatsu Thor 是同一台車。"
+    text_en: "A tall body with sliding doors makes it easy to get in and out or load a pushchair; it is the same car as the Daihatsu Thor."
+    text_ja: "背の高いボディとスライドドアで乗り降りや荷物の出し入れが楽。ダイハツ・トールとは同じ車。"
 ---
 

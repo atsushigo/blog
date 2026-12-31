@@ -43,5 +43,20 @@ image_credit: Chanokchon
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2019_Isuzu_D-Max_V-Cross_4-Door_3.0_Ddi_M.jpg
+highlights:
+  - kind: exterior
+    tag: "皮卡車"
+    tag_en: "Pickup truck"
+    tag_ja: "ピックアップトラック"
+    text: "主要在泰國等海外市場銷售的一噸皮卡。"
+    text_en: "A one-tonne pickup sold mainly in Thailand and other overseas markets."
+    text_ja: "主にタイなど海外で販売される1トンピックアップ。"
+  - kind: engine
+    tag: "柴油引擎"
+    tag_en: "Diesel engine"
+    tag_ja: "ディーゼル"
+    text: "搭載 1.9 升或 3.0 升柴油引擎，擅長載貨與越野。"
+    text_en: "It uses 1.9- or 3.0-litre diesel engines, suited to hauling and off-road work."
+    text_ja: "1.9Lまたは3.0Lのディーゼルを積み、積載や悪路に強い。"
 ---
 

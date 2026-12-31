@@ -37,5 +37,27 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:1991_Honda_NSX_NA1.jpg
+highlights:
+  - kind: story
+    tag: "日本超跑先驅"
+    tag_en: "Japan's supercar"
+    tag_ja: "日本のスーパーカー"
+    text: "1990 年的初代 NSX 以全鋁車身與中置引擎挑戰歐洲超跑，也是日常能開的超跑。"
+    text_en: "The first NSX of 1990 took on European supercars with an all-aluminium body and mid-engine layout, yet was usable every day."
+    text_ja: "1990年の初代NSXは、オールアルミボディとミッドシップで欧州のスーパーカーに挑み、日常でも使えた。"
+  - kind: engine
+    tag: "V6 加三馬達"
+    tag_en: "V6 plus three motors"
+    tag_ja: "V6＋3モーター"
+    text: "第二代搭載 V6 雙渦輪與三個電動馬達，採用 Sport Hybrid SH-AWD 系統。"
+    text_en: "The second generation pairs a twin-turbo V6 with three electric motors in the Sport Hybrid SH-AWD system."
+    text_ja: "2代目はV6ツインターボと3つのモーターを組み合わせたSport Hybrid SH-AWDを搭載する。"
+  - kind: story
+    tag: "Senna 的調校"
+    tag_en: "Tuned with Senna"
+    tag_ja: "セナの助言"
+    text: "初代開發時，F1 車手艾爾頓·冼拿曾協助測試與調校底盤。"
+    text_en: "Formula One driver Ayrton Senna helped test and tune the chassis of the first generation."
+    text_ja: "初代の開発では、F1ドライバーのアイルトン・セナがテストに協力した。"
 ---
 

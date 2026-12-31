@@ -32,5 +32,20 @@ image_credit: IFCAR
 image_license: Public domain
 image_license_url: ''
 image_source: https://commons.wikimedia.org/wiki/File:2011_Scion_tC_--_04-01-2011.jpg
+highlights:
+  - kind: story
+    tag: "年輕人的入門車"
+    tag_en: "Young drivers' coupe"
+    tag_ja: "若者向けクーペ"
+    text: "2004 年上市，Scion 品牌針對年輕人的入門雙門跑車。"
+    text_en: "Launched in 2004, Scion's entry two-door coupe aimed at young buyers."
+    text_ja: "2004年に発売された、サイオンの若者向けクーペ。"
+  - kind: exterior
+    tag: "全景天窗"
+    tag_en: "Panoramic roof"
+    tag_ja: "パノラマルーフ"
+    text: "標準全景玻璃天窗，是當時這個價位少見的配備。"
+    text_en: "A standard panoramic glass roof was unusual at this price."
+    text_ja: "標準装備のパノラマルーフが、この価格帯では珍しかった。"
 ---
 

@@ -43,5 +43,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2nd_generation_Daihatsu_Mira_e-S_X.jpg
+highlights:
+  - kind: engine
+    tag: "低油耗輕自動車"
+    tag_en: "Fuel-saving kei car"
+    tag_ja: "低燃費の軽"
+    text: "Mira e:S 以低價與低油耗為賣點，主打「e:S」技術。"
+    text_en: "The Mira e:S focused on low price and low fuel use through its \"e:S\" technologies."
+    text_ja: "低価格と低燃費を売りにした「e:S（イース）」技術を採用した。"
+  - kind: story
+    tag: "Toyota 也賣"
+    tag_en: "Also sold by Toyota"
+    tag_ja: "トヨタでも販売"
+    text: "以 Toyota Pixis Epoch 的名義也有銷售。"
+    text_en: "It was also sold as the Toyota Pixis Epoch."
+    text_ja: "トヨタ・ピクシスエポックとしても販売された。"
 ---
 

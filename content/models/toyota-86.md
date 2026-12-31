@@ -34,5 +34,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Tuned_Toyota_86_GT%22Limited%22_(DBA-ZN6)_front.jpg
+highlights:
+  - kind: engine
+    tag: "水平對臥引擎"
+    tag_en: "Boxer engine"
+    tag_ja: "水平対向エンジン"
+    text: "搭載 Subaru 的水平對臥引擎，重心低，後輪驅動，駕駛樂趣很直接。"
+    text_en: "It uses Subaru's boxer engine for a low centre of gravity and rear-wheel drive with direct, engaging handling."
+    text_ja: "スバルの水平対向エンジンを搭載し、低重心のFRで走りの楽しさがダイレクトに味わえる。"
+  - kind: story
+    tag: "與 BRZ 共同開發"
+    tag_en: "Co-developed with BRZ"
+    tag_ja: "BRZと共同開発"
+    text: "與 Subaru BRZ 共同開發，同一台車兩個品牌各自銷售。"
+    text_en: "Developed together with the Subaru BRZ, the same car sold by two brands."
+    text_ja: "スバル・BRZと共同開発され、同じ車を2ブランドが販売した。"
 ---
 

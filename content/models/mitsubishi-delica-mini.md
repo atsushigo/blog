@@ -33,5 +33,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Mitsubishi_DELICA_MINI_G_Premium_4WD_(5AA-B37A-HXTSGZ)_front.jpg
+highlights:
+  - kind: exterior
+    tag: "輕自動車版 Delica"
+    tag_en: "Kei-sized Delica"
+    tag_ja: "軽のデリカ"
+    text: "2023 年登場，把 Delica 的外型帶進輕自動車，與日產 Roox 是同系車。"
+    text_en: "Launched in 2023, it brings the Delica look to a kei car and shares its basis with the Nissan Roox."
+    text_ja: "2023年に登場した、デリカの雰囲気を軽に取り入れたモデルで、日産ルークスと兄弟車。"
+  - kind: tech
+    tag: "四輪驅動"
+    tag_en: "4WD"
+    tag_ja: "4WD"
+    text: "可選四輪驅動，在輕自動車裡少見的雪路性能。"
+    text_en: "4WD is available, giving unusual snow performance for a kei car."
+    text_ja: "4WDを設定し、軽自動車ながら雪道の走破性が高い。"
 ---
 

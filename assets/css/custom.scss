@@ -690,3 +690,19 @@ html[data-skin="retro"] .seglegend a, html[data-skin="retro"] .segbar { border-r
 .term-chips a[class^="seg-"] { background: var(--s); border-color: var(--s); color: #fff; }
 .term-chips a[class^="seg-"] b { background: rgba(255,255,255,.25); }
 html[data-skin="retro"] .term-chips a { border-radius: 0; border-color: var(--ink); }
+
+/* ===== 車款特色亮點（外觀／內裝／動力／科技／故事）與卡片上的特色標籤 ===== */
+.hl-grid { list-style: none; margin: .6rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: .8rem; }
+.hl { --h: #6b7883; display: flex; gap: .8rem; align-items: flex-start; padding: .85rem 1rem; background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--h); border-radius: var(--radius); }
+.hl-ic { flex: none; width: 2.5rem; height: 2.5rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: color-mix(in srgb, var(--h) 14%, transparent); color: var(--h); }
+.hl-ic svg { width: 1.45rem; height: 1.45rem; }
+.hl-body { min-width: 0; }
+.hl-k { display: flex; flex-direction: column; gap: .05rem; font-size: .75rem; letter-spacing: .08em; color: var(--h); }
+.hl-k em { font-style: normal; font-size: 1rem; letter-spacing: 0; font-weight: 700; color: var(--ink); }
+.hl-body p { margin: .25rem 0 0; font-size: .93rem; line-height: 1.65; color: #3b4852; overflow-wrap: anywhere; }
+.hl-exterior { --h: #2b7bd9; } .hl-interior { --h: #8a56c9; } .hl-engine { --h: #d94a3b; } .hl-tech { --h: #0e9aa7; } .hl-story { --h: #c8841f; }
+.mc-tags { display: flex; flex-wrap: wrap; gap: .25rem; margin-top: .45rem; }
+.mc-tag { font-style: normal; font-size: .72rem; line-height: 1.5; padding: 0 .5rem; border-radius: 999px; color: var(--h); background: color-mix(in srgb, var(--h) 13%, transparent); border: 1px solid color-mix(in srgb, var(--h) 35%, transparent); white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+#model-groups.v-compact .mc-tags, #model-groups.v-list .mc-tags { display: none; }
+html[data-skin="retro"] .mc-tag, html[data-skin="retro"] .hl { border-radius: 0; }
+@media (max-width: 640px) { .hl-grid { grid-template-columns: 1fr; } .hl { padding: .7rem .8rem; } .mc-tag { font-size: .68rem; padding: 0 .4rem; } }

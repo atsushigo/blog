@@ -32,5 +32,13 @@ image_credit: Kazyakuruma
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Nissan_Skyline_NISMO_(RV37),_2023,_front-left.jpg
+highlights:
+  - kind: engine
+    tag: "V6 雙渦輪調校"
+    tag_en: "Tuned twin-turbo V6"
+    tag_ja: "V6ツインターボ"
+    text: "Skyline 的 NISMO 版以 3.0 升 V6 雙渦輪為基礎，並調整懸吊與外觀。"
+    text_en: "The Skyline NISMO builds on the 3.0-litre twin-turbo V6 and adds tuned suspension and styling."
+    text_ja: "スカイラインのNISMO仕様は3.0L V6ツインターボに、専用のサスペンションと外装が加えられる。"
 ---
 

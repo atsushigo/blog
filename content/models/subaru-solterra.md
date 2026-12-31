@@ -32,5 +32,20 @@ image_credit: TTTNIS
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:2025_Subaru_Solterra_ET-HS.jpg
+highlights:
+  - kind: story
+    tag: "與 Toyota 共同開發"
+    tag_en: "Co-developed with Toyota"
+    tag_ja: "トヨタと共同開発"
+    text: "與 Toyota bZ4X 共同開發，是 Subaru 第一款量產純電動車。"
+    text_en: "Co-developed with the Toyota bZ4X, it is Subaru's first mass-production EV."
+    text_ja: "トヨタbZ4Xと共同開発した、スバル初の量産EV。"
+  - kind: tech
+    tag: "X-MODE 四驅"
+    tag_en: "X-MODE AWD"
+    tag_ja: "X-MODE"
+    text: "雙馬達四輪驅動，還有適合雪地的 X-MODE。"
+    text_en: "Dual-motor all-wheel drive with X-MODE for snowy and rough conditions."
+    text_ja: "デュアルモーター四駆に、悪路や雪道向けX-MODEを備える。"
 ---
 

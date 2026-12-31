@@ -42,5 +42,20 @@ image_credit: Ethan Llamas
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:2023_Subaru_Crosstrek_2.0i-S_Eyesight_in_Offshore_Blue_Metallic,_front_left.jpg
+highlights:
+  - kind: exterior
+    tag: "最低地上高"
+    tag_en: "Raised ride height"
+    tag_ja: "最低地上高"
+    text: "車身比 Impreza 高，適合積雪與不鋪裝路面。"
+    text_en: "Raised above the Impreza, it suits snow and unpaved roads."
+    text_ja: "インプレッサより最低地上高が高く、雪道や未舗装路でも走りやすい。"
+  - kind: tech
+    tag: "Symmetrical AWD"
+    tag_en: "Symmetrical AWD"
+    tag_ja: "シンメトリカルAWD"
+    text: "標準的 Symmetrical AWD 四驅，加上 X-MODE 越野輔助。"
+    text_en: "Standard Symmetrical AWD plus the X-MODE off-road aid."
+    text_ja: "シンメトリカルAWDとX-MODEで悪路走破性を高めている。"
 ---
 

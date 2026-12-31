@@ -41,4 +41,19 @@ image_credit: "TTTNIS"
 image_license: "CC0"
 image_license_url: "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
 image_source: "https://commons.wikimedia.org/wiki/File:2021_Nissan_NV200_Vanette.jpg"
+highlights:
+  - kind: story
+    tag: "計程車用車"
+    tag_en: "Taxi use"
+    tag_ja: "タクシー"
+    text: "NV200 的車身曾被選為紐約市的新計程車（Taxi of Tomorrow）。"
+    text_en: "The NV200 body was chosen as New York City's \"Taxi of Tomorrow\"."
+    text_ja: "NV200のボディはニューヨーク市の新タクシー「Taxi of Tomorrow」に採用された。"
+  - kind: story
+    tag: "電動版 e-NV200"
+    tag_en: "e-NV200 electric"
+    tag_ja: "e-NV200"
+    text: "另有純電動的 e-NV200。"
+    text_en: "An all-electric e-NV200 was also offered."
+    text_ja: "電気自動車のe-NV200も設定された。"
 ---

@@ -50,5 +50,20 @@ image_credit: Alexander-93
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Lexus_RX_(AL10,_2022)_1X7A7245.jpg
+highlights:
+  - kind: story
+    tag: "豪華 SUV 的開創者"
+    tag_en: "Luxury SUV originator"
+    tag_ja: "高級SUVの先駆け"
+    text: "1998 年的初代 RX 開創了豪華跨界休旅這個類別（日本稱 Harrier）。"
+    text_en: "The first RX of 1998 created the luxury crossover category (sold in Japan as the Harrier)."
+    text_ja: "1998年の初代RXは高級クロスオーバーというジャンルを切り開いた（日本ではハリアー）。"
+  - kind: engine
+    tag: "DIRECT4 四驅"
+    tag_en: "DIRECT4 AWD"
+    tag_ja: "DIRECT4 四輪駆動"
+    text: "RX 500h 使用 DIRECT4 四輪驅動系統，可依路面分配前後輪驅動力。"
+    text_en: "The RX 500h uses the DIRECT4 all-wheel-drive system that distributes drive between the front and rear wheels."
+    text_ja: "RX500hはDIRECT4（四輪駆動力システム）を採用し、路面状況に応じて駆動力を配分する。"
 ---
 

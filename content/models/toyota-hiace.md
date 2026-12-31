@@ -41,5 +41,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC0
 image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
 image_source: https://commons.wikimedia.org/wiki/File:Toyota_HIACE_(H200)_left.JPG
+highlights:
+  - kind: engine
+    tag: "引擎在座椅下"
+    tag_en: "Engine under the seats"
+    tag_ja: "エンジンは座席の下"
+    text: "採「Cab-over」設計，引擎放在前座下面，換來又長又方正的貨廂。"
+    text_en: "A cab-over design puts the engine under the front seats, leaving a long, boxy cargo space."
+    text_ja: "キャブオーバー方式でエンジンを前席の下に置き、広くて四角い荷室を確保している。"
+  - kind: exterior
+    tag: "多種車身組合"
+    tag_en: "Many body variants"
+    tag_ja: "豊富なボディ"
+    text: "有標準、寬車身、超長與高車頂等組合，從商用到露營改裝都用得到。"
+    text_en: "Standard, wide, super-long and high-roof variants cover everything from deliveries to camper conversions."
+    text_ja: "標準、ワイド、スーパーロング、ハイルーフなどがあり、商用からキャンピングカーまで幅広く使える。"
 ---
 

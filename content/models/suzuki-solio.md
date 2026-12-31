@@ -47,5 +47,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Suzuki_SOLIO_BANDIT_HYBRID_MV_2WD_(5AA-MA37S-FSVB-JN)_front.jpg
+highlights:
+  - kind: exterior
+    tag: "小型滑門車"
+    tag_en: "Compact slide-door car"
+    tag_ja: "コンパクトスライドドア"
+    text: "車身小但後座有滑門，是 Suzuki 的小型家庭用車。"
+    text_en: "A small car with sliding rear doors, Suzuki's compact family model."
+    text_ja: "小さな車体にスライドドアを備える、スズキの小型ファミリーカー。"
+  - kind: engine
+    tag: "輕油電"
+    tag_en: "Mild hybrid"
+    tag_ja: "マイルドハイブリッド"
+    text: "搭載輕油電，並有全油電版。"
+    text_en: "It uses a mild hybrid and a full hybrid is offered."
+    text_ja: "マイルドハイブリッドに加え、ストロングハイブリッドも設定。"
 ---
 

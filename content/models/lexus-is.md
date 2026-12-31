@@ -42,5 +42,20 @@ image_credit: Tokumeigakarinoaoshima
 image_license: CC BY-SA 4.0
 image_license_url: https://creativecommons.org/licenses/by-sa/4.0
 image_source: https://commons.wikimedia.org/wiki/File:Lexus_IS_300h%22version_L%222WD_(6AA-AVE30-BEXLH(L))_front.jpg
+highlights:
+  - kind: story
+    tag: "運動房車路線"
+    tag_en: "Sport sedan"
+    tag_ja: "スポーツセダン"
+    text: "以後輪驅動的運動房車為定位，直接對手是歐洲的 3 系列等級。"
+    text_en: "Positioned as a rear-wheel-drive sport sedan aimed at European rivals such as the 3 Series."
+    text_ja: "FRのスポーツセダンとして、欧州の3シリーズなどを意識した位置づけ。"
+  - kind: engine
+    tag: "IS F 的 V8"
+    tag_en: "IS F V8"
+    tag_ja: "IS FのV8"
+    text: "高性能版 IS F 搭載自然進氣 V8，是 Lexus F 系列的起點之一。"
+    text_en: "The high-performance IS F has a naturally aspirated V8 and was one of the starting points of the Lexus F range."
+    text_ja: "高性能版のIS Fは自然吸気V8を搭載し、レクサスFシリーズの起点の一つ。"
 ---
 
