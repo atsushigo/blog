@@ -481,20 +481,34 @@ html[data-skin="retro"] .to-filter { border-radius: 0; color: var(--bg); }
 @media (max-width: 640px) { .brand-word { font-size: 1.25rem; } .brand-mark { width: 30px; height: 30px; } .hero h1.wordmark { font-size: 2.1rem; } }
 @media (prefers-reduced-motion: reduce) { .brand-mark { transition: none; } }
 
-/* ===== 語言切換 ===== */
-.nav-link.lang-item { padding-top: 0; padding-bottom: 0; background: transparent !important; display: flex; align-items: center; }
+/* ===== 導覽列工具按鈕（語言／日夜模式共用同一套外觀）===== */
+.nav-btn { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; padding: 0; border: 1px solid transparent; border-radius: 50%; background: transparent; color: var(--ink) !important; font-size: 1.15rem; line-height: 1; cursor: pointer; user-select: none; text-decoration: none; transition: background-color .18s, border-color .18s, transform .18s; }
+.nav-btn:hover, .lang-switch[open] > .nav-btn { background: rgba(0,0,0,.07); }
+.nav-btn:active { transform: scale(.92); }
+.nav-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.nav-btn::before { vertical-align: 0; }
+.nav-link.lang-item, .nav-link.theme-item { display: flex; align-items: center; padding-top: 0; padding-bottom: 0; padding-left: .15rem; padding-right: .15rem; background: transparent !important; }
 .lang-switch { position: relative; }
-.lang-switch summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: .35rem; padding: .3rem .7rem .3rem .55rem; border: 1px solid var(--line); border-radius: 999px; font-size: .85rem; color: var(--ink); background: var(--card); user-select: none; transition: border-color .2s, box-shadow .2s; }
+.lang-switch summary { list-style: none; }
 .lang-switch summary::-webkit-details-marker { display: none; }
-.lang-switch summary:hover, .lang-switch[open] summary { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(0,0,0,.04); }
-.lang-switch .lang-ic { flex: none; }
-.lang-menu { position: absolute; right: 0; top: calc(100% + .5rem); z-index: 10000; min-width: 9.5rem; margin: 0; padding: .35rem; list-style: none; background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 12px 32px rgba(20,30,40,.18); }
-.lang-menu a { display: block; padding: .5rem .8rem; border-radius: 9px; color: var(--ink); font-size: .92rem; white-space: nowrap; }
-.lang-menu a:hover { background: rgba(0,0,0,.05); }
-.lang-menu a.is-cur { font-weight: 700; background: rgba(0,0,0,.06); }
-.lang-menu a.is-cur::after { content: "✓"; float: right; margin-left: 1rem; color: var(--accent); }
-@media (max-width: 991px) { .lang-menu { right: auto; left: 0; } }
-html[data-skin="retro"] .lang-switch summary, html[data-skin="retro"] .lang-menu { border-radius: 2px; border-color: var(--ink); }
+.lang-switch .lang-ic { display: block; flex: none; }
+.lang-menu { position: absolute; right: 0; top: calc(100% + .6rem); z-index: 10000; min-width: 10.5rem; margin: 0; padding: .35rem; list-style: none; background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 12px 32px rgba(20,30,40,.18); animation: langIn .14s ease-out; transform-origin: top right; }
+@keyframes langIn { from { opacity: 0; transform: translateY(-4px) scale(.98); } to { opacity: 1; transform: none; } }
+.lang-menu a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .55rem .8rem; border-radius: 9px; color: var(--ink); font-size: .92rem; white-space: nowrap; text-decoration: none; }
+.lang-menu a:hover { background: rgba(0,0,0,.06); }
+.lang-menu a.is-cur { font-weight: 700; }
+.lang-menu a.is-cur::after { content: "✓"; color: var(--accent); }
+@media (max-width: 991px) {
+  /* 收合選單裡：功能按鈕並排在最下面一列，不各佔一整行 */
+  .navbar-nav { flex-direction: row !important; flex-wrap: wrap; align-items: center; }
+  .navbar-nav > .nav-item { flex: 0 0 100%; }
+  .navbar-nav > .nav-item.lang-item, .navbar-nav > .nav-item.theme-item { flex: 0 0 auto; margin-top: .4rem; }
+  .lang-menu { right: auto; left: 0; transform-origin: top left; }
+}
+@media (prefers-reduced-motion: reduce) { .lang-menu { animation: none; } .nav-btn { transition: none; } }
+html[data-skin="retro"] .nav-btn { border-radius: 2px; }
+html[data-skin="retro"] .nav-btn:hover, html[data-skin="retro"] .lang-switch[open] > .nav-btn { border-color: var(--ink); }
+html[data-skin="retro"] .lang-menu { border-radius: 2px; border-color: var(--ink); }
 html[data-skin="retro"] .lang-menu a { border-radius: 0; }
 
 /* 提示：此頁說明文字仍是中文 */

@@ -33,3 +33,10 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') d.removeAttribute('open'); });
 })();
 </script>
+<script>
+/* 日夜模式按鈕也能用鍵盤（Enter／空白鍵）操作 */
+(function () {
+  var t = document.getElementById('dark-mode-toggle'); if (!t) return;
+  t.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t.click(); } });
+})();
+</script>

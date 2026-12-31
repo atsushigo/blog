@@ -44,8 +44,8 @@
               <li class="nav-item nav-link lang-item">
                 {{ partial "cars/langswitch.html" . }}
               </li>
-              <li class="nav-item nav-link">
-                <a id="dark-mode-toggle" class="bi bi-moon-stars" role="button" aria-label="{{ i18n "toggle_dark" }}" title="{{ i18n "toggle_dark" }}"></a>
+              <li class="nav-item nav-link theme-item">
+                <a id="dark-mode-toggle" class="bi bi-moon-stars nav-btn" role="button" tabindex="0" aria-label="{{ i18n "toggle_dark" }}" title="{{ i18n "toggle_dark" }}"></a>
               </li>
 
               {{ if .Site.Params.lunrSearch }}
