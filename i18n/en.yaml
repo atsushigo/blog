@@ -394,3 +394,11 @@
   translation: Compact
 - id: v_list
   translation: List
+- id: tx_series
+  translation: "Series"
+- id: tx_series_lead
+  translation: "Generations of the same model name are grouped into a series. Open one to see its models."
+- id: tx_segments
+  translation: "Segments"
+- id: tx_segments_lead
+  translation: "Models grouped by body style and use. Open one to see everything in that segment."

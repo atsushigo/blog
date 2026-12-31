@@ -394,3 +394,11 @@
   translation: 緊湊
 - id: v_list
   translation: 清單
+- id: tx_series
+  translation: "系列"
+- id: tx_series_lead
+  translation: "同一個車名的歷代車款歸成一個系列，點進去看該系列有哪些車款。"
+- id: tx_segments
+  translation: "車型分類"
+- id: tx_segments_lead
+  translation: "依車身與用途分類，點進去看該類別的所有車款。"

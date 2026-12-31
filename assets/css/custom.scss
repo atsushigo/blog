@@ -651,3 +651,42 @@ html[data-skin="retro"] .view-switch button[aria-pressed="true"] { background: v
   #model-groups.v-list .model-card .mc-name { align-self: end; font-size: .92rem; }
   #model-groups.v-list .model-card .mc-meta { align-self: start; }
 }
+
+/* ===== 廠牌頁「旗下車款」：細條 + 圖例；系列標題橫跨整列，單一車款不再各佔一列 ===== */
+.segbar { height: 10px; margin-bottom: .5rem; }
+.segbar i { background: var(--s); min-width: 4px; }
+.seglegend { list-style: none; display: flex; flex-wrap: wrap; gap: .35rem .5rem; padding: 0; margin: 0 0 .4rem; }
+.seglegend a { display: inline-flex; align-items: center; gap: .3rem; padding: .08rem .65rem; border-radius: 999px; background: var(--s); color: #fff; font-size: .82rem; text-decoration: none; }
+.seglegend a b { font-weight: 600; opacity: .85; }
+.seglegend a:hover { filter: brightness(1.1); color: #fff; }
+.maker-models { margin-top: .6rem; }
+.maker-models .series-h { grid-column: 1 / -1; font-size: 1.02rem; margin: .9rem 0 .1rem; color: #44525e; }
+.maker-models .series-h:first-child { margin-top: .2rem; }
+html[data-skin="retro"] .seglegend a, html[data-skin="retro"] .segbar { border-radius: 0; }
+
+/* ===== 手機版：長字串不撐破版面、世代代碼不再被截成「…」 ===== */
+.quick > * , .quick-info, .quick-photo { min-width: 0; }
+.quick-rows li { grid-template-columns: 2.4rem 4.6rem minmax(0, 1fr); }
+.quick-rows .q-v, .quick-point { overflow-wrap: anywhere; min-width: 0; }
+.quick-rows .q-v small { overflow-wrap: anywhere; }
+.gen-code { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; line-height: 1.25; }
+@media (max-width: 767px) {
+  .quick-rows li { grid-template-columns: 2rem 4.2rem minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .gen-row { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "code years" "track track"; row-gap: .25rem; margin: .55rem 0; }
+  .gen-row .gen-code { grid-area: code; font-weight: 600; }
+  .gen-row .gen-years { grid-area: years; grid-column: auto; text-align: right; white-space: nowrap; }
+  .gen-row .gen-track { grid-area: track; }
+  .cars-table td.nowrap { white-space: normal; overflow-wrap: anywhere; }
+  .cars-table th, .cars-table td { padding: .4rem .5rem; }
+}
+
+/* ===== 系列／分類 總覽頁 ===== */
+.term-chips { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem .55rem; padding: 0; margin: 1rem 0 2rem; }
+.term-chips a { display: inline-flex; align-items: center; gap: .4rem; padding: .25rem .8rem; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); text-decoration: none; font-size: .92rem; }
+.term-chips a b { font-size: .78rem; font-weight: 600; background: rgba(0,0,0,.07); border-radius: 999px; padding: 0 .45rem; }
+.term-chips a:hover { border-color: var(--accent); }
+.term-chips a[class^="seg-"] { background: var(--s); border-color: var(--s); color: #fff; }
+.term-chips a[class^="seg-"] b { background: rgba(255,255,255,.25); }
+html[data-skin="retro"] .term-chips a { border-radius: 0; border-color: var(--ink); }
