@@ -18,7 +18,7 @@ sources:
 opinions:
 - Nissan 這幾年的主題是結盟與重整：1999 年與 Renault 結盟，2025 年起推動 Re:Nissan 縮編。
 - 看日產車款時，可以把「名車」（GT-R、Skyline）和「銷量主力」分開來看。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 日產汽車（日産自動車，Nissan Motor）是總部位於橫濱的日本車廠。1933 年 12 月以「自動車製造株式会社」設立，1934 年 6 月改稱日產；前身 DAT 汽車也是 Datsun 名稱的來源。1966 年 8 月合併 Prince 自動車工業，Skyline 與 Gloria 因此併入，留下 Skyline GT-R 傳奇。

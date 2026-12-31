@@ -19,7 +19,7 @@ sources:
 opinions:
 - Hino 以卡車與巴士等商用車為主，乘用車路上很少見。
 - 2026 年併入 ARCHION 後，要和三菱 Fuso、Toyota、Daimler Truck 一起看。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 Hino（日野自動車）是日本的大型與中型卡車、巴士製造商，總部位於東京都日野市。源流可追溯到 1910 年創業的東京瓦斯電氣工業，1942-05 在戰時體制下由 Diesel 自動車工業（Isuzu 前身）分出「日野重工業」，戰後歷經日野產業、日野 Diesel 工業，最終於 1999 年與銷售公司合併為現在的 Hino Motors。1953 年取得 Renault 4CV 授權後生產過 Contessa、Briska 等乘用車，1967 年退出乘用車市場，專注商用車。

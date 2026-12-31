@@ -19,7 +19,7 @@ sources:
 opinions:
 - Daihatsu 不是 Toyota 分出去的，是被收購後在 2016 年成為完全子公司。
 - 輕自動車是它的主場；2023 年認證違規後的復工與復甦值得持續追蹤。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 Daihatsu（ダイハツ工業）是日本現存歷史最悠久的汽車製造商之一，源於 1907-03-01 在大阪成立的「發動機製造株式會社」（1951-12-19 改名大發工業）。它擅長輕自動車（kei car）與小型車，Hijet、Move、Tanto、Mira 等是日本街頭常見的車款，並曾連續 17 年（2006～2022 年度）擔任日本輕自動車銷量冠軍。

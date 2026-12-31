@@ -17,7 +17,7 @@ sources:
 - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/2001.html
 opinions:
 - Scion 2016 年收掉，是理解「品牌策略也可能失敗」的例子。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 Scion 是 Toyota 在美國與加拿大推出的年輕客群品牌，2003 年 6 月先在加州的 105 家 Toyota 經銷商試銷，2004 年擴及全美，加拿大則到 2010 年 9 月。它不是日本市場品牌，但對日本車迷有意義：初代 xB 就是日本的 Toyota bB 外銷版，xD 在日本則是 ist，FR-S 則是與 Subaru 共同開發、日本稱 86 的那台車。

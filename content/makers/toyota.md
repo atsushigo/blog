@@ -20,7 +20,7 @@ sources:
 opinions:
 - 想看懂 Toyota 集團，先分清三種關係：自創品牌（Lexus、GR）、被收購的子公司（Daihatsu）、只有持股的提攜夥伴（Subaru、Mazda、Suzuki、Isuzu）。
 - Toyota 本身是從豐田自動織機分出來的，不是它分出別人。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 豐田汽車（Toyota Motor Corporation，トヨタ自動車）是日本最大的汽車集團，也是豐田集團（Toyota Group）的核心企業。它的源流是佐吉・豐田（豊田佐吉）於 1926-11-18 創立的豐田自動織機製作所（Toyoda Automatic Loom Works，今 Toyota Industries）；1933-09-01 織機公司內設立汽車部，由豐田喜一郎主導，1937-08-28 才獨立為「トヨタ自動車工業株式會社」（Toyota Motor Co., Ltd.）。1982-07-01 製造與銷售兩家公司合併，成為現今的 Toyota Motor Corporation。

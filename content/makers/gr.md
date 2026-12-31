@@ -18,7 +18,7 @@ sources:
 - https://toyotagazooracing.com/pressrelease/2025/1205-03/
 opinions:
 - GR 是品牌與車款系列，不是獨立公司；做法是在 Toyota 既有車款上推出高性能版。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 GR（GAZOO Racing）是 Toyota 的運動與賽車品牌。它的根源是 2007 年 Toyota 內部以「Team GAZOO」名義挑戰紐柏林 24 小時耐力賽——當時的副社長豐田章男以車手「Morizo」身分親自下場，用的是 Altezza 與 BMW E90 等現成二手車；團隊後來導入「在賽道上訓練人、打磨車」的理念。2015 年 Toyota 把旗下與 Lexus 的所有賽事活動統一為「TOYOTA GAZOO Racing」，2017 年成立 GAZOO Racing Company 並推出 GR 品牌，分為 GRMN、GR、GR SPORT、GR PARTS 四層產品線（日文維基記載）。

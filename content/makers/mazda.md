@@ -21,7 +21,7 @@ sources:
 - https://ja.wikipedia.org/wiki/マツダ
 opinions:
 - Mazda 曾被 Ford 持股（2015 年全數出清），現在與 Toyota 是約 5% 的互持提攜。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 Mazda（マツダ）是總部在廣島縣府中町的日本車廠，前身為 1920 年成立的東洋軟木工業（Toyo Cork Kogyo），1927 年改名東洋工業，1984 年起使用現名。Mazda 以量產轉子引擎（Wankel rotary）聞名，從 1967 年 Cosmo Sport、RX-7 到 2023 年 MX-30 轉子增程式 R-EV 皆是代表；1989 年的 MX-5（日本稱 Roadster）是品牌象徵，2010 年代起以 SKYACTIV 技術與「魂動」設計重整品牌。

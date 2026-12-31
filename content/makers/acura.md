@@ -16,7 +16,7 @@ sources:
 - https://ja.wikipedia.org/wiki/本田技研工業
 opinions:
 - Acura 是北美高級品牌，長期不在日本販售。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 Acura（アキュラ）是 Honda 的北美高級與性能品牌，1986 年 3 月 27 日創立，首批車款為 Legend 與 Integra，總部設於美國加州托倫斯，主要市場為北美。

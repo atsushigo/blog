@@ -20,7 +20,7 @@ sources:
 - https://ja.wikipedia.org/wiki/いすゞ自動車
 opinions:
 - Isuzu 在日本以商用車為主（Elf、Giga），2021 年收購 UD Trucks。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 Isuzu（いすゞ）可追溯至 1916 年東京石川島造船所等企業計畫造車，1937 年合併為東京自動車工業，1949 年改名いすゞ自動車，名稱取自五十鈴川。曾生產 Bellett、117 Coupé、Gemini 等乘用車，但 2002 年結束日本國內乘用車自行生產，現專注商用車：小型貨車 Elf、中型 Forward、大型 Giga，以及行銷全球的皮卡 D-Max。

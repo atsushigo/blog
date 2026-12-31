@@ -21,7 +21,7 @@ sources:
 - https://ja.wikipedia.org/wiki/SUBARU_(企業)
 opinions:
 - Subaru 的源流是中島飛行機；Toyota 持股約兩成，但它不是 Toyota 的子公司。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 Subaru（SUBARU，スバル）源自 1917 年中島知久平創立的飛行機研究所，即戰前的中島飛行機（Nakajima Aircraft）。戰後財閥解體，1953 年由富士工業等五家公司出資成立富士重工業（FHI），2017 年 4 月 1 日改名 SUBARU，讓公司名與品牌名一致。

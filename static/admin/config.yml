@@ -64,7 +64,7 @@ collections:
         required: false
         options:
           - { label: 草稿（頁面顯示「待確認」）, value: draft }
-          - { label: 已確認, value: final }
+          - { label: 已確認, value: confirmed }
       - { name: image, label: 圖片, widget: image, required: false }
       - { name: image_credit, label: 圖片作者／出處, required: false }
       - { name: image_license, label: 圖片授權, required: false }

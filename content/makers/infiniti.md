@@ -16,7 +16,7 @@ sources:
 - https://en.wikipedia.org/wiki/Infiniti_Q45
 opinions:
 - Infiniti 的定位類似 Lexus：日產的高級品牌，主戰場在海外。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 Infiniti（インフィニティ）是日產於 1989 年 11 月在美國創立的高級車品牌，與 Lexus、Acura 同屬日本車廠挑戰歐洲豪華品牌的一波。首批車款為旗艦 Q45 與雙門 M30，之後以運動取向切入，2002 年的 G35（日本名 Skyline）曾奪得 Motor Trend 年度風雲車，FX 則是早期的跑旅 SUV。

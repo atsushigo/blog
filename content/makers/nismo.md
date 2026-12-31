@@ -15,7 +15,7 @@ sources:
 - https://en.wikipedia.org/wiki/Nismo
 opinions:
 - NISMO 是日產的性能與賽車部門，以 NISMO 版車款的形式出現。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 Nismo（ニスモ）是日產的賽車與高性能品牌，名稱取自 Nissan Motorsports。1984 年 9 月由追浜工場與大森工場的特殊車輛部門合併，成立 Nissan Motorsports International，以橫濱的大森工場（Omori Factory）為據點，負責日產賽事與運動版車款開發。

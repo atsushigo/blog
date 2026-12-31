@@ -16,7 +16,7 @@ sources:
 - https://en.wikipedia.org/wiki/Nissan
 opinions:
 - Datsun 品牌曾停用又復活，來源之間的年份不完全一致，閱讀時要留意。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 Datsun（ダットサン）是日產歷史上的小型車品牌。名稱源於 1914 年的 DAT 汽車（三位出資者姓氏首字母），1931 年的小型車定名 Datson，1933 年起改稱 Datsun。1934 年日產接管 DAT 後，Datsun 成為出口主力，1958 年進軍美國，1969 年的 240Z（日本名 Fairlady Z）讓 Datsun 在北美成為平價運動車的代名詞。

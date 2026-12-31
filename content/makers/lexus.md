@@ -19,7 +19,7 @@ sources:
 opinions:
 - Lexus 是 Toyota 自創的品牌，不是分家出去的公司。
 - 1989 年在美國首發，日本到 2005 年才開業，可以把它看成「海外高級品牌回到日本」。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 Lexus（レクサス）是 Toyota Motor Corporation 旗下的高級車品牌，不是獨立法人，也不是從 Toyota「分家」出去的公司：它是 Toyota 自己在 1987-08-24 宣布規劃、1989 年先在美國推出的高級通路。LS 400 與 ES 250 於 1989 年 1 月底特律車展亮相，同年 8～9 月開始在美國銷售（各資料對月份有出入）。

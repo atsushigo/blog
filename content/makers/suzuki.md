@@ -22,7 +22,7 @@ sources:
 opinions:
 - Suzuki 是輕自動車龍頭之一，也是印度 Maruti Suzuki 的母公司（持股約 58%）。
 - 與 Toyota 在 2019 年資本提攜，持股約 5%。
-opinions_status: draft
+opinions_status: confirmed
 ---
 
 Suzuki（スズキ）由鈴木道雄於 1909 年在濱松創立，原為織布機製造商；1954 年改名鈴木自動車工業，1990 年起使用現名。1955 年的 Suzulight 是日本輕自動車的先驅，之後 Alto、Wagon R、Hustler、Spacia 與越野車 Jimny，讓 Suzuki 長年居輕自動車（kei car）龍頭之一。
