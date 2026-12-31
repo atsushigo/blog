@@ -3,5 +3,6 @@
     "env": {
       "HUGO_VERSION": "0.124.0"
     }
-  }
+  },
+  "buildCommand": "if [ \"$VERCEL_ENV\" = \"production\" ]; then hugo --gc --minify; else hugo --gc --minify -b \"https://$VERCEL_URL/\"; fi"
 }
