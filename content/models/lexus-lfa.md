@@ -20,5 +20,11 @@ why_known_zh: Lexus 唯一的超跑，手工碳纖維車身與 V10 音浪成為�
 description: Lexus 唯一的超跑，手工碳纖維車身與 V10 音浪成為傳說。
 sources:
 - https://ja.wikipedia.org/wiki/レクサス・LFA
+image: /img/cars/models/lexus-lfa.jpg
+image_caption: 2011年式 Lexus LFA（LFA10）前側 3/4 視角
+image_credit: MrWalkr
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:2011_Lexus_LFA_Front.jpg
 ---
 

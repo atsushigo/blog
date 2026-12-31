@@ -20,5 +20,11 @@ why_known_zh: 日本罕見的 4WD 箱型車，自 2007 年長銷至今。
 description: 日本罕見的 4WD 箱型車，自 2007 年長銷至今。
 sources:
 - https://en.wikipedia.org/wiki/Mitsubishi_Delica
+image: /img/cars/models/mitsubishi-delica-d5.jpg
+image_caption: Delica D:5 Chamonix（2019 年大改款後，CV1W）
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Mitsubishi_DELICA_D%EF%BC%9A5_CHAMONIX_(3DA-CV1W)_front.jpg
 ---
 

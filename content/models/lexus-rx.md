@@ -32,5 +32,11 @@ why_known_zh: 開創豪華跨界休旅車類別，是 Lexus 全球銷量最大�
 description: 開創豪華跨界休旅車類別，是 Lexus 全球銷量最大車款之一。
 sources:
 - https://ja.wikipedia.org/wiki/レクサス・RX
+image: /img/cars/models/lexus-rx.jpg
+image_caption: 第五代 Lexus RX（ALA10 系，2022年起）側前視角，歐洲規格
+image_credit: Alexander-93
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Lexus_RX_(AL10,_2022)_1X7A7245.jpg
 ---
 

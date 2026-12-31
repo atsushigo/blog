@@ -27,5 +27,11 @@ description: Isuzu 的大型貨車旗艦，用於幹線貨運，並投入 LNG、
 sources:
 - https://ja.wikipedia.org/wiki/いすゞ・ギガ
 - https://en.wikipedia.org/wiki/Isuzu_Giga
+image: /img/cars/models/isuzu-giga.jpg
+image_caption: 第二代 Giga（2015-，2022 年小改款後樣式）翼式廂型車，展示場
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:2025_Isuzu_Giga_GVW25.jpg
 ---
 

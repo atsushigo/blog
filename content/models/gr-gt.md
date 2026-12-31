@@ -21,5 +21,11 @@ description: GR 品牌的旗艦超跑，被視為 LFA 精神的繼承者。
 sources:
 - https://toyotagazooracing.com/pressrelease/2025/1205-03/
 - https://www.autocar.co.uk/node/346489
+image: /img/cars/models/gr-gt.jpg
+image_caption: Toyota GR GT 原型車（2025年12月發表）前側 3/4 視角，2026 大阪改裝車展展示
+image_credit: Aos.1905
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Toyota_GR_GT_prototype_(front_three-quarter_view)_at_Osaka_Auto_Messe_2026_(cropped).jpg
 ---
 

@@ -36,5 +36,11 @@ description: 開創輕自動車高車身（トールワゴン）市場的始祖�
 sources:
 - https://en.wikipedia.org/wiki/Suzuki_Wagon_R
 - https://zaikei.co.jp/article/20260111/839288.html
+image: /img/cars/models/suzuki-wagon-r.jpg
+image_caption: MH35S/MH55S/MH85S/MH95S 世代（2017-，圖為 MH95S 型）Wagon R Hybrid FX-S，白色，日本
+image_credit: Tokumeigakarinoaoshima
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Suzuki_WAGON_R_HYBRID_FX-S_2WD_(5AA-MH95S-WFXB-A4)_front.jpg
 ---
 

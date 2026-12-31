@@ -29,5 +29,11 @@ why_known_zh: 三菱 WRC 勝利的代表車款，Tommi Makinen 多次以 Evo 贏
 description: 三菱 WRC 勝利的代表車款，Tommi Makinen 多次以 Evo 贏得車手冠軍。
 sources:
 - https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution
+image: /img/cars/models/mitsubishi-lancer-evolution.jpg
+image_caption: Lancer Evolution X Final Edition（CBA-CZ4A，2015 年）
+image_credit: 先従隗始
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Mitsubishi_CBA-CZ4A_Lancer_Evolution_Final_Edition_(25081018340).jpg
 ---
 

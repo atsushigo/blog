@@ -20,5 +20,11 @@ why_known_zh: Mazda 邁向高單價的 Large Product Group 首發車款，日本
 description: Mazda 邁向高單價的 Large Product Group 首發車款，日本罕見的直列六缸後驅 SUV。
 sources:
 - https://en.wikipedia.org/wiki/Mazda_CX-60
+image: /img/cars/models/mazda-cx-60.jpg
+image_caption: CX-60（2022-），日本規格 XD-HYBRID Exclusive Sports（3CA-KH3R3P），白色
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Mazda_CX-60_XD-HYBRID_Exclusive_Sports_(3CA-KH3R3P)_front.jpg
 ---
 

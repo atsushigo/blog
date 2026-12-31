@@ -27,5 +27,11 @@ description: 2025 年日本登錄車銷量第 10 名（78,123 輛），日產 e-
 sources:
 - https://en.wikipedia.org/wiki/Nissan_Note
 - https://kuruma-news.jp/post/999457
+image: /img/cars/models/nissan-note.jpg
+image_caption: 第三代 Note（E13）e-POWER，2021 年式，日產全球總部展廳展示車
+image_credit: Kazyakuruma
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Nissan_Note_e-POWER_(E13),_2021,_front-left.jpg
 ---
 

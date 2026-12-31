@@ -20,5 +20,11 @@ why_known_zh: 為 WRC 認證而生、元町工廠手工生產的小鋼炮。
 description: 為 WRC 認證而生、元町工廠手工生產的小鋼炮。
 sources:
 - https://ja.wikipedia.org/wiki/トヨタ・GRヤリス
+image: /img/cars/models/gr-yaris.jpg
+image_caption: Toyota GR Yaris RZ 搭載 GR PARTS（GXPA16）前側 3/4 視角，2023 大阪改裝車展展示
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2023_(71)_-_Toyota_GR_YARIS_GR_PARTS_CONCEPT_2023.jpg
 ---
 

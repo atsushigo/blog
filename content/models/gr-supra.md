@@ -29,5 +29,11 @@ why_known_zh: A80 的傳奇與 A90 與 BMW 的合作令 Supra 成為日本跑車
 description: A80 的傳奇與 A90 與 BMW 的合作令 Supra 成為日本跑車象徵。
 sources:
 - https://ja.wikipedia.org/wiki/トヨタ・GRスープラ
+image: /img/cars/models/gr-supra.jpg
+image_caption: 2019年 Toyota GR Supra（A90，第五代）前側 3/4 視角，紐約車展展示車
+image_credit: Kevauto
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:2020_Toyota_Supra_front_in_red_NYIAS_2019.jpg
 ---
 

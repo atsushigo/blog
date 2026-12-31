@@ -23,5 +23,11 @@ why_known_zh: Honda 的旗艦超跑，兩代 NSX 分別於 1990 與 2016 年登�
 description: Honda 的旗艦超跑，兩代 NSX 分別於 1990 與 2016 年登場。
 sources:
 - https://en.wikipedia.org/wiki/Honda_NSX
+image: /img/cars/models/honda-nsx.jpg
+image_caption: 初代 NSX（NA1）1991 年式，博物館展示車
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:1991_Honda_NSX_NA1.jpg
 ---
 

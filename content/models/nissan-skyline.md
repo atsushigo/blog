@@ -47,5 +47,11 @@ why_known_zh: 從 Prince 時代延續至今的日產象徵，GT-R 傳奇的起�
 description: 從 Prince 時代延續至今的日產象徵，GT-R 傳奇的起點；2014 年起以 V37 販售至今。
 sources:
 - https://en.wikipedia.org/wiki/Nissan_Skyline
+image: /img/cars/models/nissan-skyline.jpg
+image_caption: V37 Skyline TURBO GT Type P（5BA-RV37，2019 年後期型）
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Nissan_SKYLINE_TURBO_GT_Type_P_(5BA-RV37)_front.jpg
 ---
 

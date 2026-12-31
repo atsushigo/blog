@@ -26,5 +26,11 @@ why_known_zh: 以 Impreza 為基礎的跨界休旅，日本改名 Crosstrek 後�
 description: 以 Impreza 為基礎的跨界休旅，日本改名 Crosstrek 後與全球名稱統一。
 sources:
 - https://en.wikipedia.org/wiki/Subaru_Crosstrek
+image: /img/cars/models/subaru-crosstrek.jpg
+image_caption: 第三代 GU（2022-）Crosstrek（日本稱クロストレック），非日本車牌
+image_credit: Ethan Llamas
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:2023_Subaru_Crosstrek_2.0i-S_Eyesight_in_Offshore_Blue_Metallic,_front_left.jpg
 ---
 

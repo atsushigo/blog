@@ -29,5 +29,11 @@ why_known_zh: 掀起日本「1 公升小車」風潮的 Daihatsu 代表車。
 description: 掀起日本「1 公升小車」風潮的 Daihatsu 代表車。
 sources:
 - https://ja.wikipedia.org/wiki/ダイハツ・シャレード
+image: /img/cars/models/daihatsu-charade.jpg
+image_caption: 1987年 Daihatsu Charade CX（第三代 G100 系）前側 3/4 視角
+image_credit: Calreyn88
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:1987_Daihatsu_Charade_CX_Auto_1.jpg
 ---
 

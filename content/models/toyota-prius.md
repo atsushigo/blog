@@ -33,5 +33,11 @@ description: 世界第一款量產油電混合車，改變全球汽車動力潮�
 sources:
 - https://ja.wikipedia.org/wiki/トヨタ・プリウス
 - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1991.html
+image: /img/cars/models/toyota-prius.jpg
+image_caption: 第五代 Toyota Prius Z（60系，2023年起）前側 3/4 視角，展示車
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:The_frontview_of_Toyota_PRIUS_Z_2WD_(6AA-MXWH60-AHXHB).jpg
 ---
 

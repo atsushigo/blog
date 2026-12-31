@@ -29,5 +29,11 @@ why_known_zh: 日本農家與商用最常見的輕型貨車，也是 Toyota／Su
 description: 日本農家與商用最常見的輕型貨車，也是 Toyota／Subaru 的 OEM 供應來源。
 sources:
 - https://ja.wikipedia.org/wiki/ダイハツ・ハイゼット
+image: /img/cars/models/daihatsu-hijet.jpg
+image_caption: 第十一代 Daihatsu Hijet Cargo Deluxe（S700V，2021年起）前側 3/4 視角
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Daihatsu_HIJET_CARGO_Deluxe_(3BD-S700V-ZBDF)_front.jpg
 ---
 

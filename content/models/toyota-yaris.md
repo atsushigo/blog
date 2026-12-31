@@ -32,5 +32,11 @@ sources:
 - https://carview.yahoo.co.jp/news/detail/38b428da48eb8ce3c00341732dc01564b943ec54/
 related_models:
 - gr-yaris
+image: /img/cars/models/toyota-yaris.jpg
+image_caption: 第四代 Toyota Yaris（XP210，2020年起，日本 Vitz 後繼）前側 3/4 視角
+image_credit: Benespit
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:0_Toyota_Yaris_(XP210)_1.jpg
 ---
 

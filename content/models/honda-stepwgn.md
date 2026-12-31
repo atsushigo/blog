@@ -35,5 +35,11 @@ why_known_zh: Honda 的中型箱型車，日本家庭多人乘用車的長銷車
 description: Honda 的中型箱型車，日本家庭多人乘用車的長銷車款。
 sources:
 - https://en.wikipedia.org/wiki/Honda_StepWGN
+image: /img/cars/models/honda-stepwgn.jpg
+image_caption: 第六代 Stepwgn e:HEV Spada Premium Line（RP8，2022 年起）
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Honda_Step_WGN_RP8_e-HEV_Spada_Premium_Line.jpg
 ---
 

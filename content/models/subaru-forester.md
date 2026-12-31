@@ -35,5 +35,11 @@ why_known_zh: Subaru 的都會休旅主力，全時四驅與高底盤讓它成�
 description: Subaru 的都會休旅主力，全時四驅與高底盤讓它成為日本與北美的招牌 SUV。
 sources:
 - https://en.wikipedia.org/wiki/Subaru_Forester
+image: /img/cars/models/subaru-forester.jpg
+image_caption: 第五代 SK 後期型（2021-2025，日本稱 SK）Forester，藍色，路邊
+image_credit: Bull-Doser
+image_license: Public domain
+image_license_url: ''
+image_source: https://commons.wikimedia.org/wiki/File:%2722_Subaru_Forester.jpg
 ---
 

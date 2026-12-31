@@ -26,5 +26,11 @@ why_known_zh: Subaru 高性能車款的代表，源自 WRC 拉力賽，STI 是�
 description: Subaru 高性能車款的代表，源自 WRC 拉力賽，STI 是改裝與賽車文化的招牌。
 sources:
 - https://en.wikipedia.org/wiki/Subaru_WRX
+image: /img/cars/models/subaru-wrx.jpg
+image_caption: 第二代 VB（2021-）WRX S4 STI Sport R-Black Limited（日本規格 5BA-VBH）
+image_credit: Tokumeigakarinoaoshima
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Subaru_WRX_S4_STI_Sport_R-Black_Limited_(5BA-VBH)_front.jpg
 ---
 

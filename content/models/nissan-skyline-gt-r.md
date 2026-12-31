@@ -32,5 +32,11 @@ why_known_zh: 日本性能車文化的象徵，Nismo 與日本改裝文化的核
 description: 日本性能車文化的象徵，Nismo 與日本改裝文化的核心車款。
 sources:
 - https://en.wikipedia.org/wiki/Nissan_Skyline
+image: /img/cars/models/nissan-skyline-gt-r.jpg
+image_caption: 初代 Skyline 2000GT-R（KPGC10「Hakosuka」），1970 年式，博物館展示車
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:1970_Nissan_Skyline_2000GT-R.jpg
 ---
 

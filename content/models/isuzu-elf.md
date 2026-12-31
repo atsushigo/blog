@@ -39,5 +39,11 @@ description: 日本最常見的 2～3 噸級平頭貨車，官方稱 2000 年已
 sources:
 - https://en.wikipedia.org/wiki/Isuzu_Elf
 - https://www.isuzu-global.com/ja/company/history.html
+image: /img/cars/models/isuzu-elf.jpg
+image_caption: 第七代 Elf（2023-）平板貨車，展示場（Elf 銘版可見）
+image_credit: Ypy31
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Isuzu_Plaza_Isuzu_Elf_NJR88AF.jpg
 ---
 

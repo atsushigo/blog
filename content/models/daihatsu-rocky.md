@@ -23,5 +23,11 @@ why_known_zh: Daihatsu 的小型跨界 SUV，與 Toyota Raize 為姊妹車。
 description: Daihatsu 的小型跨界 SUV，與 Toyota Raize 為姊妹車。
 sources:
 - https://ja.wikipedia.org/wiki/ダイハツ・ロッキー
+image: /img/cars/models/daihatsu-rocky.jpg
+image_caption: 2019年第二代 Daihatsu Rocky G（A200S）前側 3/4 視角
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Daihatsu_Rocky_G_2WD_(5BA-A200S-GBSV)_front.jpg
 ---
 

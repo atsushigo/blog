@@ -23,5 +23,11 @@ why_known_zh: Toyota 與 Subaru 合作的後驅小型跑車，是兩家資本提
 description: Toyota 與 Subaru 合作的後驅小型跑車，是兩家資本提攜後最具象徵性的產物。
 sources:
 - https://en.wikipedia.org/wiki/Subaru_BRZ
+image: /img/cars/models/subaru-brz.jpg
+image_caption: 第二代 ZD8（2021-）BRZ S，日本規格 3BA-ZD8，藍色，經銷店
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Subaru_BRZ_S_(3BA-ZD8)_front.jpg
 ---
 

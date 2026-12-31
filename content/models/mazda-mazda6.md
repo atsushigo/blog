@@ -26,5 +26,11 @@ why_known_zh: Mazda 的旗艦轎車／旅行車，GJ 世代是 SKYACTIV 柴油�
 description: Mazda 的旗艦轎車／旅行車，GJ 世代是 SKYACTIV 柴油與魂動設計的代表。
 sources:
 - https://en.wikipedia.org/wiki/Mazda6
+image: /img/cars/models/mazda-mazda6.jpg
+image_caption: 第三代 GJ（2012-）後期型 Atenza Sedan 25S L Package（日本規格，2015 年小改款外觀）
+image_credit: Tokumeigakarinoaoshima
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Mazda_ATENZA_SEDAN_25S_L_Package_(GJ)_front.JPG
 ---
 

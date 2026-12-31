@@ -36,5 +36,11 @@ description: Isuzu 中型卡車主力，也是日本物流與公共事業車輛�
 sources:
 - https://ja.wikipedia.org/wiki/いすゞ・フォワード
 - https://www.isuzu-global.com/ja/company/history.html
+image: /img/cars/models/isuzu-forward.jpg
+image_caption: 第六代 Forward（2007-2023）後期型，翼式廂型車，展示場
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:6th_generation_Isuzu_Forward_F-Cargo.jpg
 ---
 

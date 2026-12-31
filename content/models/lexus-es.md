@@ -29,5 +29,11 @@ why_known_zh: Lexus 銷量支柱，日本到 2018 年才首次以 Lexus 名義�
 description: Lexus 銷量支柱，日本到 2018 年才首次以 Lexus 名義引進。
 sources:
 - https://ja.wikipedia.org/wiki/レクサス・ES
+image: /img/cars/models/lexus-es.jpg
+image_caption: 第七代 Lexus ES 300h（XZ10 系，2018年起）側前視角，臺灣拍攝
+image_credit: 玄史生
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Lexus_ES_BGV-8966_right_side_on_Xinsheng_South_Road_20200809.jpg
 ---
 

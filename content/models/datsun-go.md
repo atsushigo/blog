@@ -20,5 +20,11 @@ why_known_zh: 2013 年 Datsun 復活後的首款車，新興市場低價小型�
 description: 2013 年 Datsun 復活後的首款車，新興市場低價小型車。
 sources:
 - https://en.wikipedia.org/wiki/Datsun
+image: /img/cars/models/datsun-go.jpg
+image_caption: 2013 年新德里發表會的初代 Datsun Go
+image_credit: Bertel Schmitt
+image_license: CC BY-SA 3.0
+image_license_url: https://creativecommons.org/licenses/by-sa/3.0
+image_source: https://commons.wikimedia.org/wiki/File:Datsun_Go_Launch_New_Delhi_India_July_15_2013_Picture_by_Bertel_Schmitt_4.jpg
 ---
 

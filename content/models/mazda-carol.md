@@ -26,5 +26,11 @@ why_known_zh: Mazda 早期輕自動車，1989 年復活後成為 Suzuki Alto 的
 description: Mazda 早期輕自動車，1989 年復活後成為 Suzuki Alto 的 OEM 姊妹車，反映輕自動車領域的業界合作。
 sources:
 - https://en.wikipedia.org/wiki/Mazda_Carol
+image: /img/cars/models/mazda-carol.jpg
+image_caption: 第八代 Carol GL（2021-，Suzuki Alto OEM，HA97S 系）
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:2022-2025_Mazda_Carol_GL.jpg
 ---
 

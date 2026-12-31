@@ -27,5 +27,11 @@ description: 平價低油耗輕自動車，Mira 系列是與 Suzuki Alto 並稱�
 sources:
 - https://ja.wikipedia.org/wiki/ダイハツ・ミライース
 - https://ja.wikipedia.org/wiki/ダイハツ・ミラ
+image: /img/cars/models/daihatsu-mira-es.jpg
+image_caption: 第二代 Daihatsu Mira e:S（LA350S，2017年起）前側 3/4 視角
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:2nd_generation_Daihatsu_Mira_e-S_X.jpg
 ---
 

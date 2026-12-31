@@ -20,5 +20,11 @@ why_known_zh: Toyota Roomy 的原型車，熱銷小型高車頂 MPV。
 description: Toyota Roomy 的原型車，熱銷小型高車頂 MPV。
 sources:
 - https://ja.wikipedia.org/wiki/ダイハツ・トール
+image: /img/cars/models/daihatsu-thor.jpg
+image_caption: 2016年 Daihatsu Thor Custom G（M900S）前側 3/4 視角
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:2016-2020_Daihatsu_Thor_Custom_G.jpg
 ---
 

@@ -23,5 +23,11 @@ why_known_zh: Acura 創立車款之一，2020 年代以 Type S 復活。
 description: Acura 創立車款之一，2020 年代以 Type S 復活。
 sources:
 - https://en.wikipedia.org/wiki/Acura
+image: /img/cars/models/acura-integra.jpg
+image_caption: 2023 年式 Acura Integra A-Spec（2022 年復活版，北美規格）
+image_credit: Kevauto
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:2023_Acura_Integra_A-Spec,_front_4.3.23.jpg
 ---
 

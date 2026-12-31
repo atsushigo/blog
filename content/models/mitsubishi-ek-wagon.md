@@ -29,5 +29,11 @@ why_known_zh: 日產 Dayz 的姊妹車，2016 年輕自動車燃費不正事件�
 description: 日產 Dayz 的姊妹車，2016 年輕自動車燃費不正事件的主角，亦是三菱日產合作成果。
 sources:
 - https://en.wikipedia.org/wiki/Mitsubishi_eK
+image: /img/cars/models/mitsubishi-ek-wagon.jpg
+image_caption: 第四代 eK X（B3xW，2019 年起；eK Wagon 的 Crossover 版）
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Mitsubishi_eK_X.jpg
 ---
 

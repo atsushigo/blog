@@ -29,5 +29,11 @@ why_known_zh: Honda 日本小型車主力，e:HEV 雙馬達油電的普及車款
 description: Honda 日本小型車主力，e:HEV 雙馬達油電的普及車款。
 sources:
 - https://en.wikipedia.org/wiki/Honda_Fit
+image: /img/cars/models/honda-fit.jpg
+image_caption: 第四代 Fit HOME（GR1，2020 年起）
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Honda_FIT_HOME_2WD_(6BA-GR1).jpg
 ---
 

@@ -35,5 +35,11 @@ why_known_zh: 1989 年起以水平對臥引擎與全時四驅創造高性能旅�
 description: 1989 年起以水平對臥引擎與全時四驅創造高性能旅行車文化，是 Subaru 品牌的奠基車款。
 sources:
 - https://en.wikipedia.org/wiki/Subaru_Legacy
+image: /img/cars/models/subaru-legacy.jpg
+image_caption: 初代 BC/BF（1989-1994）Legacy 轎車，美規車輛
+image_credit: IFCAR
+image_license: Public domain
+image_license_url: ''
+image_source: https://commons.wikimedia.org/wiki/File:1st-Subaru-Legacy.jpg
 ---
 

@@ -20,5 +20,11 @@ why_known_zh: Nismo 的旗艦量產車，R35 GT-R 的最高性能版。
 description: Nismo 的旗艦量產車，R35 GT-R 的最高性能版。
 sources:
 - https://en.wikipedia.org/wiki/Nismo
+image: /img/cars/models/nismo-gt-r-nismo.jpg
+image_caption: R35 GT-R NISMO Special edition，2024 年式
+image_credit: ShunyaIshiwatari
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:2024_Nissan_GT-R_NISMO_Special_Edition.jpg
 ---
 

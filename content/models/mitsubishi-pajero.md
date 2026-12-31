@@ -32,5 +32,11 @@ why_known_zh: 達卡拉力賽累積多次冠軍的三菱越野車，日本於 20
 description: 達卡拉力賽累積多次冠軍的三菱越野車，日本於 2019 年停售、2026 年傳出復活。
 sources:
 - https://en.wikipedia.org/wiki/Mitsubishi_Pajero
+image: /img/cars/models/mitsubishi-pajero.jpg
+image_caption: 第四代 Pajero 三門短軸版（V80/V90 系，2007 年式）
+image_credit: Throwawayacc222
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:2007_Mitsubishi_Pajero_3.8_SWB_silver_front.jpg
 ---
 

@@ -20,5 +20,11 @@ why_known_zh: 日產首款輕型純電動車，奪得 2022–2023 日本年度�
 description: 日產首款輕型純電動車，奪得 2022–2023 日本年度風雲車（與 eK X EV 共同獲獎）。
 sources:
 - https://en.wikipedia.org/wiki/Nissan_Sakura
+image: /img/cars/models/nissan-sakura.jpg
+image_caption: Sakura G（KE0）純電輕自動車，2024 年式
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:2024_Nissan_Sakura_G.jpg
 ---
 

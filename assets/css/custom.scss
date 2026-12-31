@@ -202,3 +202,11 @@
   .maker-card, .model-card, .topic-card, .tl-dot { transition: none !important; }
   .maker-card:hover, .model-card:hover, .topic-card:hover, .tl-dot:hover { transform: none !important; }
 }
+
+/* ── 車款照片（Wikimedia Commons，需署名） ── */
+.car-photo { margin: 1.1rem 0 1.2rem; max-width: 640px; }
+.car-photo img { width: 100%; height: auto; aspect-ratio: 5 / 3; object-fit: cover; border-radius: 12px; border: 1px solid #e3e8ec; background: #f1f4f6; display: block; }
+.car-photo figcaption { font-size: .8rem; color: #5b6975; margin-top: .4rem; line-height: 1.5; }
+.car-photo .cp-cap { display: block; color: #25323d; }
+.car-photo .cp-credit a { color: inherit; text-decoration: underline; }
+.model-card .mc-img { width: calc(100% + 1.9rem); margin: -.8rem -.95rem .55rem; max-width: none; aspect-ratio: 5 / 3; object-fit: cover; border-radius: 12px 12px 0 0; background: #f1f4f6; display: block; }

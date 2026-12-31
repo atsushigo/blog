@@ -23,5 +23,11 @@ why_known_zh: 以 Alphard 為基礎的豪華 MPV。
 description: 以 Alphard 為基礎的豪華 MPV。
 sources:
 - https://ja.wikipedia.org/wiki/レクサス・LM
+image: /img/cars/models/lexus-lm.jpg
+image_caption: 初代 Lexus LM 300h（AYH36，2020年起）前視角
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Lexus_LM_300h_(AYH36)_front.jpg
 ---
 

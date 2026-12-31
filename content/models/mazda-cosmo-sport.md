@@ -24,5 +24,11 @@ description: Mazda 轉子引擎的起點，也奠定「轉子 = Mazda」的品�
 sources:
 - https://en.wikipedia.org/wiki/Mazda_Cosmo
 - https://ja.wikipedia.org/wiki/マツダ
+image: /img/cars/models/mazda-cosmo-sport.jpg
+image_caption: Cosmo Sport 110S 初期型（約 1967 年，Series I），Mazda 博物館展示車
+image_credit: NAParish
+image_license: CC BY-SA 2.0
+image_license_url: https://creativecommons.org/licenses/by-sa/2.0
+image_source: https://commons.wikimedia.org/wiki/File:Mazda_Cosmo_Sport_in_the_Mazda_Museum.jpg
 ---
 

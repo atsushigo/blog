@@ -1,0 +1,11 @@
+{{- with .Params.image -}}
+<figure class="car-photo">
+  <img src="{{ . }}" alt="{{ $.Params.image_caption | default $.Params.name_en }}" width="800" height="480" fetchpriority="high" decoding="async">
+  <figcaption>
+    {{ with $.Params.image_caption }}<span class="cp-cap">{{ . }}</span>{{ end }}
+    <span class="cp-credit">圖片：{{ $.Params.image_credit }}／
+      {{ with $.Params.image_license_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer license">{{ $.Params.image_license }}</a>{{ else }}{{ $.Params.image_license }}{{ end }}／
+      <a href="{{ $.Params.image_source }}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>（已縮小尺寸）</span>
+  </figcaption>
+</figure>
+{{- end -}}

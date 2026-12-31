@@ -33,5 +33,11 @@ description: 全球累計銷量最高的車系之一，日本國民車代表。
 sources:
 - https://ja.wikipedia.org/wiki/トヨタ・カローラ
 - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1961.html
+image: /img/cars/models/toyota-corolla.jpg
+image_caption: 第12代 Toyota Corolla Sport G Z（E210 系，2018年起，現行）前側 3/4 視角
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:The_frontview_of_Toyota_COROLLA_Sport_G%22Z%222WD_(3BA-NRE210H-BHXNZ-Z)_with_MODELLISTA_AERO_KIT_PARTS.jpg
 ---
 

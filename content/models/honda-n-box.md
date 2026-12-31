@@ -27,5 +27,11 @@ description: 2025 年日本新車銷量第 1 名（201,354 輛），已多年稱
 sources:
 - https://en.wikipedia.org/wiki/Honda_N-Box
 - https://kuruma-news.jp/post/999457
+image: /img/cars/models/honda-n-box.jpg
+image_caption: 第三代 N-BOX（JF5/JF6，2023 年起），店頭展示車
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Honda_N-BOX_(6BA-JF5)_front.jpg
 ---
 

@@ -26,5 +26,11 @@ why_known_zh: 雙轉子引擎跑車，FD3S 是日本 90 年代性能車文化的
 description: 雙轉子引擎跑車，FD3S 是日本 90 年代性能車文化的象徵，全系列累計約 81 萬輛。
 sources:
 - https://en.wikipedia.org/wiki/Mazda_RX-7
+image: /img/cars/models/mazda-rx-7.jpg
+image_caption: 第三代 FD3S（1991-2002）RX-7，藍色，展覽展示車（非日本車牌）
+image_credit: Kieran White
+image_license: CC BY 2.0
+image_license_url: https://creativecommons.org/licenses/by/2.0
+image_source: https://commons.wikimedia.org/wiki/File:1991-2002_Mazda_RX-7_(53651968782).jpg
 ---
 

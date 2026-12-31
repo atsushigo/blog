@@ -20,5 +20,11 @@ why_known_zh: 輕自動車跨界 SUV。
 description: 輕自動車跨界 SUV。
 sources:
 - https://ja.wikipedia.org/wiki/ダイハツ・タフト
+image: /img/cars/models/daihatsu-taft.jpg
+image_caption: Daihatsu Taft G（LA900S，2020年起）前側 3/4 視角
+image_credit: Mr.choppers
+image_license: CC BY-SA 3.0
+image_license_url: https://creativecommons.org/licenses/by-sa/3.0
+image_source: https://commons.wikimedia.org/wiki/File:2023_Daihatsu_Taft_G_in_Lake_Blue_Metallic,_front_left.jpg
 ---
 

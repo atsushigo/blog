@@ -27,5 +27,11 @@ description: Isuzu 全球主力出口車款，在泰國等東南亞與澳洲是�
 sources:
 - https://en.wikipedia.org/wiki/Isuzu_D-Max
 - https://ja.wikipedia.org/wiki/いすゞ・D-MAX
+image: /img/cars/models/isuzu-d-max.jpg
+image_caption: 第三代 RG（2019-）D-MAX V-Cross 4-Door，橘色，展示間（泰國規格）
+image_credit: Chanokchon
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:2019_Isuzu_D-Max_V-Cross_4-Door_3.0_Ddi_M.jpg
 ---
 

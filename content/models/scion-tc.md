@@ -20,5 +20,11 @@ why_known_zh: Scion 的運動風雙門車，品牌終結時未併入 Toyota。
 description: Scion 的運動風雙門車，品牌終結時未併入 Toyota。
 sources:
 - https://en.wikipedia.org/wiki/Scion_(automobile)
+image: /img/cars/models/scion-tc.jpg
+image_caption: 2011年式 Scion tC（第二代 AT20）前側 3/4 視角
+image_credit: IFCAR
+image_license: Public domain
+image_license_url: ''
+image_source: https://commons.wikimedia.org/wiki/File:2011_Scion_tC_--_04-01-2011.jpg
 ---
 

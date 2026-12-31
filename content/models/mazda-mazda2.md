@@ -30,5 +30,11 @@ description: Mazda 長年的小型車入門款，Demio 時代以便宜、好開�
 sources:
 - https://ja.wikipedia.org/wiki/マツダ・デミオ
 - https://en.wikipedia.org/wiki/Mazda2
+image: /img/cars/models/mazda-mazda2.jpg
+image_caption: 第四代 DJ（2014-），2019 年小改款後 MAZDA2 15S L Package（日本規格 6BA-DJLFS）
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:MAZDA2_15S_L_Package_i-ELOOP_version_2WD_(6BA-DJLFS)_front.jpg
 ---
 

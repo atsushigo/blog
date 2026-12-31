@@ -30,5 +30,11 @@ description: 輕量後驅雙座敞篷的代表作，從 1989 年初代延續至�
 sources:
 - https://ja.wikipedia.org/wiki/マツダ・ロードスター
 - https://en.wikipedia.org/wiki/Mazda_MX-5
+image: /img/cars/models/mazda-roadster.jpg
+image_caption: 第四代 ND（2015年起）Roadster，紅色，Mazda 展示間展示車（日本市場規格 5BA-ND5RC）
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Mazda_ROADSTER_Caramel_Top_(5BA-ND5RC)_front.jpg
 ---
 

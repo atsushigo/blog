@@ -29,5 +29,11 @@ why_known_zh: 定義「都會豪華 SUV」類別的先驅，是 Lexus RX 的日�
 description: 定義「都會豪華 SUV」類別的先驅，是 Lexus RX 的日本版前身。
 sources:
 - https://ja.wikipedia.org/wiki/トヨタ・ハリアー
+image: /img/cars/models/toyota-harrier.jpg
+image_caption: 第四代 Toyota Harrier G 4WD（80系，2020年起，現行）前側 3/4 視角
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Toyota_HARRIER_G_4WD_(6BA-MXUA85-ANXGB).jpg
 ---
 

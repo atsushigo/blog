@@ -24,5 +24,11 @@ description: Legacy 旅行車退場後，Subaru 在日本的運動旅行車接�
 sources:
 - https://ja.wikipedia.org/wiki/スバル・レヴォーグ
 - https://en.wikipedia.org/wiki/Subaru_Levorg
+image: /img/cars/models/subaru-levorg.jpg
+image_caption: 第二代 VN（2020-）Levorg GT-H EX（4BA-VN5），紅色，日本展示活動
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Subaru_LEVORG_GT-H_EX_(2nd_generation)_front.jpg
 ---
 

@@ -29,5 +29,11 @@ why_known_zh: 日本最常見的商用廂型車，也是露營車改裝與旅行
 description: 日本最常見的商用廂型車，也是露營車改裝與旅行文化的常客。
 sources:
 - https://ja.wikipedia.org/wiki/トヨタ・ハイエース
+image: /img/cars/models/toyota-hiace.jpg
+image_caption: 第五代 Toyota HiAce（H200 系）側面視角，日本拍攝
+image_credit: Tokumeigakarinoaoshima
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Toyota_HIACE_(H200)_left.JPG
 ---
 

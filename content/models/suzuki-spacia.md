@@ -27,5 +27,11 @@ description: 滑門高車身輕自動車，2025 年日本銷量 165,589 輛，�
 sources:
 - https://en.wikipedia.org/wiki/Suzuki_Spacia
 - https://zaikei.co.jp/article/20260111/839288.html
+image: /img/cars/models/suzuki-spacia.jpg
+image_caption: 第三代 MK54S/MK94S（2023-）Spacia（標準版），黃褐色，日本
+image_credit: Oq10pass
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Suzuki_Spacia_%2724_(1).jpg
 ---
 

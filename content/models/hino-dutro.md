@@ -23,5 +23,11 @@ why_known_zh: 日本街頭最常見的小型卡車之一，與 Toyota Dyna 同�
 description: 日本街頭最常見的小型卡車之一，與 Toyota Dyna 同源。
 sources:
 - https://ja.wikipedia.org/wiki/日野・デュトロ
+image: /img/cars/models/hino-dutro.jpg
+image_caption: 第二代 Hino Dutro Hybrid（ワイドキャブ，XKU712M，2017年東京車展展示）前側 3/4 視角
+image_credit: Comyu
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Hino_Dutro_Hybrid_Wide_Cab_XKU712M_with_PCS_at_Tokyo_Motor_Show_2017.jpg
 ---
 

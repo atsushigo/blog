@@ -27,5 +27,11 @@ description: Giorgetto Giugiaro 設計的優雅雙門 GT，被視為日本車史
 sources:
 - https://en.wikipedia.org/wiki/Isuzu_117_Coup%C3%A9
 - https://www.isuzu-global.com/ja/company/history.html
+image: /img/cars/models/isuzu-117-coupe.jpg
+image_caption: 117 Coupé 初期型（PA90，1968-1972，手工製造期），銀色
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:1968-1972_Isuzu_117_Coupe.jpg
 ---
 

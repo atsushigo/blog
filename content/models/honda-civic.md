@@ -32,5 +32,11 @@ why_known_zh: 全球 Honda 的核心車款，Type R 系列的母體。
 description: 全球 Honda 的核心車款，Type R 系列的母體。
 sources:
 - https://en.wikipedia.org/wiki/Honda_Civic
+image: /img/cars/models/honda-civic.jpg
+image_caption: 第十一代 Civic RS（FL1，2021 年起，日本規格）
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Honda_CIVIC_RS_(5BA-FL1)_front.jpg
 ---
 

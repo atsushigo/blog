@@ -31,5 +31,11 @@ sources:
 - https://ja.wikipedia.org/wiki/スズキ・ジムニー
 - https://www.suzuki.co.jp/release/d/2020/0315/index.html
 - https://kuruma-news.jp/post/877343
+image: /img/cars/models/suzuki-jimny.jpg
+image_caption: 第四代 JB64（2018-）Jimny XC（3BA-JB64W），Kinetic Yellow，日本
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Suzuki_Jimny_XC_(3BA-JB64W-JXCR-J).jpg
 ---
 

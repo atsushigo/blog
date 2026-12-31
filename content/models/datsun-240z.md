@@ -21,5 +21,11 @@ description: Datsun 在北美的招牌跑車，平價後輪驅動 GT 的典範�
 sources:
 - https://en.wikipedia.org/wiki/Nissan_Z
 - https://en.wikipedia.org/wiki/Datsun
+image: /img/cars/models/datsun-240z.jpg
+image_caption: 1971 年式 Datsun 240Z（S30，綠色，車展展示車）
+image_credit: Paddyspig
+image_license: CC BY-SA 3.0
+image_license_url: https://creativecommons.org/licenses/by-sa/3.0
+image_source: https://commons.wikimedia.org/wiki/File:1971_Datsun_240-Z_coupe_-_green_-_fvl.jpg
 ---
 

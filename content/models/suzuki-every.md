@@ -35,5 +35,11 @@ why_known_zh: 日本物流與露營改裝的常見輕廂型車，Suzuki 供應�
 description: 日本物流與露營改裝的常見輕廂型車，Suzuki 供應給 Mazda、Mitsubishi、Nissan 等 OEM。
 sources:
 - https://en.wikipedia.org/wiki/Suzuki_Every
+image: /img/cars/models/suzuki-every.jpg
+image_caption: 第六代 DA17V（2015-）Every 廂型車，銀色，日本（車牌已遮蔽）
+image_credit: 雲下人
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Da17v.jpg
 ---
 

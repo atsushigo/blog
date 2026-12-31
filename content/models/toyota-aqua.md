@@ -23,5 +23,11 @@ why_known_zh: 高油耗效率的小型油電掀背，曾登上日本年度銷量
 description: 高油耗效率的小型油電掀背，曾登上日本年度銷量第一。
 sources:
 - https://ja.wikipedia.org/wiki/トヨタ・アクア
+image: /img/cars/models/toyota-aqua.jpg
+image_caption: 2023年式 第二代 Toyota Aqua G（MXPK1#，2021年起）前側 3/4 視角
+image_credit: Mr.choppers
+image_license: CC BY-SA 3.0
+image_license_url: https://creativecommons.org/licenses/by-sa/3.0
+image_source: https://commons.wikimedia.org/wiki/File:2023_Toyota_Aqua_G_in_Emotional_Red_II,_front_left.jpg
 ---
 

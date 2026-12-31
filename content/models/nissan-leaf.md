@@ -26,5 +26,11 @@ why_known_zh: 量產電動車先驅，2011～2014、2016 年為全球銷量最�
 description: 量產電動車先驅，2011～2014、2016 年為全球銷量最高電動車。
 sources:
 - https://en.wikipedia.org/wiki/Nissan_Leaf
+image: /img/cars/models/nissan-leaf.jpg
+image_caption: 第三代 Leaf（ZE2）B7 G，2025 年起
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:2026_Nissan_Leaf_B7_G.jpg
 ---
 

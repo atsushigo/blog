@@ -27,5 +27,11 @@ description: 2025 年日本登錄車銷量第 6 名（90,437 輛），小型箱�
 sources:
 - https://en.wikipedia.org/wiki/Honda_Freed
 - https://kuruma-news.jp/post/999457
+image: /img/cars/models/honda-freed.jpg
+image_caption: 第三代 Freed AIR EX（GT1，2024 年起）
+image_credit: Tokumeigakarinoaoshima
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Honda_FREED_AIR_EX_2WD%E3%83%BB6-seater_(5BA-GT1)_front.jpg
 ---
 

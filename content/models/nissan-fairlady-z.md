@@ -38,5 +38,11 @@ why_known_zh: 日本最長壽的跑車系列之一，初代 240Z 在北美開創
 description: 日本最長壽的跑車系列之一，初代 240Z 在北美開創平價 GT 車市場。
 sources:
 - https://en.wikipedia.org/wiki/Nissan_Z
+image: /img/cars/models/nissan-fairlady-z.jpg
+image_caption: RZ34 Fairlady Z Version ST（2022 年起）
+image_credit: オーバードライブ83
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:2022_Nissan_Fairlady_Z_Version_ST_3.0_3BA-RZ34_(20220819).jpg
 ---
 

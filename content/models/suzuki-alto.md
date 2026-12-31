@@ -45,5 +45,11 @@ description: 日本平價輕自動車的始祖，以低價入門與低油耗長�
 sources:
 - https://ja.wikipedia.org/wiki/スズキ・アルト
 - https://www.suzuki.co.jp/release/d/2020/0315/index.html
+image: /img/cars/models/suzuki-alto.jpg
+image_caption: 第九代 HA37S/HA97S（2021-）Alto A，白色，日本
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Suzuki_Alto_HA37S_A.jpg
 ---
 

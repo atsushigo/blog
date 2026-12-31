@@ -23,5 +23,11 @@ why_known_zh: Infiniti 的運動房車核心，也是日本 Skyline 的海外名
 description: Infiniti 的運動房車核心，也是日本 Skyline 的海外名稱。
 sources:
 - https://en.wikipedia.org/wiki/Infiniti
+image: /img/cars/models/infiniti-q50.jpg
+image_caption: Infiniti Q50（V37）Premium，2014 年式
+image_credit: HJUdall
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:14_Infiniti_Q50_Premium.jpg
 ---
 

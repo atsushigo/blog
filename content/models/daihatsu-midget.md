@@ -26,5 +26,11 @@ why_known_zh: 高度成長期象徵的三輪輕型貨車，常出現在昭和電
 description: 高度成長期象徵的三輪輕型貨車，常出現在昭和電影與懷舊文化。
 sources:
 - https://ja.wikipedia.org/wiki/ダイハツ・ミゼット
+image: /img/cars/models/daihatsu-midget.jpg
+image_caption: 1959年起的 Daihatsu Midget MP5（三輪貨車）
+image_credit: SuFlyer
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Daihatsu_Midget_MP5_at_Japan_Mobility_Show_2023.jpg
 ---
 

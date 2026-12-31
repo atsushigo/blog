@@ -137,7 +137,9 @@ collections:
       - { name: image, label: 圖片, widget: image, required: false }
       - { name: image_credit, label: 圖片作者／出處, required: false }
       - { name: image_license, label: 圖片授權, required: false }
+      - { name: image_license_url, label: 圖片授權條款網址, required: false }
       - { name: image_source, label: 圖片來源網址, required: false }
+      - { name: image_caption, label: 圖說（寫實際拍到的車款／世代）, required: false }
       - { name: body, label: 補充說明（可留空）, widget: markdown, required: false }
 
   # ───────── 專題 ─────────

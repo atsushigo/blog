@@ -29,5 +29,11 @@ why_known_zh: 以防水內裝與「耐用 SUV」形象聞名的日產主力 SUV�
 description: 以防水內裝與「耐用 SUV」形象聞名的日產主力 SUV，T33 起日本僅 e-POWER。
 sources:
 - https://en.wikipedia.org/wiki/Nissan_X-Trail
+image: /img/cars/models/nissan-x-trail.jpg
+image_caption: 第四代 X-Trail（T33）G e-4ORCE，日本店頭展示車（2022 年起）
+image_credit: Aos.1905
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Nissan_X-Trail_(T33)_G_e-4ORCE_(front_three-quarter_view)_at_LaLaport_Kadoma.jpg
 ---
 

@@ -30,5 +30,11 @@ description: Daihatsu 的主力輕自動車，新型號帶動 2025 年復甦。
 sources:
 - https://ja.wikipedia.org/wiki/ダイハツ・ムーヴ
 - https://bestcarweb.jp/feature/column/1445790
+image: /img/cars/models/daihatsu-move.jpg
+image_caption: 2025年第七代 Daihatsu Move X（LA850S）前側 3/4 視角
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:2025_Daihatsu_Move_X.jpg
 ---
 

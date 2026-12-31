@@ -24,5 +24,11 @@ description: 日本農業與物流不可或缺的輕貨車（軽トラ），Mazd
 sources:
 - https://en.wikipedia.org/wiki/Suzuki_Carry
 - https://www.suzuki.co.jp/release/d/2020/0315/index.html
+image: /img/cars/models/suzuki-carry.jpg
+image_caption: 第十一代 DA16T（2013-）Carry 輕型卡車，白色貨斗型，日本
+image_credit: 円周率３パーセント
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Nagoya_20210127-03.jpg
 ---
 

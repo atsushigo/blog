@@ -1,6 +1,7 @@
 {{ $seg := .Params.segment }}
 <a class="model-card" href="{{ .RelPermalink }}" data-seg="{{ $seg }}" data-era="{{ .Params.era }}"
    data-text="{{ printf "%s %s %s %s" .Params.name_en .Params.name_ja .Params.series_zh .Params.why_known_zh | lower }}">
+  {{ with .Params.image }}<img class="mc-img" src="{{ . }}" alt="" width="400" height="240" loading="lazy" decoding="async">{{ end }}
   <span class="mc-top">
     <span class="seg seg-{{ $seg }}">{{ index site.Data.cars.labels.segment $seg }}</span>
     {{ if eq .Params.era "historic" }}<span class="era-tag">歷史名車</span>{{ end }}

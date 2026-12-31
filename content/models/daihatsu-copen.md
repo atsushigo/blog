@@ -23,5 +23,11 @@ why_known_zh: 電動硬頂敞篷的輕自動車雙座跑車。
 description: 電動硬頂敞篷的輕自動車雙座跑車。
 sources:
 - https://ja.wikipedia.org/wiki/ダイハツ・コペン
+image: /img/cars/models/daihatsu-copen.jpg
+image_caption: 第二代 Daihatsu Copen Robe（LA400K，2014年起）前側 3/4 視角
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Daihatsu_COPEN_Robe_(DBA-LA400K)_front.JPG
 ---
 

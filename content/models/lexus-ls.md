@@ -33,5 +33,11 @@ description: Lexus 品牌的創始旗艦，以靜謐與品質撼動歐洲豪華�
 sources:
 - https://ja.wikipedia.org/wiki/レクサス・LS
 - https://pressroom.lexus.com/history-lexus/
+image: /img/cars/models/lexus-ls.jpg
+image_caption: 第五代 Lexus LS 500 F SPORT（XF50 系 2020年改款後）前側 3/4 視角
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Lexus_LS_500_F_SPORT_(3BA-VXFA50-AEUQT(F))_front.jpg
 ---
 

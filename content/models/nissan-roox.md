@@ -30,5 +30,11 @@ description: 2025 年全國輕自動車銷量第 7 名（71,498 輛），日產�
 sources:
 - https://en.wikipedia.org/wiki/Nissan_Roox
 - https://kuruma-news.jp/post/999457
+image: /img/cars/models/nissan-roox.jpg
+image_caption: 2025 年第三代 Roox X（日本）
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:2025_Nissan_Roox_Highway_Star_X.jpg
 ---
 

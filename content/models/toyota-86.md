@@ -22,5 +22,11 @@ sources:
 - https://ja.wikipedia.org/wiki/トヨタ・86
 related_models:
 - gr-86
+image: /img/cars/models/toyota-86.jpg
+image_caption: Toyota 86 GT Limited（ZN6 後期型，2016年以後）前側 3/4 視角
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Tuned_Toyota_86_GT%22Limited%22_(DBA-ZN6)_front.jpg
 ---
 

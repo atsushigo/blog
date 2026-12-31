@@ -33,5 +33,11 @@ description: 日本高級房車的代名詞，近年改走多車型（Crossover�
 sources:
 - https://ja.wikipedia.org/wiki/トヨタ・クラウン
 - https://www.toyota-global.com/company/history_of_toyota/75years/data/overall_chronological_table/1951.html
+image: /img/cars/models/toyota-crown.jpg
+image_caption: 第16代 Toyota Crown Crossover（AZSH35，2022年起）前側 3/4 視角，展示車
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:The_frontview_of_Toyota_CROWN_CROSSOVER_G%22Advanced%EF%BD%A5Leather_Package%22_(6AA-AZSH35-AEXMB(I)).jpg
 ---
 

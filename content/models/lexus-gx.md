@@ -26,5 +26,11 @@ why_known_zh: Lexus 越野硬派 SUV，日本直到第三代才首次引進。
 description: Lexus 越野硬派 SUV，日本直到第三代才首次引進。
 sources:
 - https://ja.wikipedia.org/wiki/レクサス・GX
+image: /img/cars/models/lexus-gx.jpg
+image_caption: 2025年式 Lexus GX 550（J250 系，第三代）前側 3/4 視角，北美規格
+image_credit: Mr.choppers
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:2025_Lexus_GX_550_Premium%2B_in_Incognito,_front_left.jpg
 ---
 

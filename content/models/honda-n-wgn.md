@@ -24,5 +24,11 @@ description: 2025 年輕自動車銷量榜第 14 名，Honda N 系列的主力�
 sources:
 - https://en.wikipedia.org/wiki/Honda_N-WGN
 - https://kuruma-news.jp/post/999457
+image: /img/cars/models/honda-n-wgn.jpg
+image_caption: 第二代 N-WGN Custom L Turbo（JH3/JH4，2019 年起）
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:2019-2022_Honda_N-WGN_Custom_L_Turbo_with_optional_front_grille.jpg
 ---
 

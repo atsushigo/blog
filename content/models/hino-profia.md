@@ -26,5 +26,11 @@ why_known_zh: Hino 的大型卡車旗艦，海外稱 700 Series。
 description: Hino 的大型卡車旗艦，海外稱 700 Series。
 sources:
 - https://ja.wikipedia.org/wiki/日野・プロフィア
+image: /img/cars/models/hino-profia.jpg
+image_caption: 第三代 Hino Profia（FW1EXHG 翼式廂型車，2017年起）前側 3/4 視角，東京改裝車展展示
+image_credit: Comyu
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Hino_Profia_FW1EXHG_Wing_Van_at_Tokyo_Auto_Salon_2019.jpg
 ---
 

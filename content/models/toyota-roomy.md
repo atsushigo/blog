@@ -21,5 +21,11 @@ description: 日本銷量常居登錄車前五的小型高車頂車，由 Daihat
 sources:
 - https://ja.wikipedia.org/wiki/トヨタ・ルーミー
 - https://carview.yahoo.co.jp/news/detail/38b428da48eb8ce3c00341732dc01564b943ec54/
+image: /img/cars/models/toyota-roomy.jpg
+image_caption: Toyota Roomy G（M900A，2016年起，2020年改款後）前側 3/4 視角
+image_credit: 先従隗始
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Toyota_5BA-M900A_Roomy_G_(23020810571).jpg
 ---
 

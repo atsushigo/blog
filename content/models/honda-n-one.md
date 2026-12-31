@@ -26,5 +26,11 @@ why_known_zh: Honda 復古造型輕自動車，並推出輕型電動版 N-ONE e:
 description: Honda 復古造型輕自動車，並推出輕型電動版 N-ONE e:。
 sources:
 - https://en.wikipedia.org/wiki/Honda_N-One
+image: /img/cars/models/honda-n-one.jpg
+image_caption: 第二代 N-ONE RS（JG3/JG4 系，2026 年式），店頭展示車
+image_credit: Oq10pass
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Honda_N-ONE_RS_%2726_(1).jpg
 ---
 

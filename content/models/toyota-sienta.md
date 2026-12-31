@@ -26,5 +26,11 @@ why_known_zh: 日本家庭愛用的緊湊型七人座迷你廂型車。
 description: 日本家庭愛用的緊湊型七人座迷你廂型車。
 sources:
 - https://ja.wikipedia.org/wiki/トヨタ・シエンタ
+image: /img/cars/models/toyota-sienta.jpg
+image_caption: 第三代 Toyota Sienta Z（MXPC10G，2022年起）前側 3/4 視角
+image_credit: オーバードライブ83
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:2022_Toyota_Sienta_Z_1.5_5BA-MXPC10G_(20220823).jpg
 ---
 

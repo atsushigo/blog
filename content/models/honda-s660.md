@@ -20,5 +20,11 @@ why_known_zh: Beat 的精神後繼，中置後驅輕自動車跑車，2022 年�
 description: Beat 的精神後繼，中置後驅輕自動車跑車，2022 年停產。
 sources:
 - https://en.wikipedia.org/wiki/Honda_S660
+image: /img/cars/models/honda-s660.jpg
+image_caption: S660（JW5，2015-2022）
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:2015-2020_Honda_S660.jpg
 ---
 

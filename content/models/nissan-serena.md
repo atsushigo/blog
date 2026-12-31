@@ -35,5 +35,11 @@ why_known_zh: 日產的家庭箱型車主力，2018 年起提供 e-POWER 版本�
 description: 日產的家庭箱型車主力，2018 年起提供 e-POWER 版本。
 sources:
 - https://en.wikipedia.org/wiki/Nissan_Serena
+image: /img/cars/models/nissan-serena.jpg
+image_caption: 第六代 Serena（C28）e-POWER LUXION，2022 年起
+image_credit: Dx6682
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Nissan_Serena_(C28)_e-POWER_LUXION.jpg
 ---
 

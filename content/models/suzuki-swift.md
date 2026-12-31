@@ -29,5 +29,11 @@ why_known_zh: Suzuki 在歐洲與日本都有口碑的小型掀背，Swift Sport
 description: Suzuki 在歐洲與日本都有口碑的小型掀背，Swift Sport 是平價熱血鋼砲的代表。
 sources:
 - https://ja.wikipedia.org/wiki/スズキ・スイフト
+image: /img/cars/models/suzuki-swift.jpg
+image_caption: 第四代 ZCDDS/ZCEDS 系（2023-）Swift Hybrid MZ，紅色，日本經銷商試乘車
+image_credit: Tokumeigakarinoaoshima
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:Red_Suzuki_SWIFT_HYBRID_MZ_(5AA-ZCEDS-VBZB-ZN).jpg
 ---
 

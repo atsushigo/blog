@@ -24,5 +24,11 @@ description: 輕自動車跨界休旅的開創者，2025 年銷量 87,972 輛（
 sources:
 - https://en.wikipedia.org/wiki/Suzuki_Hustler
 - https://zaikei.co.jp/article/20260111/839288.html
+image: /img/cars/models/suzuki-hustler.jpg
+image_caption: 第二代 MR52S/MR92S（2020-）Hustler TOUGHWILD，日本
+image_credit: Tokumeigakarinoaoshima
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Suzuki_HUSTLER_TOUGHWILD_(5AA-MR92S-HBFB-ZN3)_front.jpg
 ---
 

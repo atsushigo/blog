@@ -29,5 +29,11 @@ why_known_zh: 三菱插電式油電 SUV 旗艦，PHEV 技術的代表。
 description: 三菱插電式油電 SUV 旗艦，PHEV 技術的代表。
 sources:
 - https://en.wikipedia.org/wiki/Mitsubishi_Outlander
+image: /img/cars/models/mitsubishi-outlander.jpg
+image_caption: 第四代 Outlander PHEV P Executive Package（GN0W，2021 年起，日本規格）
+image_credit: TTTNIS
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:2024_Mitsubishi_Outlander_PHEV_P_Executive_Package.jpg
 ---
 

@@ -27,5 +27,11 @@ description: Infiniti 品牌創立時的旗艦，代表日本高級車打入美�
 sources:
 - https://en.wikipedia.org/wiki/Infiniti_Q45
 - https://en.wikipedia.org/wiki/Infiniti
+image: /img/cars/models/infiniti-q45.jpg
+image_caption: 初代 Infiniti Q45（G50）Q45a，1994 年式
+image_credit: Elise240SX
+image_license: CC BY-SA 4.0
+image_license_url: https://creativecommons.org/licenses/by-sa/4.0
+image_source: https://commons.wikimedia.org/wiki/File:1994_Infiniti_Q45a_in_Black_Obsidian,_Front_Left,_04-26-2023.jpg
 ---
 

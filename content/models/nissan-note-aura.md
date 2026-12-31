@@ -20,5 +20,11 @@ why_known_zh: Note 的高質感上位版，e-POWER 小型車的高價位代表�
 description: Note 的高質感上位版，e-POWER 小型車的高價位代表。
 sources:
 - https://en.wikipedia.org/wiki/Nissan_Note
+image: /img/cars/models/nissan-note-aura.jpg
+image_caption: Note Aura（FE13）e-POWER，2021 年式，日產全球總部展廳展示車
+image_credit: Kazyakuruma
+image_license: CC0
+image_license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+image_source: https://commons.wikimedia.org/wiki/File:Nissan_Note_Aura_(FE13),_2021,_front-left.jpg
 ---
 
