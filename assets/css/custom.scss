@@ -706,3 +706,9 @@ html[data-skin="retro"] .term-chips a { border-radius: 0; border-color: var(--in
 #model-groups.v-compact .mc-tags, #model-groups.v-list .mc-tags { display: none; }
 html[data-skin="retro"] .mc-tag, html[data-skin="retro"] .hl { border-radius: 0; }
 @media (max-width: 640px) { .hl-grid { grid-template-columns: 1fr; } .hl { padding: .7rem .8rem; } .mc-tag { font-size: .68rem; padding: 0 .4rem; } }
+
+/* ===== 關於頁：吉祥物不要太大 ===== */
+.about-mascot { text-align: center; }
+.about-mascot img { width: 150px; height: auto; max-width: 100%; }
+@media (min-width: 992px) { .about-mascot { position: sticky; top: 5.5rem; padding-top: 1rem; } .about-mascot img { width: 170px; } }
+@media (max-width: 991px) { .about-mascot { text-align: left; } .about-mascot img { width: 88px; margin-bottom: .2rem; } }
