@@ -9,7 +9,7 @@
 
   <section class="info-card">
     <dl>
-      <div><dt>{{ i18n "mo_maker" }}</dt><dd>{{ with $maker }}<a href="{{ .RelPermalink }}">{{ partial "cars/mname.html" .Params.slug }}</a>{{ end }}</dd></div>
+      <div><dt>{{ i18n "mo_maker" }}</dt><dd>{{ with $maker }}<a class="with-mlogo" href="{{ .RelPermalink }}">{{ partial "cars/mlogo.html" (dict "slug" .Params.slug "cls" "sm") }}{{ partial "cars/mname.html" .Params.slug }}</a>{{ end }}</dd></div>
       <div><dt>{{ i18n "mo_series" }}</dt><dd>{{ range .Params.series }}<a href="{{ printf "/series/%v/" . | relLangURL }}">{{ if eq (partial "cars/lang.html" $) "zh" }}{{ $.Params.series_zh }}{{ else }}{{ partial "cars/series-name.html" $ }}{{ end }}</a>{{ end }}</dd></div>
       <div><dt>{{ i18n "mo_segment" }}</dt><dd><a class="seg seg-{{ .Params.segment }}" href="{{ printf "/segments/%s/" .Params.segment | relLangURL }}">{{ i18n (printf "seg_%s" .Params.segment) }}</a></dd></div>
       <div><dt>{{ i18n "mo_debut" }}</dt><dd>{{ .Params.debut }}</dd></div>

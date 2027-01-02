@@ -16,7 +16,7 @@
     <section class="fam-panel grp-{{ .id }}">
       <h3>{{ partial "cars/t.html" (dict "o" . "k" "title") }}</h3>
       <p class="fam-tag">{{ partial "cars/t.html" (dict "o" . "k" "tagline") }}</p>
-      {{ with .parent }}{{ $pn := .name }}      <div class="fam-parent"><span class="fam-name"><a href="{{ .url | relLangURL }}">{{ .name }}</a>{{ with (partial "cars/t.html" (dict "o" . "k" "sub")) }}{{ if ne . $pn }}<small>{{ . }}</small>{{ end }}{{ end }}</span><span class="fam-badge b-parent">{{ partial "cars/t.html" (dict "o" $f.roles.parent "k" "label") }}</span></div>
+      {{ with .parent }}{{ $pn := .name }}      <div class="fam-parent"><span class="fam-name">{{ with .slug }}{{ if site.GetPage (printf "/makers/%s" .) }}{{ partial "cars/mlogo.html" (dict "slug" . "cls" "xs") }}{{ end }}{{ end }}<a href="{{ .url | relLangURL }}">{{ .name }}</a>{{ with (partial "cars/t.html" (dict "o" . "k" "sub")) }}{{ if ne . $pn }}<small>{{ . }}</small>{{ end }}{{ end }}</span><span class="fam-badge b-parent">{{ partial "cars/t.html" (dict "o" $f.roles.parent "k" "label") }}</span></div>
       {{ end }}
       <ul class="fam-tree{{ if not .parent }} flat{{ end }}">
         {{ $pslug := "" }}{{ with .parent }}{{ $pslug = .slug }}{{ end }}

@@ -43,7 +43,7 @@
     {{ $ms := where $models "Params.maker" .Params.slug }}
     {{ if $ms }}
     <section class="cars-section maker-block" data-group>
-      <h2><a href="{{ .RelPermalink }}">{{ partial "cars/mname.html" .Params.slug }}</a>{{ if eq (partial "cars/lang.html" .) "zh" }} <small class="muted">{{ .Params.name_en }}</small>{{ end }}</h2>
+      <h2>{{ partial "cars/mlogo.html" (dict "slug" .Params.slug "cls" "sm") }}<a href="{{ .RelPermalink }}">{{ partial "cars/mname.html" .Params.slug }}</a>{{ if eq (partial "cars/lang.html" .) "zh" }} <small class="muted">{{ .Params.name_en }}</small>{{ end }}</h2>
       <div class="model-grid">{{ range $ms.ByParam "debut" }}{{ partial "cars/model-card.html" . }}{{ end }}</div>
     </section>
     {{ end }}

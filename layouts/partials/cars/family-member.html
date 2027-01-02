@@ -5,7 +5,7 @@
 {{ $rev := false }}{{ range .rels }}{{ if and (eq .from $src) (eq .to $dst) .review }}{{ $rev = true }}{{ end }}{{ end }}
 <li class="fam-member role-{{ $m.role }}">
   <div class="fam-line">
-    <span class="fam-name">{{ with $m.url }}<a href="{{ . | relLangURL }}">{{ $nm }}</a>{{ else }}{{ $nm }}{{ end }}{{ with (partial "cars/t.html" (dict "o" $m "k" "sub")) }}{{ if ne . $nm }}<small>{{ . }}</small>{{ end }}{{ end }}</span>
+    <span class="fam-name">{{ if site.GetPage (printf "/makers/%s" $m.slug) }}{{ partial "cars/mlogo.html" (dict "slug" $m.slug "cls" "xs") }}{{ end }}{{ with $m.url }}<a href="{{ . | relLangURL }}">{{ $nm }}</a>{{ else }}{{ $nm }}{{ end }}{{ with (partial "cars/t.html" (dict "o" $m "k" "sub")) }}{{ if ne . $nm }}<small>{{ . }}</small>{{ end }}{{ end }}</span>
     <span class="fam-badge b-{{ $m.role }}" title="{{ partial "cars/t.html" (dict "o" $r "k" "desc") }}">{{ partial "cars/t.html" (dict "o" $r "k" "label") }}</span>
     {{ if $pct }}<span class="fam-pct" title="{{ i18n "fam_holds" }}">{{ partial "cars/t.html" (dict "o" $m "k" "pct_label") | default (i18n "fam_holds") }} {{ $pct }}{{ if $rev }}<em>{{ i18n "unverified" }}</em>{{ end }}</span>{{ end }}
   </div>

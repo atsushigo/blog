@@ -34,7 +34,7 @@
       <div class="group-card grp-{{ $g }}">
         <h3>{{ i18n (printf "grp_%s" $g) }}</h3>
         <div class="chip-cloud">
-          {{ range (where $makers "Params.group" $g).ByWeight }}<a class="chip{{ if eq .Params.status "defunct" }} defunct{{ end }}" href="{{ .RelPermalink }}">{{ partial "cars/mname.html" .Params.slug }}</a>{{ end }}
+          {{ range (where $makers "Params.group" $g).ByWeight }}<a class="chip{{ if eq .Params.status "defunct" }} defunct{{ end }}" href="{{ .RelPermalink }}">{{ partial "cars/mlogo.html" (dict "slug" .Params.slug "cls" "xs") }}{{ partial "cars/mname.html" .Params.slug }}</a>{{ end }}
         </div>
       </div>
     {{ end }}

@@ -1,0 +1,11 @@
+{{- /* 車廠徽章。context = dict "slug" "maker-slug" ["cls" "sm|lg"]。有 PD 標誌就用標誌，否則用品牌色字母徽章（非官方標誌）。 */ -}}
+{{- $slug := .slug -}}
+{{- $cls := .cls | default "" -}}
+{{- $file := printf "static/img/cars/logos/%s.svg" $slug -}}
+{{- if fileExists $file -}}
+<span class="mlogo {{ $cls }}{{ if in (slice "nissan" "nismo" "isuzu") $slug }} wide{{ end }}" aria-hidden="true"><img src="/img/cars/logos/{{ $slug }}.svg" alt="" loading="lazy" decoding="async"></span>
+{{- else -}}
+{{- $m := dict "lexus" (slice "L" "#2b2b2b") "gr" (slice "GR" "#c1121f") "daihatsu" (slice "D" "#d1202f") "infiniti" (slice "I" "#3a3f47") "datsun" (slice "D" "#1f4e9c") "honda" (slice "H" "#cc0000") "acura" (slice "A" "#444b55") "mazda" (slice "M" "#8b1e2d") "subaru" (slice "S" "#1e50a2") "suzuki" (slice "S" "#c8102e") "scion" (slice "S" "#4a5560") -}}
+{{- $v := index $m $slug | default (slice "·" "#6b7883") -}}
+<span class="mlogo mono {{ $cls }}" style="--mc: {{ index $v 1 }}" aria-hidden="true">{{ index $v 0 }}</span>
+{{- end -}}

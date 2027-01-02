@@ -4,7 +4,8 @@
 {{ $models := where (where site.RegularPages "Section" "models") "Params.maker" $slug }}
 <div class="container cars-page" role="main">
 
-  <section class="info-card">
+  <section class="info-card has-logo">
+    {{ partial "cars/mlogo.html" (dict "slug" $slug "cls" "lg") }}
     <dl>
       {{ with .Params.name_ja }}<div><dt>{{ i18n "ma_ja" }}</dt><dd>{{ . }}</dd></div>{{ end }}
       {{ with .Params.name_en }}<div><dt>{{ i18n "ma_en" }}</dt><dd>{{ . }}</dd></div>{{ end }}

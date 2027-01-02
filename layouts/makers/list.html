@@ -16,6 +16,7 @@
         {{ $n := len (where (where site.RegularPages "Section" "models") "Params.maker" .Params.slug) }}
         {{ $ev := 0 }}{{ with index site.Data.cars.timelines .Params.slug }}{{ $ev = len .events }}{{ end }}
         <a class="maker-card grp-{{ $g }}{{ if eq .Params.status "defunct" }} defunct{{ end }}" href="{{ .RelPermalink }}">
+          {{ partial "cars/mlogo.html" (dict "slug" .Params.slug) }}
           <strong>{{ partial "cars/mname.html" .Params.slug }}</strong>
           {{ $mn := partial "cars/mname.html" .Params.slug }}{{ if not (strings.Contains $mn .Params.name_en) }}<span class="mk-en">{{ .Params.name_en }}</span>{{ end }}
           <span class="mk-meta">
@@ -30,5 +31,6 @@
     </section>
     {{ end }}
   {{ end }}
+  <p class="logo-note">{{ i18n "logo_note" }}</p>
 </div>
 {{ end }}
